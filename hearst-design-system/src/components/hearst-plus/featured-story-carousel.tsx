@@ -61,19 +61,20 @@ function defaultIsCurrentStory(story: LifestyleRiverStory) {
   return story.id.startsWith("live-");
 }
 
-function ResearchCarRating({ rating, lightMode }: { rating: string; lightMode: boolean }) {
+function ResearchCarRating({ rating, foreground }: { rating: string; foreground: string }) {
   const [score, denominator = "10"] = rating.split("/");
 
   return (
-    <span className={cn(
-      "flex shrink-0 flex-col items-center text-center",
-      lightMode ? "text-[var(--palette-content-brand,var(--brand-primary))]" : "text-white",
-    )} aria-label={`Car and Driver rating ${rating}`}>
+    <span
+      className="flex shrink-0 flex-col items-center text-center"
+      style={{ color: foreground }}
+      aria-label={`Car and Driver rating ${rating}`}
+    >
       <span className="flex items-baseline font-extrabold tabular-nums leading-none">
         <span className="text-[28px]">{score}</span>
         <span className="text-sm">/{denominator}</span>
       </span>
-      <span className={cn("mt-1 inline-flex items-center gap-1 text-[10px] font-semibold leading-none", lightMode ? "opacity-85" : "text-white/85")}>
+      <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-semibold leading-none opacity-85">
         <Image src="/cd.svg" alt="" width={12} height={12} aria-hidden="true" />
         Rating
       </span>
@@ -636,7 +637,7 @@ export function FeaturedStoryCarousel({
                   {researchCarRating ? (
                     <div className="flex min-w-0 items-end justify-between gap-3">
                       <h2 className={cn("min-w-0 flex-1 decoration-2 underline-offset-4 group-hover/featured-slide:underline group-focus-visible/featured-slide:underline", carouselHeadlineColor, headlineClassName)}>{story.title}</h2>
-                      <ResearchCarRating rating={researchCarRating} lightMode={colorMode === "light"} />
+                      <ResearchCarRating rating={researchCarRating} foreground={cardColors.foreground} />
                     </div>
                   ) : (
                     <h2 className={cn("decoration-2 underline-offset-4 group-hover/featured-slide:underline group-focus-visible/featured-slide:underline", carouselHeadlineColor, headlineClassName)}>{story.title}</h2>

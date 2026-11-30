@@ -13,6 +13,7 @@ import {
   LifestyleRiverImage,
 } from "./story-presentation";
 import { getLifestyleByline } from "./story-metadata";
+import { getHearstAutoResearchCarRating } from "@/lib/hearst-auto-research-cars";
 import { cn } from "@/lib/utils";
 import { useTheme } from "@/components/theme-provider";
 
@@ -192,31 +193,48 @@ export function BrandPromotionRiverModule({
             "@container divide-y",
             isAEFamilyPromotion ? "divide-[#2A2E35]" : "divide-border",
           )}>
-            {secondaryStories.map((story) => (
-              <PromotionStoryAction
-                key={story.id}
-                story={story}
-                onOpenStory={onOpenStory}
-                className="group grid w-full grid-cols-[88px_minmax(0,1fr)] gap-4 py-4 text-left first:pt-0 last:pb-0 focus:outline-none focus:ring-2 focus:ring-primary/30 @max-[119px]:grid-cols-1 @max-[119px]:gap-3 sm:grid-cols-[112px_minmax(0,1fr)]"
-              >
-                <LifestyleRiverImage story={story} className="aspect-square w-full rounded-[8px]" />
-                <span className="min-w-0">
-                  {renderFormatLabel(story)}
-                  <span className={cn(
-                    "headline brand-promotion-secondary-headline mt-1 text-[20px] leading-7 line-clamp-3 underline-offset-4 group-hover:underline group-focus-visible:underline",
-                    isAEFamilyPromotion ? "text-white" : "text-foreground",
-                  )}>
-                    {story.title}
+            {secondaryStories.map((story) => {
+              const rating = getHearstAutoResearchCarRating(story.id);
+
+              return (
+                <PromotionStoryAction
+                  key={story.id}
+                  story={story}
+                  onOpenStory={onOpenStory}
+                  className="group grid w-full grid-cols-[88px_minmax(0,1fr)] gap-4 py-4 text-left first:pt-0 last:pb-0 focus:outline-none focus:ring-2 focus:ring-primary/30 @max-[119px]:grid-cols-1 @max-[119px]:gap-3 sm:grid-cols-[112px_minmax(0,1fr)]"
+                >
+                  <LifestyleRiverImage story={story} className="aspect-square w-full rounded-[8px]" />
+                  <span className="min-w-0">
+                    {renderFormatLabel(story)}
+                    <span className={cn(
+                      "headline brand-promotion-secondary-headline mt-1 text-[20px] leading-7 line-clamp-3 underline-offset-4 group-hover:underline group-focus-visible:underline",
+                      isAEFamilyPromotion ? "text-white" : "text-foreground",
+                    )}>
+                      {story.title}
+                    </span>
+                    <span className={cn(
+                      "type-b2 mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground",
+                      isAEFamilyPromotion && "text-white/85",
+                    )}>
+                      <span>{story.topic} · {getLifestyleByline(story)}</span>
+                      {rating ? (
+                        <span
+                          className={cn(
+                            "inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-bold tabular-nums",
+                            isAEFamilyPromotion
+                              ? "border-[#79B9FF]/50 text-[#79B9FF]"
+                              : "border-border bg-background text-foreground",
+                          )}
+                          aria-label={`Car and Driver rating ${rating}`}
+                        >
+                          {rating}
+                        </span>
+                      ) : null}
+                    </span>
                   </span>
-                  <span className={cn(
-                    "type-b2 mt-1 block text-muted-foreground",
-                    isAEFamilyPromotion && "text-white/85",
-                  )}>
-                    {story.topic} · {getLifestyleByline(story)}
-                  </span>
-                </span>
-              </PromotionStoryAction>
-            ))}
+                </PromotionStoryAction>
+              );
+            })}
           </div>
         </div>
       </div>
