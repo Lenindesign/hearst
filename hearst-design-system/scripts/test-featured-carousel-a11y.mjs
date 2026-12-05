@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { chromium } from "playwright";
+import fixtureManifest from "../tests/visual-fixtures/manifest.json" with { type: "json" };
 
 const defaultPort = 3111;
 const externalBaseUrl = process.env.HEARST_APP_URL?.replace(/\/$/, "");
@@ -91,6 +92,9 @@ async function verifyViewport(browser, width) {
     reducedMotion: "reduce",
   });
   const page = await context.newPage();
+  // Use the same frozen edition as visual tests so the carousel remains
+  // populated after the fixture stories age past the live 72-hour window.
+  await page.clock.setFixedTime(new Date(fixtureManifest.clock));
   await page.goto(`${baseUrl}/hearst-plus/`, {
     waitUntil: "networkidle",
     timeout: 60_000,
