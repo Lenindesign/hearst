@@ -1,66 +1,66 @@
 # Daily Hearst Story Counts
 
-**Latest refresh:** 2026-12-04 19:06:08 UTC
+**Latest refresh:** 2026-12-05 18:48:37 UTC
 
 Counts include distinct source URLs published since the previous successful feed refresh. They are calculated from deduplicated source candidates before the app’s inventory selection caps, so destination totals are not limited to 200. The app’s feed inventory caps remain unchanged.
 
 If the previous source URL index is unavailable, the first run uses the last generated feed timestamp and reports that baseline in the section heading.
 
-## Lifestyle — 162 new stories since 2026-12-03 12:38:33 UTC
+## Lifestyle — 72 new stories since 2026-12-04 19:05:58 UTC
 
 | Brand | New stories |
 |---|---:|
-| Cosmopolitan | 43 |
-| Country Living | 8 |
-| Delish | 15 |
-| Good Housekeeping | 46 |
-| House Beautiful | 12 |
-| The Pioneer Woman | 25 |
-| Prevention | 13 |
+| Cosmopolitan | 15 |
+| Country Living | 6 |
+| Delish | 9 |
+| Good Housekeeping | 27 |
+| House Beautiful | 2 |
+| The Pioneer Woman | 12 |
+| Prevention | 1 |
 | Redbook | 0 |
 | Seventeen | 0 |
 | Woman's Day | 0 |
-| **Total** | **162** |
+| **Total** | **72** |
 
-## Autos — 83 new stories since 2026-12-03 12:38:46 UTC
+## Autos — 44 new stories since 2026-12-04 19:06:05 UTC
 
 | Brand | New stories |
 |---|---:|
 | Autoweek | 6 |
 | Bring a Trailer | 20 |
-| Car and Driver | 24 |
-| HOT ROD | 2 |
-| MotorTrend | 14 |
-| Road & Track | 17 |
-| **Total** | **83** |
+| Car and Driver | 12 |
+| HOT ROD | 0 |
+| MotorTrend | 2 |
+| Road & Track | 4 |
+| **Total** | **44** |
 
-## Fashion & Luxury — 123 new stories since 2026-12-03 12:38:47 UTC
-
-| Brand | New stories |
-|---|---:|
-| Elle | 37 |
-| Elle Décor | 4 |
-| Esquire | 16 |
-| Harper's Bazaar | 21 |
-| Town & Country | 33 |
-| Veranda | 12 |
-| **Total** | **123** |
-
-## Enthusiast & Wellness — 80 new stories since 2026-12-03 12:38:48 UTC
+## Fashion & Luxury — 32 new stories since 2026-12-04 19:06:06 UTC
 
 | Brand | New stories |
 |---|---:|
-| Best Products | 2 |
-| Bicycling | 4 |
-| Men's Health | 11 |
-| Oprah Daily | 8 |
-| Popular Mechanics | 33 |
-| Runner's World | 10 |
-| Women's Health | 12 |
-| **Total** | **80** |
+| Elle | 12 |
+| Elle Décor | 3 |
+| Esquire | 3 |
+| Harper's Bazaar | 8 |
+| Town & Country | 6 |
+| Veranda | 0 |
+| **Total** | **32** |
+
+## Enthusiast & Wellness — 21 new stories since 2026-12-04 19:06:08 UTC
+
+| Brand | New stories |
+|---|---:|
+| Best Products | 0 |
+| Bicycling | 1 |
+| Men's Health | 1 |
+| Oprah Daily | 0 |
+| Popular Mechanics | 10 |
+| Runner's World | 3 |
+| Women's Health | 6 |
+| **Total** | **21** |
 
 ## Overall total
 
-**448 new stories**
+**169 new stories**
 
 New stories are counted by brand when their source URL was absent from the previous refresh and their source publication time is newer than that refresh. Existing catalog size limits do not affect this count.
