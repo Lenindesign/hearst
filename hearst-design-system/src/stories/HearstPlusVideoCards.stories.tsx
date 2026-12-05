@@ -101,7 +101,10 @@ export const FeedVideo: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const playButton = canvas.getByRole("button", {
-      name: /^Play video:/,
+      // When the card is visible, the shared surface can already be showing
+      // its muted autoplay preview. That preview uses a "play with sound" or
+      // "unmute" label but still starts full playback through the same action.
+      name: /^(?:Play video:|Play video with sound:|Unmute video:)/,
     });
     const playTarget = playButton.getBoundingClientRect();
 
