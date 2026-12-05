@@ -2,6 +2,15 @@
 
 Use this file for concise, dated context behind product and design decisions. Durable rules must also be added to `STYLE.md`, `BRAND_STYLES.md`, or `APP_RULES.md`.
 
+## 2026-11-22: Images load at display size; Inter and Newsreader load once
+
+- **Context:** The owner said the site loads slowly. Measurements on the deployed site found the featured carousel preloading 3000px originals (2.7 MB and 0.9 MB on `/hearst-lifestyle/`) for slides that render a resized copy, so each slide image downloaded twice; 48px Saved and 180px suggestion thumbnails loading originals (one 427 KB) because they were marked `unoptimized`; the trending rail asking 640px images for 48px thumbnails; and Inter and Newsreader downloading twice, from `next/font` and from the runtime Google Fonts stylesheet.
+- **Decision:** The owner approved these three fixes as the first speed change. Preloads use the resized file, `unoptimized` is kept only for hosts the optimizer refuses, and the Google Fonts stylesheet no longer requests the two families `next/font` serves.
+- **Scope:** Image requests and font loading; no visual change intended.
+- **Exceptions:** Livvic and Petrona still come from the Google stylesheet too, because `next/font` serves only some of their weights. The 300 × 600 rail ad PNG stays unoptimized so the creative renders as supplied.
+- **Canonical rule:** `STYLE.md` § Images and fonts; `BRAND_STYLES.md` font loading.
+- **Follow-up:** Remaining findings (video preview size, caching dynamic pages, code splitting, hero image before hydration, `/specs/` main-thread cost) await the owner's choice.
+
 ## 2026-11-15: Visual screenshots run in CI against a frozen feed edition
 
 - **Context:** With CI running again, 35 of 47 visual cases differed from their July baselines. The cases rendered the feed snapshot the daily bot rewrites each morning, under a fixed July 26 test clock, so some showed different stories and the Lifestyle home showed its empty state because November stories counted as future-dated. One case, `featured-carousel-saved-1280`, timed out because its story was deleted on 2026-10-04 when Save moved from the carousel to the reader.
@@ -115,6 +124,13 @@ Use this file for concise, dated context behind product and design decisions. Du
 - **Scope:** The utility bar on the Hearst+ home (`All`) only.
 - **Exceptions:** Sections, Local News, A&E and brand pages keep a bar in their own primary color, which reads better over their colored banners; dark-mode pages keep the dark knockout bar.
 - **Canonical rule:** `STYLE.md` Hearst+ shell styling.
+
+## 2026-11-17: Cool page canvas
+
+- **Context:** The owner asked for a cool gray canvas in place of the warm `#ECE9E3`.
+- **Decision:** The Hearst+ light canvas becomes `#EDEEF4`. Contrast improves: subtle text `#5B6676` goes from 4.80 to 5.03:1, and the shared blue `#2B6FAF` from 4.34 to 4.54:1, so it now passes on the canvas too. White modules separate slightly less (1.16:1 against 1.21:1).
+- **Scope:** Every Hearst+ light page (`.hearst-plus-theme` and `--hp-background` in `globals.css`, `hearst-plus-theme.ts`), including the reader. Dark mode is unchanged.
+- **Canonical rule:** `APP_RULES.md` page canvas; `STYLE.md` contrast; `BRAND_STYLES.md` HDS page token.
 
 ## 2026-10-11: Darker page canvas
 

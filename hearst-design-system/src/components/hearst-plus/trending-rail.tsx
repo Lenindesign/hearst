@@ -62,6 +62,7 @@ export function TrendingStoryRail({
               type="button"
               onClick={() => onOpenStory(story)}
               data-story-id={story.id}
+              data-story-brand={story.brandSlug}
               className="group grid min-h-20 w-full grid-cols-[48px_minmax(0,1fr)] items-start gap-3 rounded-[6px] py-3 text-left focus:outline-none focus:ring-2 focus:ring-primary/30"
               aria-label={`Open story: ${story.title}`}
             >
@@ -70,6 +71,7 @@ export function TrendingStoryRail({
                   <LifestyleRiverImage
                     story={story}
                     alt=""
+                    sizes="48px"
                     className="h-full w-full transition-transform duration-250 ease-out group-hover:scale-[1.025] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                     unoptimized={unoptimizedImages}
                   />

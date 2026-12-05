@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { canOptimizeImageSrc } from "@/lib/remote-image-patterns";
 import type { LifestyleRiverStory } from "@/components/lifestyle-river-types";
 import { Button } from "@/components/ui/button";
 import { Bookmark } from "@/components/ui/icons";
@@ -81,11 +82,12 @@ export function SavedItemsModule({
                   <button
                     type="button"
                     onClick={() => onOpenStory(story, { suggestionPosition: index + 1 })}
+                    data-story-brand={story.brandSlug}
                     className="group grid min-h-16 min-w-0 flex-1 grid-cols-[48px_minmax(0,1fr)] items-center gap-3 rounded-[6px] text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/30"
                     aria-label={`Open suggested story: ${story.title}`}
                   >
                     <span className="relative block size-12 overflow-hidden rounded-[6px] bg-muted" aria-hidden>
-                      {story.image ? <Image src={story.image} alt="" fill sizes="48px" className="object-cover" unoptimized /> : null}
+                      {story.image ? <Image src={story.image} alt="" fill sizes="48px" className="object-cover" unoptimized={!canOptimizeImageSrc(story.image)} /> : null}
                     </span>
                     <span className="min-w-0">
                       <span className="line-clamp-2 type-t6 underline-offset-2 group-hover:underline group-focus-visible:underline">

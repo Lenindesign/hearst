@@ -32,6 +32,7 @@ import { hearstEvents } from "@/lib/hearst-events";
 import { getHearstAutoResearchCarRating } from "@/lib/hearst-auto-research-cars";
 import { getResearchCarFacet } from "@/lib/hearst-auto-research-car-catalog";
 import { normalizeReaderReturnHref } from "@/lib/story-routes";
+import { canOptimizeImageSrc } from "@/lib/remote-image-patterns";
 import {
   appendAmbientReaderHref,
   appendReaderReturnHref,
@@ -174,6 +175,7 @@ import {
   isYearMakeModelStory,
   LifestyleCardModule,
   LifestyleRiverImage,
+  getLifestyleRiverImagePreload,
   type LifestyleCardKind,
 } from "./hearst-plus/story-presentation";
 import { ContentReaderMasthead } from "./hearst-plus/content-reader-masthead";
@@ -184,8 +186,14 @@ import {
 import {
   getLifestyleCommentCount,
   getReadyLiveArticle,
+  rankLifestyleRelatedStories,
   type LifestyleStoryComment,
 } from "./hearst-plus/content-reader-model";
+import { useReaderEndOfArticle } from "./hearst-plus/reader-presentation";
+import {
+  getPersonalizedLeadSliderStories,
+  TODAYS_PICKS_FRESHNESS_WINDOW_HOURS,
+} from "@/lib/river-selection";
 import { ContentReaderComments } from "./hearst-plus/content-reader-comments";
 import { VehicleDetailsReaderModule } from "./hearst-plus/vehicle-details-reader-module";
 import { ContentReaderContextRail } from "./hearst-plus/content-reader-context-rail";
@@ -221,7 +229,7 @@ import {
 } from "./hearst-plus/publication-onboarding-modal";
 import { StakeholderPersonalizationConsole } from "./hearst-plus/stakeholder-personalization-console";
 import { HearstTVLocalNewsRiver } from "./hearst-plus/hearst-tv-feed-experience";
-import { hearstDestinationSections, UtilityBar } from "./hearst-plus/utility-bar";
+import { hearstDestinationSections, UtilityBar, type HearstDestinationSection, type UtilityBrandMenuGroup, type UtilityBrandMenuGroups } from "./hearst-plus/utility-bar";
 import { useModalIsolation } from "./ui/use-modal-isolation";
 import {
   normalizeStorySearchText,
@@ -260,7 +268,6 @@ import {
   getDestinationCategoryDocumentTitle,
   getDestinationMode,
   getLifestyleDemoStoryPool,
-  getLifestyleScore,
   getLifestyleScoreBreakdown,
   getLifestyleStrategyReason,
   getReaderDestinationLabel,
@@ -394,6 +401,16 @@ export interface HomePageTemplateProps {
    * river skeleton in place of the river (used by International while its edition feeds load).
    */
   riverLoading?: boolean;
+  /** Display labels for navLinksOverride keys (taxonomy preview: `interest:food` → Food). */
+  navLinkLabelOverrides?: Partial<Record<string, string>>;
+  /** Italic descriptor beside the HEARST+ wordmark in the masthead banner. */
+  mastheadDescriptorOverride?: string;
+  /** Taxonomy preview only: replaces the utility bar and phone-menu sections (first entry is All). */
+  utilitySectionsOverride?: HearstDestinationSection[];
+  /** Taxonomy preview only: replaces the brand menus and the phone menu's brand groups. */
+  utilityBrandMenuGroupsOverride?: UtilityBrandMenuGroups;
+  /** Taxonomy preview only: the phone menu's tiles when they differ from utilitySectionsOverride (no More menu on phones). */
+  mobileSectionsOverride?: HearstDestinationSection[];
 }
 
 interface ProgressiveFeedPage {
@@ -665,6 +682,9 @@ export function MainNav({
   onMobileStoryOpen,
   onMobileBrandToggle,
   onMobileBrandClear,
+  mobileSectionsOverride,
+  mobileBrandGroupsOverride,
+  mobileActiveSectionLabel,
 }: {
   brandSlug: string;
   activeFilter?: string;
@@ -696,6 +716,12 @@ export function MainNav({
   onMobileStoryOpen?: (storyId: string) => void;
   onMobileBrandToggle?: (brandName: string) => void;
   onMobileBrandClear?: () => void;
+  /** Taxonomy preview only: the phone menu's Browse Hearst+ tiles (first entry is All). */
+  mobileSectionsOverride?: HearstDestinationSection[];
+  /** Taxonomy preview only: the phone menu's Browse brands groups. */
+  mobileBrandGroupsOverride?: UtilityBrandMenuGroup[];
+  /** Taxonomy preview only: the label of the current tile in mobileSectionsOverride. */
+  mobileActiveSectionLabel?: string;
 }) {
   const destinationConfigs = useDestinationConfigs();
   const { brand, colorMode, toggleColorMode } = useTheme();
@@ -1243,7 +1269,11 @@ export function MainNav({
               Browse Hearst+
             </h2>
             <nav aria-label="Main navigation" className="mt-3 grid grid-cols-2 gap-2">
-              {[
+              {(mobileSectionsOverride
+                ? mobileSectionsOverride
+                    .filter((section) => section.mode !== "international" && section.mode !== "more")
+                    .map((section) => ({ label: section.label, href: section.href, mode: section.label === mobileActiveSectionLabel ? "__active" : section.mode }))
+                : [
                 { label: "All", href: "/hearst-plus/sections/", mode: "all" },
                 ...hearstReaderSections.map((section) => ({
                   label: section.label,
@@ -1252,13 +1282,13 @@ export function MainNav({
                 })),
                 { label: "Local News", href: "/hearst-plus/local-news/", mode: "local-news" },
                 { label: "A&E Family", href: "/hearst-plus/entertainment/", mode: "entertainment-culture" },
-              ].map((section) => (
+              ]).map((section) => (
                 <Link
                   key={section.mode}
                   href={section.href}
                   onClick={closeMobileMenu}
                   aria-current={
-                    section.mode === (selectedBrand ? getHearstBrandSection(selectedBrand.slug) : getDestinationMode(brandSlug))
+                    (mobileSectionsOverride ? section.mode === "__active" : section.mode === (selectedBrand ? getHearstBrandSection(selectedBrand.slug) : getDestinationMode(brandSlug)))
                       ? "page"
                       : undefined
                   }
@@ -1267,7 +1297,7 @@ export function MainNav({
                     darkMode
                       ? "border-white/15 bg-white/[0.03] text-white hover:bg-white/[0.08]"
                       : "border-border bg-background hover:border-primary/45 hover:bg-muted/40",
-                    section.mode === (selectedBrand ? getHearstBrandSection(selectedBrand.slug) : getDestinationMode(brandSlug)) && "border-primary/50 bg-primary/5"
+                    (mobileSectionsOverride ? section.mode === "__active" : section.mode === (selectedBrand ? getHearstBrandSection(selectedBrand.slug) : getDestinationMode(brandSlug))) && "border-primary/50 bg-primary/5"
                   )}
                 >
                   {section.label}
@@ -1284,13 +1314,17 @@ export function MainNav({
               <span className={cn("text-xs", darkMode ? "text-white/60" : "text-muted-foreground")}>{getHearstAllBrands().length} publications</span>
             </div>
             <div className="mt-4 space-y-5">
-              {hearstReaderSections.map((section) => (
+              {(mobileBrandGroupsOverride ?? hearstReaderSections.map((section) => ({
+                mode: section.mode,
+                label: section.label,
+                brands: getHearstSectionBrands(section.mode),
+              }))).map((section) => (
                 <div key={section.mode}>
                   <h3 className={cn("mb-2 text-xs font-semibold", darkMode ? "text-white/65" : "text-muted-foreground")}>
                     {section.label}
                   </h3>
                   <div className="grid grid-cols-2 gap-2">
-                    {getHearstSectionBrands(section.mode).map((sectionBrand) => {
+                    {section.brands.map((sectionBrand) => {
                       const active = selectedBrand?.slug === sectionBrand.brandSlug;
                       return (
                         <Link
@@ -3038,6 +3072,7 @@ export function RichPhotoGalleryCard({
       className="group/card relative min-w-0 cursor-pointer overflow-hidden rounded-card bg-[var(--hp-surface)] shadow-[var(--hp-shadow-card)]"
       data-story-module="river"
       data-story-id={story.id}
+      data-story-brand={story.brandSlug}
     >
       <button
         type="button"
@@ -3112,7 +3147,7 @@ function CompactPhotoGalleryCard({
   onSave?: () => void;
 }) {
   return (
-    <article className="group/card compact-photo-gallery relative min-w-0 cursor-pointer overflow-hidden rounded-card bg-[var(--hp-surface)] shadow-[var(--hp-shadow-card)]">
+    <article className="group/card compact-photo-gallery relative min-w-0 cursor-pointer overflow-hidden rounded-card bg-[var(--hp-surface)] shadow-[var(--hp-shadow-card)]" data-story-brand={story.brandSlug}>
       <button type="button" onClick={onOpen} className="peer absolute inset-0 z-10 rounded-card focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary/60" aria-label={`Open photo gallery: ${story.title}`} />
       <div className="compact-photo-gallery__images grid aspect-video grid-cols-2 gap-0.5 overflow-hidden bg-border">
         {images.slice(0, 4).map((image, index) => <div key={image.src} className={cn("compact-photo-gallery__image relative min-w-0 overflow-hidden bg-muted", index === 2 && "compact-photo-gallery__image--small", index === 3 && "compact-photo-gallery__image--large")}><Image src={image.src} alt={image.alt} fill sizes={index === 0 ? "(max-width: 640px) 50vw, 40vw" : "(max-width: 640px) 50vw, 20vw"} className="object-cover transition-transform duration-200 group-hover/card:scale-[1.02]" /></div>)}
@@ -3199,6 +3234,7 @@ export function LifestyleRiverCard({
         data-story-module="river"
         data-story-layout="list"
         data-story-id={story.id}
+        data-story-brand={story.brandSlug}
       >
         <button
           type="button"
@@ -3270,6 +3306,7 @@ export function LifestyleRiverCard({
       )}
       data-story-module="river"
       data-story-id={story.id}
+      data-story-brand={story.brandSlug}
     >
       <button
         type="button"
@@ -3326,64 +3363,6 @@ export {
   LifestyleStoryActions,
   VerticalVideoCarousel,
 };
-
-const TODAYS_PICKS_FRESHNESS_WINDOW_HOURS = 72;
-
-function getPersonalizedLeadSliderStories(
-  stories: LifestyleRiverStory[],
-  profile: LifestyleRiverProfile,
-  demoState: LifestyleDemoState,
-  config = baseDestinationConfigs.lifestyle,
-  count = 5,
-  includeCurrentFeed = false
-) {
-  const selected: LifestyleRiverStory[] = [];
-  const usedBrands = new Set<string>();
-  const personalizedStories = stories
-    .filter((story) => !/\.(?:mov|mp4|m4v|webm)$/i.test(story.title.trim()))
-    .map((story, index) => ({
-      story,
-      index,
-      score: getLifestyleScore(story, profile, demoState, config),
-    }))
-    .sort((a, b) => b.score - a.score || a.index - b.index)
-    .map(({ story }) => story);
-  const editorialStories = personalizedStories.filter((story) => !isCurrentFeedStory(story));
-  const currentArticleStories = personalizedStories.filter((story) => isCurrentFeedStory(story) && !story.videoUrl);
-  const currentVideoStories = personalizedStories.filter((story) => isCurrentFeedStory(story) && Boolean(story.videoUrl));
-
-  const addStories = (candidates: LifestyleRiverStory[]) => {
-    for (const story of candidates) {
-      if (usedBrands.has(story.brandSlug)) continue;
-      selected.push(story);
-      usedBrands.add(story.brandSlug);
-      if (selected.length === count) return true;
-    }
-
-    for (const story of candidates) {
-      if (selected.some((item) => item.id === story.id)) continue;
-      selected.push(story);
-      if (selected.length === count) return true;
-    }
-
-    return false;
-  };
-
-  if (!includeCurrentFeed) {
-    if (addStories(editorialStories.filter((story) => !story.videoUrl))) return selected;
-    addStories(currentArticleStories);
-    return selected;
-  }
-
-  addStories(editorialStories.slice(0, Math.max(0, count - 2)));
-  if (selected.length < count) addStories(currentArticleStories.slice(0, 1));
-  if (selected.length < count) addStories(currentVideoStories.slice(0, 1));
-  if (selected.length < count) {
-    addStories([...currentArticleStories, ...currentVideoStories, ...editorialStories]);
-  }
-
-  return selected;
-}
 
 function ReaderBrandFollowButton({
   story,
@@ -3487,6 +3466,113 @@ function getVehicleStoryLinkLabel(story: LifestyleRiverStory) {
   return format;
 }
 
+const readerRelatedFirstBatch = 8;
+const readerRelatedBatch = 4;
+// The related-cards rail ad changes every 2000px of scroll, like the home river rail.
+const readerRelatedAdRotationPx = 2000;
+
+/**
+ * Related story cards that end the article when the reader chooses "Related stories"
+ * over the continuous next story (APP_RULES › Reader modal). Every other story in the
+ * reader's queue appears, most related first, in the home river format; cards render
+ * in batches as the reader nears the end, like the river, and open in the same layer.
+ */
+function ReaderRelatedStories({
+  currentStory,
+  excludedStories,
+  stories,
+  savedIds,
+  layout,
+  onOpenStory,
+  onSave,
+}: {
+  currentStory: LifestyleRiverStory;
+  excludedStories: LifestyleRiverStory[];
+  stories: LifestyleRiverStory[];
+  savedIds: string[];
+  layout: RiverLayout;
+  onOpenStory: (storyId: string) => void;
+  onSave: (story: LifestyleRiverStory) => void;
+}) {
+  const [visibleCount, setVisibleCount] = React.useState(readerRelatedFirstBatch);
+  const [adRotation, setAdRotation] = React.useState(0);
+  const sentinelRef = React.useRef<HTMLDivElement | null>(null);
+  const sectionRef = React.useRef<HTMLDivElement | null>(null);
+  const relatedStories = React.useMemo(() => {
+    const excludedIds = new Set(excludedStories.map((story) => story.id));
+    return rankLifestyleRelatedStories(
+      currentStory,
+      stories.filter((story) => !excludedIds.has(story.id)),
+    );
+  }, [currentStory, excludedStories, stories]);
+  const hasMore = visibleCount < relatedStories.length;
+
+  React.useEffect(() => {
+    const node = sentinelRef.current;
+    const root = node?.closest<HTMLElement>("[data-reader-scroll-container]") ?? null;
+    if (!node || !hasMore) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisibleCount((count) => Math.min(count + readerRelatedBatch, relatedStories.length));
+        }
+      },
+      { root, rootMargin: "600px" },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [hasMore, relatedStories.length, visibleCount]);
+
+  React.useEffect(() => {
+    const section = sectionRef.current;
+    const root = section?.closest<HTMLElement>("[data-reader-scroll-container]");
+    if (!section || !root) return;
+    const update = () => {
+      const scrolledPast = root.getBoundingClientRect().top - section.getBoundingClientRect().top;
+      setAdRotation(Math.max(0, Math.floor(scrolledPast / readerRelatedAdRotationPx)));
+    };
+    update();
+    root.addEventListener("scroll", update, { passive: true });
+    return () => root.removeEventListener("scroll", update);
+  }, []);
+
+  if (!relatedStories.length) return null;
+  // Slot 0 is the article's own ad; the related rail starts on the next one.
+  const ad = getLifestyleReaderAd(currentStory, 1 + adRotation);
+  const adTopic = ad?.topics.includes(currentStory.topic) ? currentStory.topic : ad?.topics[0] ?? currentStory.topic;
+
+  return (
+    <div ref={sectionRef} className="mt-8 grid gap-x-[var(--layout-gap)] lg:grid-cols-[minmax(0,1fr)_var(--layout-rail)]">
+      <section aria-labelledby="reader-related-stories-title" data-reader-related-stories>
+        <div className="mb-4 flex items-center gap-3">
+          <h2 id="reader-related-stories-title" className="type-k1 text-primary">
+            Related stories
+          </h2>
+          <span className="h-px flex-1 bg-border" aria-hidden="true" />
+        </div>
+        <div className="grid gap-4">
+          {relatedStories.slice(0, visibleCount).map((story) => (
+            <LifestyleRiverCard
+              key={story.id}
+              story={story}
+              onOpen={() => onOpenStory(story.id)}
+              saved={savedIds.includes(story.id)}
+              onSave={() => onSave(story)}
+              layoutOverride={layout}
+            />
+          ))}
+        </div>
+        <div ref={sentinelRef} aria-hidden="true" className="h-px" />
+        <p className="sr-only" role="status" aria-live="polite">
+          {`Showing ${Math.min(visibleCount, relatedStories.length)} of ${relatedStories.length} related stories`}
+        </p>
+      </section>
+      {/* A direct grid item: it stretches the full card list, so the ad stays sticky beside it. */}
+      <ContentReaderAdvertisement key={ad?.id} ad={ad} currentTopic={adTopic} />
+    </div>
+  );
+}
+
 function LifestyleStoryReaderModal({
   stories,
   availableStories,
@@ -3581,6 +3667,10 @@ function LifestyleStoryReaderModal({
   }, [readerAvailableStoryPool]);
   const readerStories = readerQueueModel.stories;
   const [visibleReaderCount, setVisibleReaderCount] = React.useState(1);
+  // Next story (continuous queue) or related cards at the end of the article (APP_RULES › Reader modal).
+  const showRelatedAtArticleEnd = useReaderEndOfArticle() === "related";
+  // Related cards use the reader's home river format: list stays a list, every other layout shows cards.
+  const riverLayoutForRelated: RiverLayout = useRiverLayout() === "list" ? "list" : "cards";
   const [liveArticles, setLiveArticles] = React.useState<Record<string, ReaderArticleLoadState>>(() => (
     openStoryId && initialLiveArticle
       ? { [openStoryId]: { status: "ready", data: initialLiveArticle } }
@@ -4203,7 +4293,7 @@ function LifestyleStoryReaderModal({
     const node = sentinelRef.current;
     const root = scrollRef.current;
 
-    if (!node || !root || !openStoryId || visibleReaderCount >= storyQueue.length) return;
+    if (!node || !root || !openStoryId || showRelatedAtArticleEnd || visibleReaderCount >= storyQueue.length) return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -4216,7 +4306,7 @@ function LifestyleStoryReaderModal({
 
     observer.observe(node);
     return () => observer.disconnect();
-  }, [openStoryId, storyQueue.length, visibleReaderCount]);
+  }, [openStoryId, showRelatedAtArticleEnd, storyQueue.length, visibleReaderCount]);
 
   React.useEffect(() => {
     const root = scrollRef.current;
@@ -4518,6 +4608,7 @@ function LifestyleStoryReaderModal({
           onSelectMastheadItem={selectReaderMastheadItem}
           onSelectFilter={selectReaderFilter}
           onClose={onClose}
+          showEndOfArticleToggle
         />
 
         <div
@@ -4715,9 +4806,11 @@ function LifestyleStoryReaderModal({
                         </div>
                         {!useInterReaderTypography ? (
                           <>
-                            <h2 className="headline type-t1">
-                              {story.title}
-                            </h2>
+                            <div data-story-brand={story.brandSlug}>
+                              <h2 className="headline type-t1">
+                                {story.title}
+                              </h2>
+                            </div>
                             {readerActionBar}
                           </>
                         ) : null}
@@ -4824,7 +4917,20 @@ function LifestyleStoryReaderModal({
               );
             })}
 
-            <div ref={sentinelRef} className="flex justify-center py-8">
+            {showRelatedAtArticleEnd && visibleReaderStories.length ? (
+              <ReaderRelatedStories
+                key={visibleReaderStories[visibleReaderStories.length - 1].id}
+                currentStory={visibleReaderStories[visibleReaderStories.length - 1]}
+                excludedStories={visibleReaderStories}
+                stories={storyQueue}
+                savedIds={savedIds}
+                layout={riverLayoutForRelated}
+                onOpenStory={selectReaderStory}
+                onSave={onSave}
+              />
+            ) : null}
+
+            <div ref={sentinelRef} className={cn("flex justify-center py-8", showRelatedAtArticleEnd && "hidden")}>
               {visibleReaderCount < storyQueue.length ? (
                 <p className="text-sm text-[var(--hp-text-ui)]">Loading the next story...</p>
               ) : (
@@ -7029,6 +7135,7 @@ function LifestyleRiverHomePage({
               scrimDirection="left-to-right"
               editionLabel={shouldUseTodaysPicks ? (isShowingLatestAvailableStories ? "Latest available" : "Today’s Picks") : undefined}
               initialStoryId={leadStory.id}
+              getImagePreload={getLifestyleRiverImagePreload}
               renderImage={(story, _index, active) => (
                 <LifestyleRiverImage
                   story={story}
@@ -7109,6 +7216,7 @@ function LifestyleRiverHomePage({
                   layoutMode={riverLayout}
                   editionLabel={shouldUseTodaysPicks ? (isShowingLatestAvailableStories ? "Latest available" : "Today’s Picks") : undefined}
                   initialStoryId={leadStory.id}
+                  getImagePreload={getLifestyleRiverImagePreload}
                   renderImage={(story, _index, active) => (
                     <LifestyleRiverImage
                       story={story}
@@ -7175,6 +7283,7 @@ function LifestyleRiverHomePage({
                           layoutMode={riverLayout}
                           editionLabel={shouldUseTodaysPicks ? (isShowingLatestAvailableStories ? "Latest available" : "Today’s Picks") : undefined}
                           initialStoryId={leadStory.id}
+                          getImagePreload={getLifestyleRiverImagePreload}
                           renderImage={(story, _index, active) => (
                             <LifestyleRiverImage
                               story={story}
@@ -7738,7 +7847,7 @@ function LifestyleRiverHomePage({
                                 loading="lazy"
                                 className="h-full w-full object-cover object-top"
                                 style={{ objectPosition: "center top" }}
-                                unoptimized
+                                unoptimized={!canOptimizeImageSrc(story.image)}
                               />
                             </span>
                             <span className="block p-3">
@@ -8175,6 +8284,11 @@ export function HomePageTemplate({
   blocksHomepage = false,
   singleBrandName,
   riverLoading = false,
+  navLinkLabelOverrides,
+  mastheadDescriptorOverride,
+  utilitySectionsOverride,
+  utilityBrandMenuGroupsOverride,
+  mobileSectionsOverride,
 }: HomePageTemplateProps = {}) {
   const { brand, colorMode } = useTheme();
   const { account } = useReaderAccount();
@@ -8664,6 +8778,8 @@ export function HomePageTemplate({
         darkMode={useVideosDarkHeader}
         hideDestinationNav={Boolean(singleBrandName)}
         overBanner={hearstPlusHomeBanner}
+        sectionsOverride={utilitySectionsOverride}
+        brandMenuGroupsOverride={utilityBrandMenuGroupsOverride}
       />
 
       {/* Main Nav — full width background, content constrained */}
@@ -8673,8 +8789,13 @@ export function HomePageTemplate({
         onFilterChange={handleLifestyleFilterChange}
         selectedBrand={selectedBrand}
         navLinksOverride={navLinksOverride}
+        navLinkLabelOverrides={navLinkLabelOverrides}
         navLinkHrefOverrides={navLinkHrefOverrides}
         mastheadLogoOverride={mastheadLogoOverride}
+        mastheadDescriptorOverride={mastheadDescriptorOverride}
+        mobileSectionsOverride={mobileSectionsOverride ?? utilitySectionsOverride}
+        mobileBrandGroupsOverride={utilityBrandMenuGroupsOverride?.all}
+        mobileActiveSectionLabel={utilitySectionsOverride ? activeDestinationOverride : undefined}
         extendBannerUnderUtilityBar={hearstPlusHomeBanner}
         showRiverLayoutToggle
         includeVideos={hasScopedVideoFeed}

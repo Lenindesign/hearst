@@ -29,14 +29,36 @@ import {
 import { cn } from "@/lib/utils";
 import { useTheme } from "@/components/theme-provider";
 
-type HearstDestinationSection = {
+export type HearstDestinationSection = {
   mode: UtilityDestinationMode;
   label: string;
   href: string;
   hasBrandMenu?: boolean;
 };
 
-type UtilityDestinationMode = HearstDestinationMode | "local-news" | "entertainment-culture" | "international";
+/** `interest:` modes exist only on the taxonomy preview route (sectionsOverride). */
+type UtilityDestinationMode = HearstDestinationMode | "local-news" | "entertainment-culture" | "international" | "more" | `interest:${string}`;
+
+/** One headed group of brands in a destination menu. */
+export type UtilityBrandMenuGroup = {
+  mode: string;
+  label: string;
+  description: string;
+  /** "Explore …" link in the All menu; groups without a page omit it. */
+  href?: string;
+  brands: readonly { brand: string; brandSlug: string }[];
+};
+
+/** One link in a plain link menu, such as the taxonomy preview's More menu. */
+export type UtilityMenuLink = { label: string; href: string; description?: string };
+
+/** Replaces the brand menus: `all` for the All menu, `byMode` for each section's own menu. */
+export type UtilityBrandMenuGroups = {
+  all: UtilityBrandMenuGroup[];
+  byMode: Partial<Record<string, UtilityBrandMenuGroup[]>>;
+  /** Sections whose menu is a plain list of links instead of brands (taxonomy preview: More). */
+  linksByMode?: Partial<Record<string, UtilityMenuLink[]>>;
+};
 
 export const hearstDestinationSections = [
   { mode: "all", label: "All", href: getHearstDestinationRoute("all"), hasBrandMenu: true },
@@ -68,6 +90,14 @@ const brandSectionDescriptions: Record<HearstBrandSection, string> = {
   flux: "Fashion, culture and design",
   ew: "Fitness, health, science and gear",
 };
+
+const defaultBrandMenuGroups: UtilityBrandMenuGroup[] = brandMenuSections.map((section) => ({
+  mode: section.mode,
+  label: section.label,
+  description: brandSectionDescriptions[section.mode],
+  href: getHearstDestinationRoute(section.mode),
+  brands: getHearstSectionBrands(section.mode),
+}));
 
 const localNewsOptions = [
   { label: "TV Stations", href: "/hearst-plus/local-news/#tv-stations", description: "Hearst Television feeds" },
@@ -127,6 +157,10 @@ export interface UtilityBarProps {
   hideDestinationNav?: boolean;
   /** The page's banner runs up behind the bar: transparent at the top, solid once the page scrolls. */
   overBanner?: boolean;
+  /** Replaces the destination sections (first entry is All). Used only by the taxonomy preview route. */
+  sectionsOverride?: HearstDestinationSection[];
+  /** Replaces the brand menus that go with sectionsOverride. */
+  brandMenuGroupsOverride?: UtilityBrandMenuGroups;
 }
 
 export function UtilityBar({
@@ -137,7 +171,10 @@ export function UtilityBar({
   darkMode: darkModeProp = false,
   hideDestinationNav = false,
   overBanner = false,
+  sectionsOverride,
+  brandMenuGroupsOverride,
 }: UtilityBarProps) {
+  const destinationSections = sectionsOverride ?? hearstDestinationSections;
   const { brand, colorMode } = useTheme();
   // Videos and the Flux destination masthead use a knockout utility bar so the strip
   // matches the dark masthead instead of inheriting Flux's blue primary color.
@@ -184,21 +221,25 @@ export function UtilityBar({
     return () => window.removeEventListener("scroll", update);
   }, [overBanner]);
   const transparent = overBanner && !scrolled;
-  const openSection = hearstDestinationSections.find((section) => section.mode === openDestinationMenu);
-  const allDestinationSection = hearstDestinationSections[0];
+  const openSection = destinationSections.find((section) => section.mode === openDestinationMenu);
+  const allDestinationSection = destinationSections[0];
   const allDestinationIsActive = allDestinationSection.label === activeDestinationLabel;
   const allDestinationIsOpen = allDestinationSection.mode === openDestinationMenu;
-  const visibleBrandSections = openDestinationMenu === "all"
-    ? brandMenuSections
-    : brandMenuSections.filter((section) => section.mode === openDestinationMenu);
+  const visibleBrandSections = brandMenuGroupsOverride
+    ? (openDestinationMenu === "all" ? brandMenuGroupsOverride.all : brandMenuGroupsOverride.byMode[openDestinationMenu ?? ""] ?? [])
+    : openDestinationMenu === "all"
+      ? defaultBrandMenuGroups
+      : defaultBrandMenuGroups.filter((section) => section.mode === openDestinationMenu);
   const isLocalNewsMenu = openDestinationMenu === "local-news";
   const isEntertainmentCultureMenu = openDestinationMenu === "entertainment-culture";
   const isLifestyleMenu = openDestinationMenu === "lifestyle";
   const isInternationalMenu = openDestinationMenu === "international";
+  const linkMenu = openDestinationMenu ? brandMenuGroupsOverride?.linksByMode?.[openDestinationMenu] : undefined;
   const isFourColumnBrandMenu =
     openDestinationMenu === "autos" ||
     openDestinationMenu === "flux" ||
-    openDestinationMenu === "ew";
+    openDestinationMenu === "ew" ||
+    Boolean(openDestinationMenu?.startsWith("interest:"));
   const isConceptMenu = openDestinationMenu === "all" || isLifestyleMenu || isInternationalMenu;
   // The utility strip may use a dark treatment for a brand masthead (for
   // example Flux), but dropdown surfaces follow the reader's actual theme.
@@ -230,8 +271,8 @@ export function UtilityBar({
     mode: UtilityDestinationMode | null,
     trigger: HTMLElement,
   ) => {
-    const previousModeIndex = hearstDestinationSections.findIndex((section) => section.mode === openDestinationMenu);
-    const nextModeIndex = hearstDestinationSections.findIndex((section) => section.mode === mode);
+    const previousModeIndex = destinationSections.findIndex((section) => section.mode === openDestinationMenu);
+    const nextModeIndex = destinationSections.findIndex((section) => section.mode === mode);
     if (previousModeIndex >= 0 && nextModeIndex >= 0 && previousModeIndex !== nextModeIndex) {
       setMenuSlideDirection(nextModeIndex > previousModeIndex ? "right" : "left");
     }
@@ -349,7 +390,7 @@ export function UtilityBar({
             className="h-full min-w-0 flex-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             <div className="flex h-full min-w-max items-center gap-1 px-0.5">
-            {hearstDestinationSections.slice(1).map((section) => {
+            {destinationSections.slice(1).map((section) => {
               const isActive = section.label === activeDestinationLabel;
               const isOpen = section.mode === openDestinationMenu;
               const menuMode = section.hasBrandMenu ? section.mode : null;
@@ -487,6 +528,8 @@ export function UtilityBar({
                     ? "A&E Family brands"
                     : isInternationalMenu
                     ? "Hearst around the world"
+                    : linkMenu
+                    ? "More from Hearst"
                     : `${openSection.label} brands`}
               </p>
               {openDestinationMenu === "all" || isLifestyleMenu ? <p className={cn("mt-1 max-w-xl text-sm font-normal leading-5", menuDarkMode ? "text-white/75" : "text-slate-600", isConceptMenu && "mt-0 min-w-0 max-w-full truncate")}>{openDestinationMenu === "all" ? "Find stories and publications by what you love." : brandSectionDescriptions.lifestyle}</p> : isInternationalMenu ? <p className={cn("mt-0 min-w-0 max-w-full truncate text-sm font-normal leading-5", menuDarkMode ? "text-white/75" : "text-slate-600")}>Discover trusted Hearst publications from seven countries.</p> : null}
@@ -506,7 +549,26 @@ export function UtilityBar({
               ) : null}
               </div>
             </div>
-            <div className={cn("grid gap-5", openDestinationMenu === "all" && "sm:grid-cols-2 lg:grid-cols-4")}>
+            {linkMenu ? (
+              <div className="grid gap-1 sm:grid-cols-3">
+                {linkMenu.map((menuLink) => (
+                  <LinkComponent
+                    key={menuLink.href}
+                    href={menuLink.href}
+                    variant="neutral"
+                    underline={false}
+                    size="sm"
+                    role="menuitem"
+                    onClick={() => setOpenDestinationMenu(null)}
+                    className={cn("h-auto min-h-11 w-full flex-col items-start justify-center gap-0.5 rounded-lg px-3 py-2 text-left", menuDarkMode ? "text-white hover:bg-white/10 hover:text-white" : "text-slate-900 hover:bg-slate-100 hover:text-slate-950")}
+                  >
+                    <span className="text-sm font-semibold">{menuLink.label}</span>
+                    {menuLink.description ? <span className={cn("text-xs font-normal", menuDarkMode ? "text-white/70" : "text-slate-600")}>{menuLink.description}</span> : null}
+                  </LinkComponent>
+                ))}
+              </div>
+            ) : null}
+            <div className={cn("grid gap-5", openDestinationMenu === "all" && "sm:grid-cols-2", openDestinationMenu === "all" && (visibleBrandSections.length === 5 ? "lg:grid-cols-5" : "lg:grid-cols-4"))}>
               {isLocalNewsMenu ? (
                 <section aria-labelledby="hearst-brand-menu-local-news">
                   <div className="mb-2">
@@ -767,9 +829,9 @@ export function UtilityBar({
                       </p>
                     </div>
                   ) : null}
-                  {openDestinationMenu === "all" ? (
+                  {openDestinationMenu === "all" && section.href ? (
                     <LinkComponent
-                      href={getHearstDestinationRoute(section.mode)}
+                      href={section.href}
                       variant="neutral"
                       underline={false}
                       size="sm"
@@ -779,13 +841,17 @@ export function UtilityBar({
                     >
                       Explore {section.label}
                     </LinkComponent>
+                  ) : openDestinationMenu === "all" ? (
+                    <p className={cn("mb-1 flex min-h-8 items-center px-2 text-sm font-bold", menuDarkMode ? "text-white" : "text-slate-900")}>
+                      {section.label}
+                    </p>
                   ) : null}
-                  {(openDestinationMenu === "all" || isLifestyleMenu) ? <p id={`hearst-brand-menu-${section.mode}`} className={cn("mb-2 text-xs font-semibold leading-5", menuDarkMode ? "text-white/75" : "text-slate-600")}>{brandSectionDescriptions[section.mode]}</p> : null}
+                  {(openDestinationMenu === "all" || isLifestyleMenu) ? <p id={`hearst-brand-menu-${section.mode}`} className={cn("mb-2 text-xs font-semibold leading-5", menuDarkMode ? "text-white/75" : "text-slate-600")}>{section.description}</p> : null}
                   <div className={cn(
                     "grid gap-1",
                     (isLifestyleMenu || isFourColumnBrandMenu) && "sm:grid-cols-2 lg:grid-cols-4",
                   )}>
-                    {getHearstSectionBrands(section.mode).map((menuBrand) => {
+                    {section.brands.map((menuBrand) => {
                       const isSelectedBrand = selectedBrand?.slug === menuBrand.brandSlug;
 
                       return (

@@ -18,6 +18,8 @@ import { useScrollParallax } from "@/components/hearst-plus/use-scroll-parallax"
 import { formatVideoDuration } from "@/components/hearst-plus/video-format";
 import { getHearstAutoResearchCarRating } from "@/lib/hearst-auto-research-cars";
 
+export type CarouselImagePreload = { src: string; srcSet?: string; sizes?: string };
+
 export type FeaturedStoryCarouselProps = {
   className?: string;
   stories: LifestyleRiverStory[];
@@ -32,6 +34,11 @@ export type FeaturedStoryCarouselProps = {
     index: number,
     active: boolean,
   ) => React.ReactNode;
+  /**
+   * The source the next and previous slides are warmed with. Must match what `renderImage` requests,
+   * or the slide downloads twice. Defaults to `story.image` for slides that render a plain `<img>`.
+   */
+  getImagePreload?: (story: LifestyleRiverStory) => CarouselImagePreload | undefined;
   editionLabel?: string;
   initialStoryId?: string;
   getCommentCount?: (story: LifestyleRiverStory) => number;
@@ -54,24 +61,29 @@ function defaultIsCurrentStory(story: LifestyleRiverStory) {
   return story.id.startsWith("live-");
 }
 
-function ResearchCarRating({ rating, lightMode }: { rating: string; lightMode: boolean }) {
+function ResearchCarRating({ rating, foreground }: { rating: string; foreground: string }) {
   const [score, denominator = "10"] = rating.split("/");
 
   return (
-    <span className={cn(
-      "flex shrink-0 flex-col items-center text-center",
-      lightMode ? "text-[var(--palette-content-brand,var(--brand-primary))]" : "text-white",
-    )} aria-label={`Car and Driver rating ${rating}`}>
+    <span
+      className="flex shrink-0 flex-col items-center text-center"
+      style={{ color: foreground }}
+      aria-label={`Car and Driver rating ${rating}`}
+    >
       <span className="flex items-baseline font-extrabold tabular-nums leading-none">
         <span className="text-[28px]">{score}</span>
         <span className="text-sm">/{denominator}</span>
       </span>
-      <span className={cn("mt-1 inline-flex items-center gap-1 text-[10px] font-semibold leading-none", lightMode ? "opacity-85" : "text-white/85")}>
+      <span className="mt-1 inline-flex items-center gap-1 text-[10px] font-semibold leading-none opacity-85">
         <Image src="/cd.svg" alt="" width={12} height={12} aria-hidden="true" />
         Rating
       </span>
     </span>
   );
+}
+
+function defaultImagePreload(story: LifestyleRiverStory): CarouselImagePreload | undefined {
+  return story.image ? { src: story.image } : undefined;
 }
 
 export function FeaturedStoryCarousel({
@@ -81,6 +93,7 @@ export function FeaturedStoryCarousel({
   scrimDirection = "bottom",
   cardColors = { background: "black", foreground: "white" },
   renderImage,
+  getImagePreload = defaultImagePreload,
   editionLabel,
   initialStoryId,
   getCommentCount = defaultCommentCount,
@@ -152,11 +165,10 @@ export function FeaturedStoryCarousel({
       (activeIndex - 1 + stories.length) % stories.length;
     const nextIndex = (activeIndex + 1) % stories.length;
 
-    return [
-      stories[previousIndex]?.image,
-      stories[nextIndex]?.image,
-    ].filter((src): src is string => Boolean(src));
-  }, [activeIndex, hasMultipleStories, stories]);
+    return [stories[previousIndex], stories[nextIndex]]
+      .map((story) => (story ? getImagePreload(story) : undefined))
+      .filter((source): source is CarouselImagePreload => Boolean(source?.src));
+  }, [activeIndex, getImagePreload, hasMultipleStories, stories]);
 
   React.useEffect(() => {
     if (editionLabel && stories.length > 0) onEditionImpression?.();
@@ -183,9 +195,12 @@ export function FeaturedStoryCarousel({
       return;
     }
 
-    adjacentPreloadSources.forEach((src) => {
+    adjacentPreloadSources.forEach(({ src, srcSet, sizes }) => {
       const preloadImage = new window.Image();
       preloadImage.decoding = "async";
+      // sizes and srcset go first so the browser picks the same candidate the slide will.
+      if (sizes) preloadImage.sizes = sizes;
+      if (srcSet) preloadImage.srcset = srcSet;
       preloadImage.src = src;
     });
   }, [adjacentPreloadSources]);
@@ -498,6 +513,7 @@ export function FeaturedStoryCarousel({
                 data-carousel-clone={isClone ? "true" : undefined}
                 data-media-kind={story.videoUrl ? "video" : "article"}
                 data-story-id={story.id}
+                data-story-brand={story.brandSlug}
                 data-story-module="featured-story"
               >
                 <button
@@ -621,7 +637,7 @@ export function FeaturedStoryCarousel({
                   {researchCarRating ? (
                     <div className="flex min-w-0 items-end justify-between gap-3">
                       <h2 className={cn("min-w-0 flex-1 decoration-2 underline-offset-4 group-hover/featured-slide:underline group-focus-visible/featured-slide:underline", carouselHeadlineColor, headlineClassName)}>{story.title}</h2>
-                      <ResearchCarRating rating={researchCarRating} lightMode={colorMode === "light"} />
+                      <ResearchCarRating rating={researchCarRating} foreground={cardColors.foreground} />
                     </div>
                   ) : (
                     <h2 className={cn("decoration-2 underline-offset-4 group-hover/featured-slide:underline group-focus-visible/featured-slide:underline", carouselHeadlineColor, headlineClassName)}>{story.title}</h2>

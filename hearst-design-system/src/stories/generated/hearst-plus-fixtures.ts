@@ -20,18 +20,18 @@ export const storybookFixtureData = {
   "lifestyle": {
     "stories": [
       {
-        "id": "cosmopolitan-style-beauty-fashion-g69266975-stocking-stuffers-women",
+        "id": "cosmopolitan-style-beauty-fashion-g69112035-gifts-for-pregnant-women",
         "brand": "Cosmopolitan",
         "brandSlug": "cosmopolitan",
         "topic": "Style Beauty",
-        "title": "50 Stocking Stuffers for Women That Prove Great Things Come in Small Packages",
-        "summary": "Tiny and perfect!!",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/8b110eb4-2d12-4d72-b939-170ba82fbd92.png",
-        "imageCredit": "Design by Cosmopolitan",
-        "byline": "Megan Uy, Hannah Oh",
+        "title": "These 25 Gifts for Pregnant Women Are as Sweet as They Are Useful",
+        "summary": "Naps not included, sadly.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/a18c859e-83f3-4d32-b9b4-545916ab3021.png",
+        "imageCredit": "Cosmopolitan",
+        "byline": "Kim Duong, Megan Schaltegger, Hannah Oh",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T00:13:00.000Z",
-        "sourceUrl": "https://www.cosmopolitan.com/style-beauty/fashion/g69266975/stocking-stuffers-women/",
+        "publishedAt": "2026-12-04T23:16:52.000Z",
+        "sourceUrl": "https://www.cosmopolitan.com/style-beauty/fashion/g69112035/gifts-for-pregnant-women/",
         "popularity": 100,
         "signal": "Most Popular",
         "tags": [
@@ -39,24 +39,24 @@ export const storybookFixtureData = {
           "cosmopolitan",
           "style",
           "beauty",
-          "stocking",
-          "stuffers"
+          "these",
+          "gifts"
         ],
-        "age": 16
+        "age": 19
       },
       {
-        "id": "cosmopolitan-style-beauty-beauty-a74425644-best-beauty-advent-calendars-2026",
+        "id": "cosmopolitan-style-beauty-fashion-g62964861-best-sister-gift-ideas",
         "brand": "Cosmopolitan",
         "brandSlug": "cosmopolitan",
         "topic": "Style Beauty",
-        "title": "Let’s Be Real: Beauty Advent Calendars Can Be a Scam—I Found 7 With an Actually Good Value",
-        "summary": "Tested and approved by a beauty editor.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/b1857012-7b6f-4bdd-96dd-e416dd450cf3.png",
-        "imageCredit": "Product Shot Image",
-        "byline": "Beth Gillette",
+        "title": "55 Best Sister Gifts You Probably Haven’t Thought of Yet",
+        "summary": "This may or may not also turn into a shopping spree for yourself…",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/51a923d1-f9e2-42bc-a2dc-47a4f2668603.png",
+        "imageCredit": "Design by Cosmopolitan",
+        "byline": "Megan Uy, Hannah Oh",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:42:48.000Z",
-        "sourceUrl": "https://www.cosmopolitan.com/style-beauty/beauty/a74425644/best-beauty-advent-calendars-2026/",
+        "publishedAt": "2026-12-04T22:45:00.000Z",
+        "sourceUrl": "https://www.cosmopolitan.com/style-beauty/fashion/g62964861/best-sister-gift-ideas/",
         "popularity": 99,
         "signal": "Trending",
         "tags": [
@@ -64,73 +64,73 @@ export const storybookFixtureData = {
           "cosmopolitan",
           "style",
           "beauty",
-          "real",
-          "advent"
+          "best",
+          "sister"
         ],
-        "age": 17
+        "age": 20
       },
       {
-        "id": "cosmopolitan-style-beauty-fashion-a74376971-fitness-gifts",
+        "id": "cosmopolitan-entertainment-tv-a74616869-secret-lives-of-mormon-wives-phoenix",
         "brand": "Cosmopolitan",
         "brandSlug": "cosmopolitan",
-        "topic": "Style Beauty",
-        "title": "30 Fitness Gifts for the Friend Who Never Skips a Workout",
-        "summary": "If they love to break a sweat, keep reading!",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/8b1b1d2d-b011-4e06-9fb3-02ed5d918a23.png",
-        "imageCredit": "Cosmopolitan",
-        "byline": "Megan Schaltegger, Jade Biggs, Isabella Silvers",
+        "topic": "Entertainment",
+        "title": "A New ‘Secret Lives of Mormon Wives’ Spinoff Is Reportedly Headed to Phoenix",
+        "summary": "Here’s what we know about the rumors.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/47b8d861-ae1a-4e49-a9e5-ecd3090e5c1c.jpeg",
+        "imageCredit": "JC Olivera",
+        "byline": "Samantha Olson",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-13T22:19:40.000Z",
-        "sourceUrl": "https://www.cosmopolitan.com/style-beauty/fashion/a74376971/fitness-gifts/",
+        "publishedAt": "2026-12-04T22:40:19.000Z",
+        "sourceUrl": "https://www.cosmopolitan.com/entertainment/tv/a74616869/secret-lives-of-mormon-wives-phoenix/",
         "popularity": 98,
         "signal": "Editor Pick",
         "tags": [
-          "style beauty",
+          "entertainment",
           "cosmopolitan",
-          "style",
-          "beauty",
-          "fitness",
-          "gifts"
+          "secret",
+          "lives",
+          "mormon",
+          "wives"
         ],
-        "age": 18
+        "age": 20
       },
       {
-        "id": "country-living-home-maintenance-a74415489-german-onion-method-warmer-home",
+        "id": "country-living-diy-crafts-a74481559-25-days-of-christmas-surprises-2026",
         "brand": "Country Living",
         "brandSlug": "country-living",
-        "topic": "Home Maintenance",
-        "title": "This German “Onion” Trick Could Help You Stay Warm Without Turning Up the Heat",
-        "summary": "It could be the answer to those soaring heating bills",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/0c91cfe4-8d3f-420f-ba73-606ed3984c1b.jpg",
-        "imageCredit": "Bonfanti Diego",
-        "byline": "Lisa Joyner",
+        "topic": "Diy Crafts",
+        "title": "25 Days of Christmas Surprises from Country Living",
+        "summary": "Missed a day from our holiday newsletter series? Catch up on daily holiday crafts, recipes, decorating ideas, and more.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/clx110120wellcrossstitch-01-1601667559.jpg",
+        "imageCredit": "Brian Woodcock for Country Living",
+        "byline": "Terri Robertson",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T15:00:00.000Z",
-        "sourceUrl": "https://www.countryliving.com/home-maintenance/a74415489/german-onion-method-warmer-home/",
+        "publishedAt": "2026-12-05T17:00:00.000Z",
+        "sourceUrl": "https://www.countryliving.com/diy-crafts/a74481559/25-days-of-christmas-surprises-2026/",
         "popularity": 72,
         "signal": "Most Popular",
         "tags": [
-          "home maintenance",
+          "diy crafts",
           "country living",
-          "home",
-          "maintenance",
-          "this",
-          "german"
+          "crafts",
+          "days",
+          "christmas",
+          "surprises"
         ],
         "age": 1
       },
       {
-        "id": "country-living-food-drinks-salad-side-dish-recipes-a74252817-molasses-and-orange-roasted-carrots",
+        "id": "country-living-food-drinks-holiday-recipes-a74263602-spiced-molasses-milk-recipe",
         "brand": "Country Living",
         "brandSlug": "country-living",
         "topic": "Food Drinks",
-        "title": "Molasses-and-Orange-Roasted Carrots",
-        "summary": "Dark molasses and bright orange juice make a glossy, gently spiced glaze for tender roasted carrots, finished with toasted walnuts and fresh mint.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/b50c8a8e-ad32-48ca-80a4-9c35b2d5eea6.jpg",
+        "title": "Spiced Molasses Milk",
+        "summary": "Dark molasses and warming spices turn a mug of milk into a cozy cold-weather treat.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/3112dcf4-0b83-408d-b7b8-eb1ff1f14c26.jpg",
         "imageCredit": "Becky Luigart-Stayner for Country Living",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T14:00:00.000Z",
-        "sourceUrl": "https://www.countryliving.com/food-drinks/salad-side-dish-recipes/a74252817/molasses-and-orange-roasted-carrots/",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T16:00:00.000Z",
+        "sourceUrl": "https://www.countryliving.com/food-drinks/holiday-recipes/a74263602/spiced-molasses-milk-recipe/",
         "popularity": 71,
         "signal": "Trending",
         "tags": [
@@ -138,409 +138,410 @@ export const storybookFixtureData = {
           "country living",
           "food",
           "drinks",
-          "molasses-and-orange-roasted",
-          "carrots"
+          "spiced",
+          "molasses"
         ],
         "age": 2
       },
       {
-        "id": "country-living-home-design-decorating-ideas-a74313832-dining-room-items-remove",
+        "id": "country-living-home-design-decorating-ideas-a74536470-vintage-christmas-decorations-diy",
         "brand": "Country Living",
         "brandSlug": "country-living",
         "topic": "Home",
-        "title": "5 Items That Never Belong in Your Dining Room, According to Designers",
-        "summary": "Say goodbye to these things before your holiday guests arrive.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/20f74f6b-993a-4c94-9f85-a1473c68d4b7.jpg",
-        "imageCredit": "BRIE WILLIAMS",
-        "byline": "Sarah Lyon",
+        "title": "14 Vintage Christmas Decorations You Can Make From Thrifted Finds",
+        "summary": "Here’s your excuse to hit the antiques mall.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/12f28ffa-dff4-4d36-ad50-0e472c5386dd.jpg",
+        "imageCredit": "Dylan Chandler for Country Living, styling by Matthew Gleason",
+        "byline": "Rachel Hardage Barrett",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T14:00:00.000Z",
-        "sourceUrl": "https://www.countryliving.com/home-design/decorating-ideas/a74313832/dining-room-items-remove/",
+        "publishedAt": "2026-12-05T15:00:00.000Z",
+        "sourceUrl": "https://www.countryliving.com/home-design/decorating-ideas/a74536470/vintage-christmas-decorations-diy/",
         "popularity": 70,
         "signal": "Editor Pick",
         "tags": [
           "home",
           "country living",
-          "items",
-          "that",
-          "never",
-          "belong"
-        ],
-        "age": 2
-      },
-      {
-        "id": "delish-food-a74400949-fast-food-chains-food-safety-violations",
-        "brand": "Delish",
-        "brandSlug": "delish",
-        "topic": "Food",
-        "title": "5 Restaurant Chains With Troubling Food Safety Records",
-        "summary": "Let's just say the health department had a few notes.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/6064182e-0671-47e8-8f77-852e7e6a0b34.jpeg",
-        "imageCredit": "Jetta Productions/Walter Hodges",
-        "byline": "Amanda Mactas",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T15:42:17.000Z",
-        "sourceUrl": "https://www.delish.com/food/a74400949/fast-food-chains-food-safety-violations/",
-        "popularity": 90,
-        "signal": "Most Popular",
-        "tags": [
-          "food",
-          "delish",
-          "restaurant",
-          "chains",
-          "with",
-          "troubling"
-        ],
-        "age": 0
-      },
-      {
-        "id": "delish-food-a74416016-best-healthy-fast-food-salads-dietitians",
-        "brand": "Delish",
-        "brandSlug": "delish",
-        "topic": "Food",
-        "title": "The 5 Healthiest Fast Food Salads, According To Nutritionists",
-        "summary": "A drive-thru doesn’t have to derail your diet.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/aa82513d-b62b-4e60-803b-c6c70debc694.jpeg",
-        "imageCredit": "kckate16",
-        "byline": "Gabby Romero",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T15:27:09.000Z",
-        "sourceUrl": "https://www.delish.com/food/a74416016/best-healthy-fast-food-salads-dietitians/",
-        "popularity": 89,
-        "signal": "Trending",
-        "tags": [
-          "food",
-          "delish",
-          "healthiest",
-          "fast",
-          "salads"
-        ],
-        "age": 1
-      },
-      {
-        "id": "delish-food-a74400425-drinking-tea-too-hot-heart-vascular-disease",
-        "brand": "Delish",
-        "brandSlug": "delish",
-        "topic": "Food",
-        "title": "Drinking Tea Too Hot Could Be Bad For Your Health—Here's What To Know",
-        "summary": "Your morning cup might benefit from a little patience.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c0bcd95f-c11c-49ae-8a1b-480ecd9e249b.jpeg",
-        "imageCredit": "MarioGuti",
-        "byline": "Amanda Mactas",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T13:00:00.000Z",
-        "sourceUrl": "https://www.delish.com/food/a74400425/drinking-tea-too-hot-heart-vascular-disease/",
-        "popularity": 88,
-        "signal": "Editor Pick",
-        "tags": [
-          "food",
-          "delish",
-          "drinking",
-          "could",
-          "your",
-          "health"
+          "vintage",
+          "christmas",
+          "decorations",
+          "make"
         ],
         "age": 3
       },
       {
-        "id": "good-housekeeping-entertainment-celebrity-news-a74414570-stanley-tucci-holiday-hosting-tips-exclusive-interview",
+        "id": "delish-food-news-a74620002-blue-bunny-ice-cream-new-recipe-ingredient-changes",
+        "brand": "Delish",
+        "brandSlug": "delish",
+        "topic": "Food News",
+        "title": "Blue Bunny Is Rethinking Its Ice Cream Recipes After More Than 90 Years In Business",
+        "summary": "Here's the scoop on what’s getting cut.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/33cc8d02-7995-49b6-a49e-46227dc6cddb.png",
+        "imageCredit": "Blue Bunny",
+        "byline": "Sean Abrams",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T17:16:07.000Z",
+        "sourceUrl": "https://www.delish.com/food-news/a74620002/blue-bunny-ice-cream-new-recipe-ingredient-changes/",
+        "popularity": 90,
+        "signal": "Most Popular",
+        "tags": [
+          "food news",
+          "delish",
+          "food",
+          "news",
+          "blue",
+          "bunny"
+        ],
+        "age": 1
+      },
+      {
+        "id": "delish-food-news-a74619847-great-british-baking-show-2026-holiday-specials-cast-release-dates",
+        "brand": "Delish",
+        "brandSlug": "delish",
+        "topic": "Food News",
+        "title": "The Great British Baking Show Is Bringing Back Fan Favorites For Its Holiday Specials—Here’s Who’s Returning",
+        "summary": "A few familiar faces are dusting off their aprons.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/285ab186-bb54-4408-a379-2d831cc85000.jpeg",
+        "imageCredit": "Justin Goff Photos",
+        "byline": "Sean Abrams",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T16:08:26.000Z",
+        "sourceUrl": "https://www.delish.com/food-news/a74619847/great-british-baking-show-2026-holiday-specials-cast-release-dates/",
+        "popularity": 89,
+        "signal": "Trending",
+        "tags": [
+          "food news",
+          "delish",
+          "food",
+          "news",
+          "great",
+          "british"
+        ],
+        "age": 2
+      },
+      {
+        "id": "delish-food-news-a74615844-ina-garten-biggest-dinner-party-mistake-hosting-tips",
+        "brand": "Delish",
+        "brandSlug": "delish",
+        "topic": "Food News",
+        "title": "Ina Garten Admits Her Biggest Dinner Party Mistake—And It Changed The Way She Hosts",
+        "summary": "The Barefoot Contessa has learned to let things slide.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5d5a0258-373c-4c8f-8ee4-1ae8bd7c6aec.jpeg",
+        "imageCredit": "NBC",
+        "byline": "Samantha MacAvoy",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T15:35:08.000Z",
+        "sourceUrl": "https://www.delish.com/food-news/a74615844/ina-garten-biggest-dinner-party-mistake-hosting-tips/",
+        "popularity": 88,
+        "signal": "Editor Pick",
+        "tags": [
+          "food news",
+          "delish",
+          "food",
+          "news",
+          "garten",
+          "admits"
+        ],
+        "age": 3
+      },
+      {
+        "id": "good-housekeeping-holidays-christmas-ideas-a74569672-get-rid-christmas-tree-bugs",
         "brand": "Good Housekeeping",
         "brandSlug": "good-housekeeping",
-        "topic": "Entertainment",
-        "title": "Stanley Tucci Says Avoid This Holiday Hosting Mistake: “It Messes Everything Up” (Exclusive)",
-        "summary": "The actor insists this is essential for things to run smoothly.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/524f700c-cf20-4d18-a014-9526d42a3823.png",
-        "imageCredit": "Courtesy of S. Pellegrino",
-        "byline": "Adrianna Freedman",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T14:23:00.000Z",
-        "sourceUrl": "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74414570/stanley-tucci-holiday-hosting-tips-exclusive-interview/",
+        "topic": "Family",
+        "title": "4 Easy Ways to Get Rid of Christmas Tree Bugs",
+        "summary": "Keep aphids, mites, and more from crashing the holidays.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/7e5d4451-2148-4d77-aa28-fabdec28edf8.jpeg",
+        "imageCredit": "FatCamera",
+        "byline": "Amanda Garrity",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T18:00:00.000Z",
+        "sourceUrl": "https://www.goodhousekeeping.com/holidays/christmas-ideas/a74569672/get-rid-christmas-tree-bugs/",
         "popularity": 62,
         "signal": "Most Popular",
         "tags": [
-          "entertainment",
+          "family",
           "good housekeeping",
-          "stanley",
-          "tucci",
-          "says",
-          "avoid"
+          "easy",
+          "ways",
+          "christmas",
+          "tree"
         ],
-        "age": 2
+        "age": 0
       },
       {
-        "id": "good-housekeeping-relationships-pets-a74160478-mice-cat-food",
-        "brand": "Good Housekeeping",
-        "brandSlug": "good-housekeeping",
-        "topic": "Relationships",
-        "title": "The Surprising Danger to Your Cat’s Food, And How to Fix It",
-        "summary": "You might be inviting problems without realizing it.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c4378983-fec5-4f91-bcaf-61d8f6597f32.jpeg",
-        "imageCredit": "David Malan",
-        "byline": "Jennifer Billock",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T14:07:00.000Z",
-        "sourceUrl": "https://www.goodhousekeeping.com/relationships/pets/a74160478/mice-cat-food/",
-        "popularity": 61,
-        "signal": "Trending",
-        "tags": [
-          "relationships",
-          "good housekeeping",
-          "surprising",
-          "danger",
-          "your",
-          "food"
-        ],
-        "age": 2
-      },
-      {
-        "id": "good-housekeeping-what-to-buy-health-products-a74346850-infrared-sauna-review",
+        "id": "good-housekeeping-what-to-buy-home-products-a74615973-holiday-craft-kits-diy",
         "brand": "Good Housekeeping",
         "brandSlug": "good-housekeeping",
         "topic": "What To Buy",
-        "title": "I Did Sauna for 8 Weeks—Here’s the Biggest Change I Felt",
-        "summary": "And why I prefer infrared saunas to traditional Finnish ones.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/8b2f21b5-b7cb-4af0-8f51-05018907048c.jpeg",
-        "imageCredit": "Stefani Sassos",
-        "byline": "Stefani Sassos, M.S., R.D.N., NASM-CPT",
+        "title": "12 Christmas Craft Kits to Make the Cutest DIY Gifts",
+        "summary": "Your next hobby might be hiding inside one of these kits.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/826cf05c-48c6-4004-b13b-f3097357598e.png",
+        "imageCredit": "Brie Schwartz",
+        "byline": "Isabella Cavallo",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T13:47:00.000Z",
-        "sourceUrl": "https://www.goodhousekeeping.com/what-to-buy/health-products/a74346850/infrared-sauna-review/",
-        "popularity": 60,
-        "signal": "Editor Pick",
+        "publishedAt": "2026-12-05T16:03:02.000Z",
+        "sourceUrl": "https://www.goodhousekeeping.com/what-to-buy/home-products/a74615973/holiday-craft-kits-diy/",
+        "popularity": 61,
+        "signal": "Trending",
         "tags": [
           "what to buy",
           "good housekeeping",
           "what",
-          "sauna",
-          "weeks",
-          "here"
+          "christmas",
+          "craft",
+          "kits"
         ],
         "age": 2
       },
       {
-        "id": "house-beautiful-design-inspiration-house-tours-a74426351-digital-home-tour-james-farmer-interiors-winter-park-florida",
+        "id": "good-housekeeping-entertainment-celebrity-news-a74229255-lisa-vanderpump-holiday-christmas-meal-hacks-interview",
+        "brand": "Good Housekeeping",
+        "brandSlug": "good-housekeeping",
+        "topic": "Entertainment",
+        "title": "Lisa Vanderpump Says This One Detail Is the Key to Better Holiday Hosting",
+        "summary": "We can’t believe how simple it is!",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/17bba20a-72d3-458b-8c5b-e999f6996f05.jpg",
+        "imageCredit": "Lisa Vanderpump/Instagram",
+        "byline": "Adrianna Freedman",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T16:03:00.000Z",
+        "sourceUrl": "https://www.goodhousekeeping.com/entertainment/celebrity-news/a74229255/lisa-vanderpump-holiday-christmas-meal-hacks-interview/",
+        "popularity": 60,
+        "signal": "Editor Pick",
+        "tags": [
+          "entertainment",
+          "good housekeeping",
+          "lisa",
+          "vanderpump",
+          "says",
+          "this"
+        ],
+        "age": 2
+      },
+      {
+        "id": "house-beautiful-design-inspiration-house-tours-a74206030-before-after-home-tour-lauren-elaine-atlanta-ga",
         "brand": "House Beautiful",
         "brandSlug": "house-beautiful",
         "topic": "Home",
-        "title": "This Playful Florida Raised Ranch Is Proof That Bold Style Can Be Incredibly Timeless",
-        "summary": "Classic materials and a modern layout read as \"traditional with a twist.\"",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/240717-492-6900eea3198c1.jpg",
+        "title": "Before & After: Four “Bland” Apartments Were Transformed Into the Most Charming Single-Family Home",
+        "summary": "The full renovation took place over just 13 months.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/7518cec5-1cb1-474a-a632-60902b0574a1.jpg",
         "imageCredit": "Emily Followill",
-        "byline": "Meghan Shouse",
+        "byline": "Alyssa Longobucco",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T15:30:00.000Z",
-        "sourceUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74426351/digital-home-tour-james-farmer-interiors-winter-park-florida/",
+        "publishedAt": "2026-12-05T14:30:00.000Z",
+        "sourceUrl": "https://www.housebeautiful.com/design-inspiration/house-tours/a74206030/before-after-home-tour-lauren-elaine-atlanta-ga/",
         "popularity": 80,
         "signal": "Most Popular",
         "tags": [
           "home",
           "house beautiful",
-          "this",
-          "playful",
-          "florida",
-          "raised"
+          "before",
+          "after",
+          "four",
+          "bland"
         ],
-        "age": 1
+        "age": 4
       },
       {
-        "id": "house-beautiful-shopping-home-accessories-g73309049-best-luxury-sheets-guide",
+        "id": "house-beautiful-lifestyle-entertainment-g74592989-best-holiday-movie-homes-ranked",
         "brand": "House Beautiful",
         "brandSlug": "house-beautiful",
-        "topic": "Shopping",
-        "title": "We Tested Luxury Sheet Sets for Three Years—These Are the Only Ones Worth the Splurge",
-        "summary": "For hot sleepers, restless sleepers, and anyone tired of scratchy bedding.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c0085bd7-43ab-4437-bdfe-c58591e17143.jpg",
-        "imageCredit": "Soumi Sarkar",
-        "byline": "Janae McKenzie",
+        "topic": "Lifestyle",
+        "title": "The 13 Best Holiday Movie Houses of All Time, Ranked",
+        "summary": "From cozy cottages to chic beach houses, these festive interiors stole the show.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/lampoons-christmas-screenshot-credit-courtesy-of-warner-bros-6764749e5a0e9.png",
+        "imageCredit": "Courtesy of Warner Bros",
+        "byline": "Kelly Allen",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:18:00.000Z",
-        "sourceUrl": "https://www.housebeautiful.com/shopping/home-accessories/g73309049/best-luxury-sheets-guide/",
+        "publishedAt": "2026-12-04T19:30:00.000Z",
+        "sourceUrl": "https://www.housebeautiful.com/lifestyle/entertainment/g74592989/best-holiday-movie-homes-ranked/",
         "popularity": 79,
         "signal": "Trending",
         "tags": [
-          "shopping",
+          "lifestyle",
           "house beautiful",
-          "tested",
-          "luxury",
-          "sheet",
-          "sets"
+          "best",
+          "holiday",
+          "movie",
+          "houses"
         ],
-        "age": 18
+        "age": 23
       },
       {
-        "id": "house-beautiful-design-inspiration-a74404599-2026-kips-bay-show-house-dallas",
+        "id": "house-beautiful-shopping-a74589000-tips-designers-use-on-ebay",
         "brand": "House Beautiful",
         "brandSlug": "house-beautiful",
-        "topic": "Home",
-        "title": "13 Clever Details I Saw at the 2026 Kips Bay Decorator Show House in Dallas",
-        "summary": "Check out the first ever home gym in Kips Bay Show House history.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/1f334cbd-e6a4-4207-9199-9aa7c781376e.jpeg",
-        "imageCredit": "Nick Johnson",
+        "topic": "Shopping",
+        "title": "The Genius Way Designers Find Hidden Gems on eBay",
+        "summary": "Don’t waste time sifting through the junk—finding what you’re looking for is so much easier than you think.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/e217f0d7-dc23-45c4-aa94-c8cc7be2190b.jpg",
+        "imageCredit": "David Patterson",
         "byline": "Meghan Shouse",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:00:00.000Z",
-        "sourceUrl": "https://www.housebeautiful.com/design-inspiration/a74404599/2026-kips-bay-show-house-dallas/",
+        "publishedAt": "2026-12-04T19:00:00.000Z",
+        "sourceUrl": "https://www.housebeautiful.com/shopping/a74589000/tips-designers-use-on-ebay/",
         "popularity": 78,
         "signal": "Editor Pick",
         "tags": [
-          "home",
+          "shopping",
           "house beautiful",
-          "clever",
-          "details",
-          "2026",
-          "kips"
+          "genius",
+          "designers",
+          "find",
+          "hidden"
+        ],
+        "age": 23
+      },
+      {
+        "id": "pioneer-woman-ree-drummond-life-a74579973-ree-drummond-ginkgo-pendant-necklace",
+        "brand": "The Pioneer Woman",
+        "brandSlug": "pioneer-woman",
+        "topic": "Ree Drummond Life",
+        "title": "Ree Drummond Says She Gets ‘So Many Compliments’ on This Pendant Necklace",
+        "summary": "Here’s where to buy it.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/e7a2a11c-ea65-422c-8d4a-f340bb253a4f.png",
+        "imageCredit": "QVC",
+        "byline": "Macie Reynolds",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "sourceUrl": "https://www.thepioneerwoman.com/ree-drummond-life/a74579973/ree-drummond-ginkgo-pendant-necklace/",
+        "popularity": 98,
+        "signal": "Most Popular",
+        "tags": [
+          "ree drummond life",
+          "the pioneer woman",
+          "drummond",
+          "life",
+          "says",
+          "gets"
+        ],
+        "age": 5
+      },
+      {
+        "id": "pioneer-woman-news-entertainment-a74615735-christmas-weather-forecast-old-farmers-almanac-2026",
+        "brand": "The Pioneer Woman",
+        "brandSlug": "pioneer-woman",
+        "topic": "News Entertainment",
+        "title": "‘The Old Farmer’s Almanac’ Just Released Its 2026 White Christmas Forecast",
+        "summary": "Will you see snowflakes, sunshine, or something in between?",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/1b009c35-6dfb-4c95-a448-bb54afbbd3af.png",
+        "imageCredit": "The Old Farmer’s Almanac",
+        "byline": "Macie Reynolds",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T22:37:53.000Z",
+        "sourceUrl": "https://www.thepioneerwoman.com/news-entertainment/a74615735/christmas-weather-forecast-old-farmers-almanac-2026/",
+        "popularity": 97,
+        "signal": "Trending",
+        "tags": [
+          "news entertainment",
+          "the pioneer woman",
+          "news",
+          "entertainment",
+          "farmer",
+          "almanac"
         ],
         "age": 20
       },
       {
-        "id": "pioneer-woman-holidays-celebrations-a74402180-thanksgiving-shopping-list-printable",
+        "id": "pioneer-woman-holidays-celebrations-g74615493-matching-family-christmas-pajamas",
         "brand": "The Pioneer Woman",
         "brandSlug": "pioneer-woman",
         "topic": "Holidays Celebrations",
-        "title": "The Pioneer Woman’s Thanksgiving Shopping List Has Everything You Need for the Big Feast",
-        "summary": "Print it out, check your pantry, and head to the store with a plan!",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/thanksgiving-side-dishes-68dacdaf8d7b1.jpg",
-        "imageCredit": "Ralph Smith",
-        "byline": "Kara Zauberman",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T16:21:00.000Z",
-        "sourceUrl": "https://www.thepioneerwoman.com/holidays-celebrations/a74402180/thanksgiving-shopping-list-printable/",
-        "popularity": 98,
-        "signal": "Most Popular",
+        "title": "12 Matching Family Christmas Pajamas for a Picture-Perfect Holiday",
+        "summary": "'Tis the season to be cozy.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/71305e23-4ab4-4cf8-a4b0-9f43251f751c.jpg",
+        "imageCredit": "Alex Drummond",
+        "byline": "Macie Reynolds",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T22:13:15.000Z",
+        "sourceUrl": "https://www.thepioneerwoman.com/holidays-celebrations/g74615493/matching-family-christmas-pajamas/",
+        "popularity": 96,
+        "signal": "Editor Pick",
         "tags": [
           "holidays celebrations",
           "the pioneer woman",
           "holidays",
           "celebrations",
-          "pioneer",
-          "woman"
+          "matching",
+          "family"
         ],
-        "age": 0
+        "age": 20
       },
       {
-        "id": "pioneer-woman-products-g32731857-best-pioneer-woman-products-walmart",
-        "brand": "The Pioneer Woman",
-        "brandSlug": "pioneer-woman",
-        "topic": "Shopping",
-        "title": "25 Best Products from The Pioneer Woman Collection at Walmart",
-        "summary": "From kitchen essentials to homewares, there's so much to love.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/397e06df-be2b-431a-8e74-18ced267cbd9.png",
-        "imageCredit": "Walmart",
-        "byline": "Alexandra Churchill, Macie Reynolds",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T23:08:00.000Z",
-        "sourceUrl": "https://www.thepioneerwoman.com/products/g32731857/best-pioneer-woman-products-walmart/",
-        "popularity": 97,
-        "signal": "Trending",
-        "tags": [
-          "shopping",
-          "the pioneer woman",
-          "best",
-          "products",
-          "from",
-          "pioneer"
-        ],
-        "age": 17
-      },
-      {
-        "id": "pioneer-woman-products-a74426749-pioneer-woman-early-black-friday-deals-2026",
-        "brand": "The Pioneer Woman",
-        "brandSlug": "pioneer-woman",
-        "topic": "Shopping",
-        "title": "Save Over 60% on The Pioneer Woman’s Walmart Collection Ahead of Black Friday",
-        "summary": "Shop early deals on Ree’s kitchen essentials through November 15.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/67e935ba-254f-4640-a562-ed799fe4112d.png",
-        "imageCredit": "Walmart",
-        "byline": "Macie Reynolds",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:41:18.000Z",
-        "sourceUrl": "https://www.thepioneerwoman.com/products/a74426749/pioneer-woman-early-black-friday-deals-2026/",
-        "popularity": 96,
-        "signal": "Editor Pick",
-        "tags": [
-          "shopping",
-          "the pioneer woman",
-          "save",
-          "over",
-          "pioneer",
-          "woman"
-        ],
-        "age": 17
-      },
-      {
-        "id": "prevention-beauty-skin-care-a74388624-why-are-my-eyes-puffy",
-        "brand": "Prevention",
-        "brandSlug": "prevention",
-        "topic": "Style",
-        "title": "Why Are My Eyes So Puffy?—and What to Do About It",
-        "summary": "Derm-approved ways to deflate (including cucumbers).",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/6dbb2261-ab78-4707-aa97-2c00a80abcf9.jpeg",
-        "imageCredit": "AleksandarNakic",
-        "byline": "Gina Way",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T13:22:00.000Z",
-        "sourceUrl": "https://www.prevention.com/beauty/skin-care/a74388624/why-are-my-eyes-puffy/",
-        "popularity": 70,
-        "signal": "Most Popular",
-        "tags": [
-          "style",
-          "prevention",
-          "eyes",
-          "puffy",
-          "what",
-          "about"
-        ],
-        "age": 3
-      },
-      {
-        "id": "prevention-health-a74423422-women-heart-health-guidelines-2026",
+        "id": "prevention-fitness-a74579458-tight-hip-flexors-worsen-balance-study",
         "brand": "Prevention",
         "brandSlug": "prevention",
         "topic": "Wellness",
-        "title": "What Experts Want You to Know About the New Heart Health Guidance for Women",
-        "summary": "Heart disease is the leading cause of death, but many cases can be prevented.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c48fb6b8-1d6a-4be4-82f9-10ef81983d01.jpeg",
-        "imageCredit": "kate_sept2004",
-        "byline": "Kayla Blanton",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T12:35:00.000Z",
-        "sourceUrl": "https://www.prevention.com/health/a74423422/women-heart-health-guidelines-2026/",
+        "title": "Tight Hip Flexors Aren’t Just Uncomfortable—They May Also Mess With Your Balance, Scientists Say",
+        "summary": "Here’s what to do about it.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/74c8ace1-7bf7-4cf8-b32e-013c322ade0b.jpeg",
+        "imageCredit": "Grace Cary",
+        "byline": "Jenn Gonick",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T13:49:00.000Z",
+        "sourceUrl": "https://www.prevention.com/fitness/a74579458/tight-hip-flexors-worsen-balance-study/",
+        "popularity": 70,
+        "signal": "Most Popular",
+        "tags": [
+          "wellness",
+          "prevention",
+          "tight",
+          "flexors",
+          "aren",
+          "just"
+        ],
+        "age": 4
+      },
+      {
+        "id": "prevention-fitness-workout-clothes-gear-a35553275-best-fitness-trackers",
+        "brand": "Prevention",
+        "brandSlug": "prevention",
+        "topic": "Wellness",
+        "title": "The 9 Best Fitness Trackers, According to Physicians and Our Editors",
+        "summary": "Reach your health goals with one of these top-recommended devices.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5f08dce4-74a5-4128-a338-a9269762b491.jpg",
+        "imageCredit": "Product Shot Image",
+        "byline": "Charlotte Lewis Finigan",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T15:34:00.000Z",
+        "sourceUrl": "https://www.prevention.com/fitness/workout-clothes-gear/a35553275/best-fitness-trackers/",
         "popularity": 69,
         "signal": "Trending",
         "tags": [
           "wellness",
           "prevention",
-          "what",
-          "experts",
-          "want",
-          "know"
+          "best",
+          "fitness",
+          "trackers",
+          "according"
         ],
-        "age": 4
+        "age": 27
       },
       {
-        "id": "prevention-fitness-workout-clothes-gear-a74413448-asics-gel-kayano-33-review",
+        "id": "prevention-beauty-skin-care-a35169934-best-deodorant-for-sensitive-skin",
         "brand": "Prevention",
         "brandSlug": "prevention",
-        "topic": "Wellness",
-        "title": "I Tested the Asics Gel-Kayano 33 Stability Shoe. Here’s Why It’s a Standout for Those With Plantar Fasciitis.",
-        "summary": "The new stability system can help reduce strain on your arches and heels, but it’s not for everyone.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/bfa17a68-5589-4e64-8a34-d76948a77f3e.jpg",
-        "imageCredit": "Charlotte Lewis Finigan",
-        "byline": "Charlotte Lewis Finigan",
+        "topic": "Style",
+        "title": "The 10 Best Deodorants for Sensitive Skin, According to Dermatologists",
+        "summary": "These gentle formulas will leave you feeling fresh and clean—without any redness, itching, or irritation.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/4ab9efb0-0fb7-4811-9a60-9631ee5967af.jpg",
+        "imageCredit": "Dove/Tom's of Maine/Native",
+        "byline": "Hannah Jeon, Lauren Krouse",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:10:41.000Z",
-        "sourceUrl": "https://www.prevention.com/fitness/workout-clothes-gear/a74413448/asics-gel-kayano-33-review/",
+        "publishedAt": "2026-12-04T14:15:52.000Z",
+        "sourceUrl": "https://www.prevention.com/beauty/skin-care/a35169934/best-deodorant-for-sensitive-skin/",
         "popularity": 68,
         "signal": "Editor Pick",
         "tags": [
-          "wellness",
+          "style",
           "prevention",
-          "tested",
-          "asics",
-          "gel-kayano",
-          "stability"
+          "best",
+          "deodorants",
+          "sensitive",
+          "skin"
         ],
-        "age": 19
+        "age": 28
       },
       {
         "id": "redbook-life-charity-g4632-funny-animal-pictures",
@@ -565,7 +566,7 @@ export const storybookFixtureData = {
           "animal",
           "photos"
         ],
-        "age": 80710
+        "age": 81216
       },
       {
         "id": "redbook-life-charity-g60982152-odd-day-off-activities",
@@ -589,7 +590,7 @@ export const storybookFixtureData = {
           "activities",
           "refreshing"
         ],
-        "age": 20450
+        "age": 20956
       },
       {
         "id": "redbook-body-health-fitness-g61444461-best-manuka-honey-tips",
@@ -600,7 +601,7 @@ export const storybookFixtureData = {
         "summary": "What's the buzz about Mānuka honey? We've gathered key info about the beneficial honey and how to go about picking the correct brand for you.",
         "image": "https://hips.hearstapps.com/hmg-prod/images/pouring-honey-into-jar-of-honey-royalty-free-image-1719519687.jpg?crop=0.849xw:0.637xh;0,0.0553xh&resize=1200:*",
         "imageCredit": "",
-        "byline": "Ashley Martens, C.S.C.S.",
+        "byline": "Ashley Martens",
         "readTime": "4 min read",
         "publishedAt": "2024-07-15T13:54:21.000Z",
         "sourceUrl": "https://www.redbookmag.com/body/health-fitness/g61444461/best-manuka-honey-tips/",
@@ -614,157 +615,154 @@ export const storybookFixtureData = {
           "know",
           "about"
         ],
-        "age": 20450
+        "age": 20956
       },
       {
-        "id": "seventeen-celebrity-a74160493-2026-idle-interview",
+        "id": "seventeen-celebrity-a64285586-clairo-interview-2025",
         "brand": "Seventeen",
         "brandSlug": "seventeen",
         "topic": "Entertainment",
-        "title": "These K-Pop Rebels Are Ready for All Your Fan Theories",
-        "summary": "Fans know them as the genre's rebels. But as they begin a new era, MIYEON, MINNIE, SOYEON, YUQI, and SHUHUA exclusively tell Seventeen: They’re just being themselves.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/30f2ae21-1090-49ba-a68c-4ba58d89e14f.jpg?crop=1xw:0.750750750751xh;center,top&resize=1200:*",
+        "title": "Clairo’s Age of Clarity",
+        "summary": "Claire Cottrill talks about growing up in the early days of the internet, honoring her queerness, and gaining clarity upon releasing her Grammy-nominated album ‘Charm.’",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/cos060125campusdispatch-010-67efece27f414.jpg?crop=1.00xw:0.748xh;0,0.0791xh&resize=1200:*",
         "imageCredit": "",
-        "byline": "Mikhaila Archer",
+        "byline": "Samantha Olson",
         "readTime": "4 min read",
-        "publishedAt": "2026-10-20T12:00:04.000Z",
-        "sourceUrl": "https://www.seventeen.com/celebrity/a74160493/2026-idle-interview/",
+        "publishedAt": "2025-04-07T11:00:06.000Z",
+        "sourceUrl": "https://www.seventeen.com/celebrity/a64285586/clairo-interview-2025/",
         "popularity": 59,
         "signal": "Trending",
         "tags": [
           "entertainment",
           "seventeen",
-          "these",
-          "k-pop",
-          "rebels",
-          "ready"
+          "clairo",
+          "clarity"
         ],
-        "age": 604
+        "age": 14575
       },
       {
-        "id": "seventeen-celebrity-a71506957-seventeen-fandoms-2026-cover-interviews",
+        "id": "seventeen-love-dating-advice-a43920146-otp-meaning-definition",
         "brand": "Seventeen",
         "brandSlug": "seventeen",
-        "topic": "Entertainment",
-        "title": "These Six Scene-Stealers Have Entered the Chat [Exclusive]",
-        "summary": "The stars of Heated Rivalry, Outer Banks, Stranger Things, My Life With the Walter Boys, Ginny & Georgia, and Descendants on their roles, their fans, and what comes next.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/b79928fa-8b3c-45f7-b995-65b526df7d70.jpg?crop=1xw:0.888888888889xh;center,top&resize=1200:*",
+        "topic": "Love",
+        "title": "What Does OTP Mean?",
+        "summary": "Not sure what the slang acronym OTP means? We break down its definition and provide examples.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/mike-eleven-otp-64653a05cfca7.jpg?crop=1xw:1xh;center,top&resize=1200:*",
         "imageCredit": "",
-        "byline": "Rosemary Wojtkowski",
-        "readTime": "4 min read",
-        "publishedAt": "2026-06-16T12:00:05.000Z",
-        "sourceUrl": "https://www.seventeen.com/celebrity/a71506957/seventeen-fandoms-2026-cover-interviews/",
+        "byline": "Stacey Grant",
+        "readTime": "3 min read",
+        "publishedAt": "2023-05-17T21:22:43.000Z",
+        "sourceUrl": "https://www.seventeen.com/love/dating-advice/a43920146/otp-meaning-definition/",
         "popularity": 58,
         "signal": "Editor Pick",
         "tags": [
-          "entertainment",
+          "love",
           "seventeen",
-          "these",
-          "scene-stealers",
-          "have",
-          "entered"
+          "what",
+          "does",
+          "mean"
         ],
-        "age": 3628
+        "age": 31149
       },
       {
-        "id": "seventeen-fashion-trends-a42829074-swimsuit-trends-2023",
+        "id": "seventeen-celebrity-music-g43379992-duet-karaoke-songs",
         "brand": "Seventeen",
         "brandSlug": "seventeen",
-        "topic": "Style",
-        "title": "12 Coolest Swimsuit Trends You'll Want to Cop Immediately",
-        "summary": "Ruffled bikinis, Amalfi Coast one-pieces, terry bucket hats and athletic '90s styles are all reigning for 2023's top swimsuit trends. Shop our favorites here.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/lead-image-swimsuit-01-1676317172.jpg?crop=1xw:0.999632892804699xh;center,top&resize=1200:*",
+        "topic": "Entertainment",
+        "title": "35 Best Duet Karaoke Songs to Belt With Your BFF",
+        "summary": "Here are the 35 best duo karaoke songs to rock out to with your fave singing partner.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/lead-image-karakoke-01-1-641b4af421649.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
         "imageCredit": "",
-        "byline": "Hannah Oh",
+        "byline": "Samantha Olson",
         "readTime": "4 min read",
-        "publishedAt": "2023-02-13T23:13:03.000Z",
-        "sourceUrl": "https://www.seventeen.com/fashion/trends/a42829074/swimsuit-trends-2023/",
+        "publishedAt": "2023-03-22T19:09:26.000Z",
+        "sourceUrl": "https://www.seventeen.com/celebrity/music/g43379992/duet-karaoke-songs/",
         "popularity": 57,
         "signal": "Continue",
         "tags": [
-          "style",
+          "entertainment",
           "seventeen",
-          "coolest",
-          "swimsuit",
-          "trends",
-          "want"
+          "best",
+          "duet",
+          "karaoke",
+          "songs"
         ],
-        "age": 32873
+        "age": 32495
       },
       {
-        "id": "womans-day-food-recipes-cooking-tips-a74344735-ninja-eversear-frying-pan-review",
-        "brand": "Woman's Day",
-        "brandSlug": "womans-day",
-        "topic": "Food",
-        "title": "I Can Make Breakfast. Getting a Fried Egg Out of a Stainless Steel Pan Is Another Story.",
-        "summary": "I tried Ninja’s EverSear frying pan at home. Here’s how easily food released, what Ninja says about the ceramic coating, and how to heat it for a good sear.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/676b06a0-dc02-46dc-ba65-759482c974e5.jpg?crop=1.00xw:0.502xh;0,0.252xh&resize=1200:*",
-        "imageCredit": "",
-        "byline": "Meaghan B Murphy",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-05T13:54:30.000Z",
-        "sourceUrl": "https://www.womansday.com/food-recipes/cooking-tips/a74344735/ninja-eversear-frying-pan-review/",
-        "popularity": 75,
-        "signal": "Continue",
-        "tags": [
-          "food",
-          "woman's day",
-          "make",
-          "breakfast",
-          "getting",
-          "fried"
-        ],
-        "age": 218
-      },
-      {
-        "id": "womans-day-life-travel-tips-a74170246-my-amelia-island-getaway-where-to-stay-and-what-to-do",
+        "id": "womans-day-life-g69688427-im-a-gift-guide-pro-heres-what-id-give-a-bougie-teen-girl",
         "brand": "Woman's Day",
         "brandSlug": "womans-day",
         "topic": "Shopping",
-        "title": "I Took a Kid-Free Trip to Amelia Island—and Found My Kind of Recharge",
-        "summary": "Plan an Amelia Island getaway with our editor’s firsthand guide to The Ritz-Carlton, beach walks, shark tooth hunting, dining and exploring Fernandina Beach.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/30a28f6f-bd9f-444b-b351-5515093d9e9e.jpeg?crop=1.00xw:0.376xh;0,0.385xh&resize=1200:*",
+        "title": "My Daughter Asked for a Gucci Heart Ring for Christmas. Yes, She Sent Her Size.",
+        "summary": "Woman’s Day editor in chief Meaghan B Murphy shares her 16-year-old daughter’s Christmas wish list and gift ideas for teen girls with a little bougie taste.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/img-0687-jpg-694301cf831f9.jpg?crop=1.00xw:0.376xh;0,0.138xh&resize=1200:*",
         "imageCredit": "",
         "byline": "Meaghan B Murphy",
         "readTime": "4 min read",
-        "publishedAt": "2026-10-18T14:05:22.000Z",
-        "sourceUrl": "https://www.womansday.com/life/travel-tips/a74170246/my-amelia-island-getaway-where-to-stay-and-what-to-do/",
+        "publishedAt": "2025-12-18T01:21:19.000Z",
+        "sourceUrl": "https://www.womansday.com/life/g69688427/im-a-gift-guide-pro-heres-what-id-give-a-bougie-teen-girl/",
+        "popularity": 75,
+        "signal": "Continue",
+        "tags": [
+          "shopping",
+          "woman's day",
+          "daughter",
+          "asked",
+          "gucci",
+          "heart"
+        ],
+        "age": 8465
+      },
+      {
+        "id": "womans-day-life-a60824667-funny-pirate-jokes",
+        "brand": "Woman's Day",
+        "brandSlug": "womans-day",
+        "topic": "Shopping",
+        "title": "65 Pirate Jokes That Arrrr Going to Be a Hit With Kids and Adults",
+        "summary": "Say “ahoy” to the best pirate jokes and short one-liners that'll have everyone laughing their booty off.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/utah-salt-lake-city-boy-dressed-up-as-pirate-royalty-free-image-1715954009.jpg",
+        "imageCredit": "Jessica Peterson",
+        "byline": "Shelby Deering",
+        "readTime": "4 min read",
+        "publishedAt": "2024-05-17T16:55:00.000Z",
+        "sourceUrl": "https://www.womansday.com/life/a60824667/funny-pirate-jokes/",
         "popularity": 74,
         "signal": "Most Popular",
         "tags": [
           "shopping",
           "woman's day",
-          "took",
-          "kid-free",
-          "trip",
-          "amelia"
+          "pirate",
+          "jokes",
+          "that",
+          "arrrr"
         ],
-        "age": 650
+        "age": 22369
       },
       {
-        "id": "womans-day-life-g74001402-fun-tailgate-essentials-i-shared-on-today",
+        "id": "womans-day-life-g39739621-gift-ideas-for-eid",
         "brand": "Woman's Day",
         "brandSlug": "womans-day",
         "topic": "Shopping",
-        "title": "I Shared My Favorite Tailgate Finds on TODAY—Here’s the Full Lineup",
-        "summary": "Shop Meaghan Murphy’s favorite tailgate essentials, including cozy stadium gear, football party finds and clever picks featured on TODAY.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/629195e3-a024-4394-b5c1-49aa7dba6351.jpg?crop=1.00xw:0.376xh;0,0.244xh&resize=1200:*",
-        "imageCredit": "",
-        "byline": "Meaghan B Murphy",
+        "title": "The Best Eid Gifts That Celebrate the Muslim Holiday's Tradition of Gift-Giving",
+        "summary": "From thoughtful hostess gifts to unique Eid presents for kids and teens, and everything in between.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/side-by-side-pink4-65e8df36ccbee.png",
+        "imageCredit": "Crafted Decor / Harry & David",
+        "byline": "Manal Aman",
         "readTime": "4 min read",
-        "publishedAt": "2026-10-03T01:56:38.000Z",
-        "sourceUrl": "https://www.womansday.com/life/g74001402/fun-tailgate-essentials-i-shared-on-today/",
+        "publishedAt": "2024-03-06T20:24:00.000Z",
+        "sourceUrl": "https://www.womansday.com/life/g39739621/gift-ideas-for-eid/",
         "popularity": 73,
         "signal": "Trending",
         "tags": [
           "shopping",
           "woman's day",
-          "shared",
-          "favorite",
-          "tailgate",
-          "finds"
+          "best",
+          "gifts",
+          "that",
+          "celebrate"
         ],
-        "age": 1022
+        "age": 24094
       }
     ],
     "sourceNotes": [
@@ -793,14 +791,14 @@ export const storybookFixtureData = {
         "brand": "Good Housekeeping",
         "brandSlug": "good-housekeeping",
         "feedCount": 7,
-        "importedCount": 272,
+        "importedCount": 269,
         "selectedCount": 28
       },
       {
         "brand": "House Beautiful",
         "brandSlug": "house-beautiful",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 28
       },
       {
@@ -828,14 +826,14 @@ export const storybookFixtureData = {
         "brand": "Seventeen",
         "brandSlug": "seventeen",
         "feedCount": 2,
-        "importedCount": 32,
+        "importedCount": 65,
         "selectedCount": 30
       },
       {
         "brand": "Woman's Day",
         "brandSlug": "womans-day",
         "feedCount": 2,
-        "importedCount": 7,
+        "importedCount": 34,
         "selectedCount": 4
       }
     ]
@@ -843,96 +841,94 @@ export const storybookFixtureData = {
   "autos": {
     "stories": [
       {
-        "id": "autoweek-photos-a74394782-gallery-polestar-formula-2030-concept-photos",
-        "brand": "Autoweek",
-        "brandSlug": "autoweek",
-        "topic": "Trucks",
-        "title": "Gallery: Polestar Formula 2030 Concept Photos",
-        "summary": "The Formula 2030 concept previews a lower, sportier design language and brings physical controls back to the cabin.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/d77fb793-c0e8-4b60-bc39-0253dd3bd3a4.png",
-        "imageCredit": "Polestar",
-        "byline": "Natalie Neff",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-11T03:55:03.000Z",
-        "sourceUrl": "https://www.autoweek.com/photos/a74394782/gallery-polestar-formula-2030-concept-photos/",
-        "popularity": 90,
-        "signal": "Editor Pick",
-        "tags": [
-          "trucks",
-          "autoweek",
-          "gallery",
-          "polestar",
-          "formula",
-          "2030",
-          "concept"
-        ],
-        "age": 84
-      },
-      {
-        "id": "autoweek-racing-nascar-a74428536-toyota-nascar-championship-problem-denny-hamlin-wants-answers",
+        "id": "autoweek-photos-a74615656-gallery-dodge-nascar-car-photos",
         "brand": "Autoweek",
         "brandSlug": "autoweek",
         "topic": "Racing",
-        "title": "Toyota Has a NASCAR Championship Problem, and Denny Hamlin Wants Answers",
-        "summary": "The manufacturer won 18 races in 2026 but has claimed only three Cup driver titles since entering NASCAR in 2007.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/9dd35fe2-bb12-4256-a497-473301794935.jpeg",
-        "imageCredit": "Jonathan Bachman",
+        "title": "Gallery: Dodge NASCAR Car Photos",
+        "summary": "Dodge is joining NASCAR Cup in 2027, only three months after announcing its intent to return to racing.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/8a887f96-6066-4cee-8f21-71cbea27cf55.jpg",
+        "imageCredit": "© 2026 Stellantis",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T02:30:00.000Z",
+        "sourceUrl": "https://www.autoweek.com/photos/a74615656/gallery-dodge-nascar-car-photos/",
+        "popularity": 82,
+        "signal": "Editor Pick",
+        "tags": [
+          "racing",
+          "autoweek",
+          "gallery",
+          "dodge",
+          "nascar",
+          "photos"
+        ],
+        "age": 16
+      },
+      {
+        "id": "autoweek-racing-nascar-a74620295-kaulig-dodge-nascar-engine-supplier",
+        "brand": "Autoweek",
+        "brandSlug": "autoweek",
+        "topic": "Racing",
+        "title": "Kaulig’s Dodge NASCAR Return Gets Its Engine Supplier",
+        "summary": "ECR Engines will build separate White Label powerplants for the team’s two Cup cars in 2027.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/da4f0372-d2d0-47b1-bf15-abcd400b2dc2.jpeg",
+        "imageCredit": "Chris Graythen",
         "byline": "Deb Williams",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T01:20:23.000Z",
-        "sourceUrl": "https://www.autoweek.com/racing/nascar/a74428536/toyota-nascar-championship-problem-denny-hamlin-wants-answers/",
+        "publishedAt": "2026-12-05T18:33:37.000Z",
+        "sourceUrl": "https://www.autoweek.com/racing/nascar/a74620295/kaulig-dodge-nascar-engine-supplier/",
         "popularity": 100,
         "signal": "Most Popular",
         "tags": [
           "racing",
           "autoweek",
-          "toyota",
+          "kaulig",
+          "dodge",
           "nascar",
-          "championship",
-          "problem",
-          "denny"
+          "return",
+          "gets"
         ],
-        "age": 15
+        "age": 0
       },
       {
-        "id": "autoweek-racing-more-racing-a74427208-jack-aitken-signature-imsa-season-cadillac",
+        "id": "autoweek-racing-formula-1-a74620106-hadjar-maiden-pole-f1-abu-dhabi-gp",
         "brand": "Autoweek",
         "brandSlug": "autoweek",
         "topic": "Racing",
-        "title": "Jack Aitken Put Together a Signature Season for Cadillac",
-        "summary": "Aitken won the IMSA WeatherTech championship and finished the year with three victories, standout qualifying pace, and a WEC win at Monza.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/45b6adfe-a824-4325-b80a-9c5c25994159.jpeg",
-        "imageCredit": "Brandon Badraoui",
-        "byline": "Jonathan Ingram",
+        "title": "Hadjar Stuns with Maiden Pole at F1 Abu Dhabi GP",
+        "summary": "Isack Hadjar beat newly crowned World Champion Kimi Antonelli by 0.117 seconds to take his first Formula 1 pole at the season finale.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/a498cbf3-5b87-41a4-a903-bb0ba2095f25.jpeg",
+        "imageCredit": "NurPhoto",
+        "byline": "Phillip Horton",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:58:18.000Z",
-        "sourceUrl": "https://www.autoweek.com/racing/more-racing/a74427208/jack-aitken-signature-imsa-season-cadillac/",
+        "publishedAt": "2026-12-05T18:04:18.000Z",
+        "sourceUrl": "https://www.autoweek.com/racing/formula-1/a74620106/hadjar-maiden-pole-f1-abu-dhabi-gp/",
         "popularity": 94,
         "signal": "Editor Pick",
         "tags": [
           "racing",
           "autoweek",
-          "jack",
-          "aitken",
-          "together",
-          "signature",
-          "season"
+          "hadjar",
+          "stuns",
+          "with",
+          "maiden",
+          "pole"
         ],
-        "age": 18
+        "age": 0
       },
       {
-        "id": "bring-a-trailer-listing-2002-toyota-4runner-178",
+        "id": "bring-a-trailer-listing-2010-dodge-challenger-srt8-37",
         "brand": "Bring a Trailer",
         "brandSlug": "bring-a-trailer",
         "topic": "Classics",
-        "title": "2002 Toyota 4Runner Limited 4WD",
-        "summary": "This 2002 Toyota 4Runner Limited is finished in Dorado Gold Pearl over Oak leather and is powered by a 3.4-liter 5VZ-FE V6 linked with a four-speed automatic transmission, a dual-range transfer case, and a locking center differential. Riding on black-finished 16\" alloy wheels, it is equipped with a sunroof, running boards, tinted windows, a roof rack, a rear wind deflector, a receiver hitch, heated power-adjustable front seats, air conditioning, a CD /cassette stereo, a rear-cabin heater, cruise control, and a power rear window. The truck was purchased by the seller's family in 2005 and was acquired by the seller in 2020. This N180 4Runner has 158k miles and is now offered with the owner's manual, service records, a clean Carfax report, and an Indiana title in the seller's name.",
-        "image": "https://bringatrailer.com/wp-content/uploads/2026/10/IMG_4957-scaled-copy-2026-11-13-kkp-23e99012293a2c6c2e73b68dee260b7c.png?w=912",
+        "title": "2,300-Mile Supercharged 2010 Dodge Challenger SRT8 Convertible Conversion 6-Speed",
+        "summary": "This 2010 Dodge Challenger SRT8 was sold new from Bosak Dodge of Merrillville, Indiana, and was subsequently modified by Mr. Norm’s Garage in Machesney Park, Illinois with their ’Cuda Conversion kit, anad a convertible conversion was completed around the same time by Droptop Customs in High Springs, Florida. The car is powered by a 7.0L Hemi V8 fitted with a Kenne Belle supercharger, an upgraded fuel system, headers, and a methanol injection kit. Additional equipment includes a six-speed manual transmission, the Track Pak, Mr. Norm’s half shafts, lowered suspension, a shaker-style hood, American Racing wheels, heated front seats, and an infotainment system with navigation. The car was previously sold on BaT in May 2022 and was acquired by the seller in 2023. This modified Challenger SRT8 has 2,300 miles and is now offered with manufacturer’s literature, a window sticker, build receipts, a dyno sheet, the removed set a clean Carfax report, and an Indiana title in the seller’s name.",
+        "image": "https://bringatrailer.com/wp-content/uploads/2026/08/IMG_0538-dc247b3ec0a407db1860f130153c2649-1-copy-2026-10-15-jmc-1fbe1550750021848f6a8cb1d97f8d1c.jpg?w=940",
         "imageCredit": "",
         "byline": "bringatrailer",
-        "readTime": "6 min read",
-        "publishedAt": "2026-11-14T16:30:10.000Z",
-        "sourceUrl": "https://bringatrailer.com/listing/2002-toyota-4runner-178/",
+        "readTime": "7 min read",
+        "publishedAt": "2026-12-05T18:30:10.000Z",
+        "sourceUrl": "https://bringatrailer.com/listing/2010-dodge-challenger-srt8-37/",
         "popularity": 99,
         "signal": "Trending",
         "tags": [
@@ -940,26 +936,26 @@ export const storybookFixtureData = {
           "bring a trailer",
           "bring",
           "trailer",
-          "2002",
-          "toyota",
-          "4runner",
-          "limited"
+          "300-mile",
+          "supercharged",
+          "2010",
+          "dodge"
         ],
         "age": 0
       },
       {
-        "id": "bring-a-trailer-listing-2002-lexus-sc430-141-2",
+        "id": "bring-a-trailer-listing-1995-mercedes-benz-s500-sedan-17",
         "brand": "Bring a Trailer",
         "brandSlug": "bring-a-trailer",
         "topic": "Classics",
-        "title": "21k-Mile 2002 Lexus SC430 at No Reserve",
-        "summary": "This 2002 Lexus SC430 remained registered with the original owner in Oklahoma until 2026 and now has 21k miles. The car is powered by a 4.3-liter V8 linked to a five-speed automatic transmission and is finished in Black Onyx (202) over black leather. Equipment includes a power-retractable hardtop, a rear spoiler, HID headlights, fog lights, 18\" multi-spoke alloy wheels, heated power-adjustable front seats, navigation, cruise control, dual-zone automatic climate control, a Mark Levinson sound system, and an AM/FM/cassette stereo with an in-dash CD changer. Previously offered on BaT in September 2026 , this SC430 is now offered again in Massachusetts by the selling dealer at no reserve with the owner's manual and a clean Montana title.",
-        "image": "https://bringatrailer.com/wp-content/uploads/2026/11/IMG_9889-scaled-93966-xFHjti-1-copy-2026-11-12-673-76bc8472a19a60076723142a59c54293.jpg?w=940",
+        "title": "1995 Mercedes-Benz S500 Sedan",
+        "summary": "This 1995 Mercedes-Benz S500 sedan is finished in Polar White over beige leather and is powered by a 5.0-liter V8 linked with a four-speed automatic transmission. Equipment includes a sunroof, 16\" Alamak alloy wheels, heated power-adjustable front seats, heated rear seats, a cassette stereo with remote CD changer, dual-zone automatic climate control, and a Bose sound system. The seller purchased the car in 2026 and has since added approximately 2k of the 76k indicated miles. This V140 S500 sedan is now offered with the owner's manual, service records, a car cover, a clean Carfax report, and a clean Tennessee title in the seller's name.",
+        "image": "https://bringatrailer.com/wp-content/uploads/2026/10/1995_mercedes-benz_s500-sedan_IMG_7686-9a79ddef4cb8a3a966112426207978f7-scaled-1-copy-2026-11-04-y5l-bd39119735976091c5e12346455f7326.jpg?w=940",
         "imageCredit": "",
         "byline": "bringatrailer",
-        "readTime": "6 min read",
-        "publishedAt": "2026-11-14T16:20:08.000Z",
-        "sourceUrl": "https://bringatrailer.com/listing/2002-lexus-sc430-141-2/",
+        "readTime": "5 min read",
+        "publishedAt": "2026-12-05T18:20:05.000Z",
+        "sourceUrl": "https://bringatrailer.com/listing/1995-mercedes-benz-s500-sedan-17/",
         "popularity": 93,
         "signal": "Continue",
         "tags": [
@@ -967,26 +963,26 @@ export const storybookFixtureData = {
           "bring a trailer",
           "bring",
           "trailer",
-          "21k-mile",
-          "2002",
-          "lexus",
-          "sc430"
+          "1995",
+          "mercedes-benz",
+          "s500",
+          "sedan"
         ],
         "age": 0
       },
       {
-        "id": "bring-a-trailer-listing-2002-mitsubishi-montero-12",
+        "id": "bring-a-trailer-listing-1978-honda-ct70-trail-10",
         "brand": "Bring a Trailer",
         "brandSlug": "bring-a-trailer",
         "topic": "Classics",
-        "title": "2002 Mitsubishi Montero Limited at No Reserve",
-        "summary": "This 2002 Mitsubishi Montero Limited was sold new in California and spent time in New York, where it was acquired by the selling dealer in 2026. Finished in Mystic Black over Charcoal leather, it is powered by a 3.5-liter V6 linked to a five-speed automatic transmission, a dual-range transfer case, a locking center differential, and a limited-slip rear differential. The truck rides on 16\" alloy wheels and is equipped with a power sunroof, fog lights, a roof rack, running boards, heated front bucket seats, an LCD Information Center, woodgrain dashboard trim, air conditioning, a CD stereo, and an Infinity sound system. This Montero has 152k miles and is now offered in Pennsylvania by the selling dealer at no reserve with the owner's manual and a Montana title.",
-        "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Photo_Nov_05_2026_12_57_06_PM-scaled-copy-2026-11-09-iyx-a99b5722ee26f915c9a3e182c99d7e84.jpg?w=940",
+        "title": "1978 Honda CT70 Trail at No Reserve",
+        "summary": "This 1978 Honda CT70 Trail is finished in Black with multi-colored graphics and is powered by a 72cc four-stroke single paired with a three-speed transmission and an automatic clutch. Features include a chrome engine guard, a kick starter, a black seat, an upswept exhaust system, street lighting, chrome twist-lock folding handlebars, 10″ multi-piece wheels, chrome fenders, and a side stand. The bike was acquired by the seller in 2026, and thereafter the oil was changed and the spark plug and air filter were replaced. This CT70 Trail is now showing 315 miles and is offered at no reserve with a clean California title in the seller's name.",
+        "image": "https://bringatrailer.com/wp-content/uploads/2026/11/PXL_20261119_212040877-scaled-copy-2026-11-30-ynu-copy-2026-11-30-6ai-ce43e84cb61badfb19135686611b05b8.jpg?w=940",
         "imageCredit": "",
         "byline": "bringatrailer",
         "readTime": "6 min read",
-        "publishedAt": "2026-11-14T16:10:03.000Z",
-        "sourceUrl": "https://bringatrailer.com/listing/2002-mitsubishi-montero-12/",
+        "publishedAt": "2026-12-05T18:10:15.000Z",
+        "sourceUrl": "https://bringatrailer.com/listing/1978-honda-ct70-trail-10/",
         "popularity": 87,
         "signal": "Trending",
         "tags": [
@@ -994,92 +990,92 @@ export const storybookFixtureData = {
           "bring a trailer",
           "bring",
           "trailer",
-          "2002",
-          "mitsubishi",
-          "montero",
-          "limited"
+          "1978",
+          "honda",
+          "ct70",
+          "trail"
         ],
         "age": 0
       },
       {
-        "id": "car-and-driver-photos-a74425373-2027-acura-integra-type-s-heritage-edition-revealed-gallery",
+        "id": "car-and-driver-photos-a74534520-1982-chevrolet-dodge-honda-nissan-volkswagen-compact-car-comparison-test-gallery",
         "brand": "Car and Driver",
         "brandSlug": "car-and-driver",
         "topic": "EVs",
-        "title": "View Photos of the 2027 Acura Integra Type S",
-        "summary": "See interior and exterior photos of the limited-production Heritage Edition, joining the Integra Type S lineup for 2027.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/7aa61686-dca4-45f6-a060-3c0ab95333f6.jpg",
-        "imageCredit": "Acura",
+        "title": "View Photos of the 1982 Compact Car Comparison Test",
+        "summary": "See the interior and exterior of the 1982 Chevrolet Cavalier, Dodge Omni, Honda Accord, Nissan Stanza and Volkswagen Jetta from every angle.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5c33c101-0387-42fb-975a-67c581ae040c.jpg",
+        "imageCredit": "Robin Riggs",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T17:37:18.000Z",
-        "sourceUrl": "https://www.caranddriver.com/photos/a74425373/2027-acura-integra-type-s-heritage-edition-revealed-gallery/",
-        "popularity": 62,
-        "signal": "Editor Pick",
+        "publishedAt": "2026-12-05T14:00:00.000Z",
+        "sourceUrl": "https://www.caranddriver.com/photos/a74534520/1982-chevrolet-dodge-honda-nissan-volkswagen-compact-car-comparison-test-gallery/",
+        "popularity": 92,
+        "signal": "Most Popular",
         "tags": [
           "evs",
           "car and driver",
           "driver",
           "view",
           "photos",
-          "2027",
-          "acura",
-          "integra"
+          "1982",
+          "compact",
+          "comparison"
         ],
-        "age": 23
+        "age": 4
       },
       {
-        "id": "car-and-driver-news-a74416276-1986-yugo-bring-a-trailer-auction",
+        "id": "car-and-driver-news-a74601968-1997-toyota-previa-bring-a-trailer-auction",
         "brand": "Car and Driver",
         "brandSlug": "car-and-driver",
-        "topic": "Reviews",
-        "title": "If You Missed Out Last Time, Here’s Your Chance to Buy a Brand-New 1986 Yugo",
-        "summary": "It has just 121 miles and is up for sale on Bring a Trailer.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/e471fc10-87b7-40b6-977d-7f636f834a29.jpg",
+        "topic": "EVs",
+        "title": "Supercharged. Mid-Engined. Minivan? This Toyota Previa Is All That",
+        "summary": "Fans of unconventional minivans will want to check out this example on Bring a Trailer.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/564090b4-b12c-4bc8-9e92-31432060aa24.jpg",
         "imageCredit": "Bring a Trailer",
         "byline": "Brendan McAleer",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T16:00:00.000Z",
-        "sourceUrl": "https://www.caranddriver.com/news/a74416276/1986-yugo-bring-a-trailer-auction/",
+        "publishedAt": "2026-12-05T16:00:00.000Z",
+        "sourceUrl": "https://www.caranddriver.com/news/a74601968/1997-toyota-previa-bring-a-trailer-auction/",
         "popularity": 98,
+        "signal": "Editor Pick",
+        "tags": [
+          "evs",
+          "car and driver",
+          "driver",
+          "supercharged",
+          "mid-engined",
+          "minivan",
+          "this",
+          "toyota"
+        ],
+        "age": 2
+      },
+      {
+        "id": "car-and-driver-news-a74616422-volvo-semi-truck-remote-control-details",
+        "brand": "Car and Driver",
+        "brandSlug": "car-and-driver",
+        "topic": "Reviews",
+        "title": "Volvo's Newest Semi Truck Might Be the World’s Biggest RC Car",
+        "summary": "Thanks to the ‘Remote Steer’ feature, all your sandbox Tonka truck dreams come to full-size life.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/948816e6-251a-4660-ad42-70bb9e39fd1c.jpeg",
+        "imageCredit": "Volvo",
+        "byline": "Brendan McAleer",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T14:00:00.000Z",
+        "sourceUrl": "https://www.caranddriver.com/news/a74616422/volvo-semi-truck-remote-control-details/",
+        "popularity": 86,
         "signal": "Editor Pick",
         "tags": [
           "reviews",
           "car and driver",
           "driver",
-          "missed",
-          "last",
-          "time",
-          "here",
-          "your"
+          "volvo",
+          "newest",
+          "semi",
+          "truck",
+          "might"
         ],
-        "age": 0
-      },
-      {
-        "id": "car-and-driver-news-a74426798-ford-f150-lobo-regular-cab-street-truck-spied",
-        "brand": "Car and Driver",
-        "brandSlug": "car-and-driver",
-        "topic": "Reviews",
-        "title": "Spied! Ford May Finally Be Working on a Two-Door F-150 Lobo Street Truck",
-        "summary": "New spy photos show a lowered regular-cab F-150 with a mix of styling elements from the Lobo and Ford Performance FP700S.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/719b859d-c30c-422a-876c-0ba9006dfd81.png",
-        "imageCredit": "KGP Photography",
-        "byline": "Eric Stafford",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:15:00.000Z",
-        "sourceUrl": "https://www.caranddriver.com/news/a74426798/ford-f150-lobo-regular-cab-street-truck-spied/",
-        "popularity": 92,
-        "signal": "Most Popular",
-        "tags": [
-          "reviews",
-          "car and driver",
-          "driver",
-          "spied",
-          "ford",
-          "finally",
-          "working",
-          "two-door"
-        ],
-        "age": 18
+        "age": 4
       },
       {
         "id": "hot-rod-events-sema-2026-hottest-engine-bays-engines-gallery",
@@ -1094,8 +1090,8 @@ export const storybookFixtureData = {
         "readTime": "4 min read",
         "publishedAt": "2026-11-11T00:33:03.000Z",
         "sourceUrl": "https://www.hotrod.com/events/sema-2026-hottest-engine-bays-engines-gallery",
-        "popularity": 67,
-        "signal": "Trending",
+        "popularity": 76,
+        "signal": "Editor Pick",
         "tags": [
           "evs",
           "hot rod",
@@ -1106,219 +1102,219 @@ export const storybookFixtureData = {
           "bays",
           "wildest"
         ],
-        "age": 88
+        "age": 594
       },
       {
-        "id": "hot-rod-features-632-crate-engine-big-block-chevy-guide",
+        "id": "hot-rod-features-nick-rinehart-2700-hp-1967-chevy-nova-drag-week-2026",
         "brand": "HOT ROD",
         "brandSlug": "hot-rod",
         "topic": "EVs",
-        "title": "The Ultimate Guide to 632 Crate Engines: From Budget Street Builds to 1,900 HP",
-        "summary": "When it comes to mega-inch Chevy 632 engine packages, the choices are virtually limitless.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/69f94f82-37bd-4cb4-822a-e84cb268d3b0.jpg",
-        "imageCredit": "Alan Muir",
-        "byline": "Barry Kluczyk",
+        "title": "Nick Rinehart’s 2,700-HP 1967 Chevy Nova Wins His Class at Drag Week 2026 With a 7.17 Average",
+        "summary": "A twin-turbo 540ci big-block Chevy, two 200-mph passes, a couple of 6-second runs, and a 7.17 final average carried this street-driven Nova to the Pro Street Power Adder title.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/c78d46d8-b600-4dad-822d-5f986d99444f.jpg",
+        "imageCredit": "Kevin DiOssi",
+        "byline": "Kevin McKenna",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T12:00:00.000Z",
-        "sourceUrl": "https://www.hotrod.com/features/632-crate-engine-big-block-chevy-guide",
+        "publishedAt": "2026-12-04T11:00:00.000Z",
+        "sourceUrl": "https://www.hotrod.com/features/nick-rinehart-2700-hp-1967-chevy-nova-drag-week-2026",
         "popularity": 97,
         "signal": "Continue",
         "tags": [
           "evs",
           "hot rod",
-          "ultimate",
-          "guide",
-          "crate",
-          "engines",
-          "from",
-          "budget"
+          "nick",
+          "rinehart",
+          "700-hp",
+          "1967",
+          "chevy",
+          "nova"
         ],
-        "age": 28
+        "age": 31
       },
       {
-        "id": "hot-rod-events-john-omalley-boosted-motorsports-charger-las-vegas-grudge-match",
+        "id": "hot-rod-features-operation-motorsport-racing-helps-veterans-recover",
         "brand": "HOT ROD",
         "brandSlug": "hot-rod",
-        "topic": "EVs",
-        "title": "Grudge Race: John O’Malley’s 2026 Dodge Charger Wins It All in Las Vegas",
-        "summary": "After winning Roadkill Nights on Woodward Avenue, John O’Malley’s ’26 Charger took the Direct Connection Grudge title at The Strip in Las Vegas.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/ec9b335a-c61d-4760-82c6-85b3fec29f7d.jpg",
-        "imageCredit": "NHRA",
-        "byline": "KJ Jones",
+        "topic": "Racing",
+        "title": "How Operation Motorsport Uses Racing to Help Veterans Recover and Reconnect",
+        "summary": "For medically retired veterans, joining a race team can restore the teamwork, purpose, and belonging they lost.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/1cffed9c-ca2b-439e-85fe-fc3f1fbafe7f.jpg",
+        "imageCredit": "Richard Prince",
+        "byline": "Richard Prince",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-12T22:39:07.000Z",
-        "sourceUrl": "https://www.hotrod.com/events/john-omalley-boosted-motorsports-charger-las-vegas-grudge-match",
+        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "sourceUrl": "https://www.hotrod.com/features/operation-motorsport-racing-helps-veterans-recover",
         "popularity": 91,
         "signal": "Trending",
         "tags": [
-          "evs",
+          "racing",
           "hot rod",
-          "grudge",
-          "race",
-          "john",
-          "malley",
-          "2026",
-          "dodge"
+          "operation",
+          "motorsport",
+          "uses",
+          "help",
+          "veterans"
         ],
-        "age": 41
+        "age": 52
       },
       {
-        "id": "motortrend-news-first-look-2027-acura-integra-type-s-heritage-edition-type-r",
+        "id": "motortrend-news-dodge",
         "brand": "MotorTrend",
         "brandSlug": "motortrend",
         "topic": "News",
-        "title": "The 2027 Acura Integra Type S Heritage Edition Is a $58K Nod to the DC2",
-        "summary": "With yellow paint, copper wheels, and a titanium shifter, this limited Integra Type S knows its history.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/91897622-012a-4c89-b2f2-ee080918b6a1.jpg",
+        "title": "The Dodge Charger Is Heading Back to NASCAR. Here’s Your First Look at the New Car",
+        "summary": "After a 14-year hiatus, Dodge returns to America’s premier stock car racing series with the new SRT Cup car.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/e87d6275-19f7-43d1-b6b4-d7b4ac3b04c2.jpg",
         "imageCredit": "MotorTrend",
-        "byline": "Frank Markus",
+        "byline": "Erik Johnson",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:10:35.304Z",
-        "sourceUrl": "https://www.motortrend.com/news/first-look-2027-acura-integra-type-s-heritage-edition-type-r",
+        "publishedAt": "2026-12-05T02:30:00.000Z",
+        "sourceUrl": "https://www.motortrend.com/news/dodge",
         "popularity": 96,
         "signal": "Most Popular",
         "tags": [
           "news",
           "motortrend",
-          "2027",
-          "acura",
-          "integra",
-          "type",
-          "heritage"
+          "dodge",
+          "charger",
+          "heading",
+          "back",
+          "nascar"
         ],
-        "age": 20
+        "age": 16
       },
       {
-        "id": "motortrend-features-2027-nissan-suvs-trucks-lineup-updates-changes",
+        "id": "motortrend-news-dodge-recalls-15-durangos-for-having-wrong-engine-configuration",
         "brand": "MotorTrend",
         "brandSlug": "motortrend",
-        "topic": "Trucks",
-        "title": "2027 Nissan SUVs and Trucks Lineup: Rogue Hybrid Is Here, Plus New Trims Galore",
-        "summary": "Nissan’s range of SUVs and trucks sees the introduction of a new Rogue Hybrid alongside fresh Rock Creek and Dark Armor variants.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/37392bf6-03cb-460d-9593-169b3f4b9e10.jpg",
+        "topic": "Performance",
+        "title": "Dodge Recalls 15 Durangos for Having the Wrong Engine Configuration",
+        "summary": "Yes, you read that right.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/35dbf3ec-dd97-443b-b70f-ebd93135633d.jpg",
         "imageCredit": "MotorTrend",
-        "byline": "Billy Rehbock",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T15:00:00.000Z",
-        "sourceUrl": "https://www.motortrend.com/features/2027-nissan-suvs-trucks-lineup-updates-changes",
+        "byline": "Miguel Cortina",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T22:53:21.447Z",
+        "sourceUrl": "https://www.motortrend.com/news/dodge-recalls-15-durangos-for-having-wrong-engine-configuration",
         "popularity": 90,
         "signal": "Editor Pick",
         "tags": [
-          "trucks",
+          "performance",
           "motortrend",
-          "2027",
-          "nissan",
-          "suvs",
-          "lineup"
+          "dodge",
+          "recalls",
+          "durangos",
+          "having",
+          "wrong"
         ],
-        "age": 25
+        "age": 19
       },
       {
-        "id": "motortrend-features-2027-lexus-rx-best-value-trim-level",
+        "id": "motortrend-news-whats-next-for-rivian-ceo-rj-scaringe-interview-inevitable-ep-149",
         "brand": "MotorTrend",
         "brandSlug": "motortrend",
         "topic": "EVs",
-        "title": "Which 2027 Lexus RX Trim Offers the Best Value? Here’s Our Pick of the RX Litter",
-        "summary": "The 2027 Lexus RX features four powertrains and six different trims. We outline every RX and recommend the version of the Lexus midsize SUV that offers the best value.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4d11de18-7a18-4a93-bfb6-5671b52af68f.jpg",
+        "title": "What’s Next for Rivian? CEO RJ Scaringe Opens Up on R2, Autonomy, AI, and the Future Beyond R3",
+        "summary": "We visit Rivian’s factory in Normal, Illinois, for an exclusive, celebratory chat with the automaker’s top exec.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/efd01665-b6cb-4ff0-b15e-b26bf622baaa.jpg",
         "imageCredit": "MotorTrend",
-        "byline": "Kristen Lee",
+        "byline": "Edward Loh",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T14:00:00.000Z",
-        "sourceUrl": "https://www.motortrend.com/features/2027-lexus-rx-best-value-trim-level",
+        "publishedAt": "2026-12-04T17:00:00.000Z",
+        "sourceUrl": "https://www.motortrend.com/news/whats-next-for-rivian-ceo-rj-scaringe-interview-inevitable-ep-149",
         "popularity": 84,
         "signal": "Most Popular",
         "tags": [
           "evs",
           "motortrend",
-          "which",
-          "2027",
-          "lexus",
-          "trim",
-          "offers",
-          "best"
-        ],
-        "age": 26
-      },
-      {
-        "id": "road-and-track-photos-a74411519-see-every-angle-of-the-2027-chevrolet-silverado",
-        "brand": "Road & Track",
-        "brandSlug": "road-and-track",
-        "topic": "EVs",
-        "title": "See Every Angle of The 2027 Chevrolet Silverado",
-        "summary": "Road & Track editors recommend this evs story.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4e5caef4-a97d-4ac4-a7e8-b7296673dfbb.jpg",
-        "imageCredit": "Chevrolet",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T14:56:04.000Z",
-        "sourceUrl": "https://www.roadandtrack.com/photos/a74411519/see-every-angle-of-the-2027-chevrolet-silverado/",
-        "popularity": 99,
-        "signal": "Continue",
-        "tags": [
-          "evs",
-          "road & track",
-          "road",
-          "track",
-          "every",
-          "angle",
-          "2027",
-          "chevrolet"
+          "what",
+          "next",
+          "rivian",
+          "scaringe",
+          "opens",
+          "autonomy"
         ],
         "age": 25
       },
       {
-        "id": "road-and-track-news-a74426729-peek-inside-the-ford-vault-a-new-museum-housing-the-best-from-ford-and-lincoln",
-        "brand": "Road & Track",
-        "brandSlug": "road-and-track",
-        "topic": "Buying Guides",
-        "title": "Peek Inside the Ford Vault, a New Museum Housing the Best From Ford and Lincoln",
-        "summary": "The Vault will eventually open to public eyes, and it’ll be worth a visit once it does.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/65653640-562a-4ccf-9eaf-d5638177dbe0.jpg",
-        "imageCredit": "Zac Palmer",
-        "byline": "Zac Palmer",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:53:19.000Z",
-        "sourceUrl": "https://www.roadandtrack.com/news/a74426729/peek-inside-the-ford-vault-a-new-museum-housing-the-best-from-ford-and-lincoln/",
-        "popularity": 95,
-        "signal": "Trending",
-        "tags": [
-          "buying guides",
-          "road & track",
-          "buying",
-          "guides",
-          "road",
-          "track",
-          "peek",
-          "inside"
-        ],
-        "age": 19
-      },
-      {
-        "id": "road-and-track-news-a74425320-takata-airbag-trouble-prompts-new-recall-of-314000-toyota-and-lexus-vehicles",
+        "id": "road-and-track-photos-a74468489-see-more-photos-of-the-2027-mercedes-maybach-s680-4matic-and-the-2027-rolls-royce-ghost-ii",
         "brand": "Road & Track",
         "brandSlug": "road-and-track",
         "topic": "News",
-        "title": "Takata Airbag Trouble Prompts New Recall Of 314,000 Toyota And Lexus Vehicles",
-        "summary": "Aging propellant in certain Takata passenger airbags could cause a rupture during deployment.",
-        "image": "https://hips.hearstapps.com/roadandtrack/assets/16/34/1472225486-takata.jpg",
-        "imageCredit": "Toru Yamanaka/AFP",
-        "byline": "Stephen Rivers",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T18:44:11.000Z",
-        "sourceUrl": "https://www.roadandtrack.com/news/a74425320/takata-airbag-trouble-prompts-new-recall-of-314000-toyota-and-lexus-vehicles/",
-        "popularity": 89,
+        "title": "See More Photos of The 2027 Mercedes-Maybach S680 4Matic and The 2027 Rolls-Royce Ghost II",
+        "summary": "Road & Track editors recommend this news story.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/67d03617-dff2-48d9-a12f-5efc2aabbc69.jpg",
+        "imageCredit": "Grant Hindsley",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T13:00:00.000Z",
+        "sourceUrl": "https://www.roadandtrack.com/photos/a74468489/see-more-photos-of-the-2027-mercedes-maybach-s680-4matic-and-the-2027-rolls-royce-ghost-ii/",
+        "popularity": 75,
         "signal": "Continue",
         "tags": [
           "news",
           "road & track",
           "road",
           "track",
-          "takata",
-          "airbag",
-          "trouble",
-          "prompts"
+          "more",
+          "photos",
+          "2027",
+          "mercedes-maybach"
         ],
-        "age": 21
+        "age": 29
+      },
+      {
+        "id": "road-and-track-news-a74619906-isack-hadjar-first-f1-pole-abu-dhabi",
+        "brand": "Road & Track",
+        "brandSlug": "road-and-track",
+        "topic": "Racing",
+        "title": "Isack Hadjar Gets His First F1 Pole in 2026 Season Finale",
+        "summary": "The Red Bull driver ends his second season, interrupted by an injury, with his maiden F1 pole position.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg",
+        "imageCredit": "Bryn Lennon - Formula 1",
+        "byline": "Victoria Beaver",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T16:33:12.000Z",
+        "sourceUrl": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/",
+        "popularity": 95,
+        "signal": "Trending",
+        "tags": [
+          "racing",
+          "road & track",
+          "road",
+          "track",
+          "isack",
+          "hadjar",
+          "gets",
+          "first"
+        ],
+        "age": 2
+      },
+      {
+        "id": "road-and-track-news-a74616931-dodge-returns-to-the-nascar-cup-series-with-this-charger",
+        "brand": "Road & Track",
+        "brandSlug": "road-and-track",
+        "topic": "Racing",
+        "title": "Dodge Returns to the NASCAR Cup Series With This Charger",
+        "summary": "Just two of these new Chargers will run full-time in the Cup Series next year.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/7ef40b86-91fb-4934-ba2d-c9423316fec4.jpg",
+        "imageCredit": "© 2026 Stellantis",
+        "byline": "Fred Smith",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T02:30:00.000Z",
+        "sourceUrl": "https://www.roadandtrack.com/news/a74616931/dodge-returns-to-the-nascar-cup-series-with-this-charger/",
+        "popularity": 89,
+        "signal": "Continue",
+        "tags": [
+          "racing",
+          "road & track",
+          "road",
+          "track",
+          "dodge",
+          "returns",
+          "nascar",
+          "series"
+        ],
+        "age": 16
       }
     ],
     "sourceNotes": [
@@ -1340,21 +1336,21 @@ export const storybookFixtureData = {
         "brand": "Car and Driver",
         "brandSlug": "car-and-driver",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 36
       },
       {
         "brand": "HOT ROD",
         "brandSlug": "hot-rod",
         "feedCount": 1,
-        "importedCount": 50,
+        "importedCount": 36,
         "selectedCount": 36
       },
       {
         "brand": "MotorTrend",
         "brandSlug": "motortrend",
         "feedCount": 3,
-        "importedCount": 56,
+        "importedCount": 52,
         "selectedCount": 36
       },
       {
@@ -1369,475 +1365,479 @@ export const storybookFixtureData = {
   "flux": {
     "stories": [
       {
-        "id": "elle-culture-celebrities-a74423776-rihanna-son-riot-arena-homme-plus-magazine-cover-debut-photos",
+        "id": "elle-elleextra-events-a74603167-art-basel-miami-beach-2026-celebrity-photos",
         "brand": "Elle",
         "brandSlug": "elle",
         "topic": "Culture",
-        "title": "Rihanna’s Son Riot Made His Magazine Cover Debut—and She Shared All 6 Versions",
-        "summary": "Elle editors recommend this culture story.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4a63af22-7f22-4abd-95ae-a8b1b975d51d.jpg",
-        "imageCredit": "Instagram",
-        "byline": "Alyssa Bailey",
+        "title": "The Best Celebrity Sightings at Art Basel Miami Beach 2026",
+        "summary": "See who’s stepping out for this year’s parties.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/c474cef2-24d8-4dc0-b89f-54dfc6aa3d73.jpg",
+        "imageCredit": "Madison McGaw/BFA.com",
+        "byline": "Moriel Mizrahi Finder",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-13T16:23:18.000Z",
-        "sourceUrl": "https://www.elle.com/culture/celebrities/a74423776/rihanna-son-riot-arena-homme-plus-magazine-cover-debut-photos/",
-        "popularity": 96,
-        "signal": "Most Popular",
+        "publishedAt": "2026-12-05T01:01:47.000Z",
+        "sourceUrl": "https://www.elle.com/elleextra/events/a74603167/art-basel-miami-beach-2026-celebrity-photos/",
+        "popularity": 82,
+        "signal": "Editor Pick",
         "tags": [
           "culture",
           "elle",
-          "rihanna",
-          "riot",
-          "made",
-          "magazine",
-          "cover"
+          "best",
+          "celebrity",
+          "sightings",
+          "basel",
+          "miami"
         ],
-        "age": 24
+        "age": 17
       },
       {
-        "id": "elle-fashion-shopping-a74425386-black-friday-jewelry-deals-2026",
+        "id": "elle-fashion-celebrity-style-a74613869-greta-lee-dior-fall-2027",
         "brand": "Elle",
         "brandSlug": "elle",
         "topic": "Style",
-        "title": "The Best Early Black Friday Jewelry Deals of 2026 to Gift (or Keep for Yourself)",
-        "summary": "From tennis bracelets to drop earrings, these dazzling deals are too good to miss.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/b480b33d-516f-4a24-b2a1-f347abdd0849.jpg",
-        "imageCredit": "Jared",
-        "byline": "Laura Tarafa",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T15:00:00.000Z",
-        "sourceUrl": "https://www.elle.com/fashion/shopping/a74425386/black-friday-jewelry-deals-2026/",
+        "title": "Greta Lee Channeled ‘Sexy Librarian Chic’ at Dior’s Dublin Show",
+        "summary": "The actress talks front-row style, Jonathan Anderson, and returning to Broadway.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/da48ffc6-559d-4db8-bfa6-f0e10f8693fe.jpg",
+        "imageCredit": "Marco Bahler",
+        "byline": "Matthew Velasco",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T18:16:15.000Z",
+        "sourceUrl": "https://www.elle.com/fashion/celebrity-style/a74613869/greta-lee-dior-fall-2027/",
         "popularity": 100,
         "signal": "Most Popular",
         "tags": [
           "style",
           "elle",
-          "best",
-          "early",
-          "black",
-          "friday",
-          "jewelry"
+          "greta",
+          "channeled",
+          "sexy",
+          "librarian",
+          "chic"
         ],
-        "age": 1
+        "age": 0
       },
       {
-        "id": "elle-horoscopes-daily-a108-pisces-daily-horoscope",
+        "id": "elle-culture-celebrities-a74619950-lady-gaga-first-holiday-season-as-a-mom-source-comments",
         "brand": "Elle",
         "brandSlug": "elle",
-        "topic": "Horoscopes",
-        "title": "Pisces Daily Horoscope",
-        "summary": "(February 19 - March 20)",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
-        "imageCredit": "Spiros Halaris",
-        "byline": "The AstroTwins",
+        "topic": "Culture",
+        "title": "Why Lady Gaga ‘Couldn’t Be Happier’ About Her 1st Holiday Season as a Mom",
+        "summary": "Elle editors recommend this culture story.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/86f7de88-defa-4f33-a637-7d1b2ba83ef8.jpeg",
+        "imageCredit": "ALBERTO PIZZOLI",
+        "byline": "Ecleen Luzmila Caraballo",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T07:00:08.000Z",
-        "sourceUrl": "https://www.elle.com/horoscopes/daily/a108/pisces-daily-horoscope/",
+        "publishedAt": "2026-12-05T18:03:09.000Z",
+        "sourceUrl": "https://www.elle.com/culture/celebrities/a74619950/lady-gaga-first-holiday-season-as-a-mom-source-comments/",
         "popularity": 94,
         "signal": "Editor Pick",
         "tags": [
-          "horoscopes",
+          "culture",
           "elle",
-          "pisces",
-          "daily",
-          "horoscope"
+          "lady",
+          "gaga",
+          "couldn",
+          "happier",
+          "about"
         ],
-        "age": 9
+        "age": 0
       },
       {
-        "id": "elle-decor-design-decorate-house-interiors-a74208460-isabel-lopez-quesada-menorca-house-tour",
+        "id": "elle-decor-design-decorate-house-interiors-a74444664-laura-jenkins-bay-area-midcentury-house-tour",
         "brand": "Elle Décor",
         "brandSlug": "elle-decor",
         "topic": "Design",
-        "title": "A Menorca Farmhouse Finds Its Easy Elegance",
-        "summary": "Isabel López-Quesada honored the historical essence of a 19th-century Menorcan retreat while introducing vibrant colors and an elevated ease.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/e9988052-f01b-4071-81fe-ff1df3a314ff.jpg",
-        "imageCredit": "Ricardo Labougle",
-        "byline": "Sarah Cristobal",
+        "title": "A Midcentury Bay Area House Gets Its First Refresh in 70 Years",
+        "summary": "To update a 1957 home that had been owned by just one family, designer Laura W. Jenkins blends historic preservation with custom walnut cabinetry and playful modern details.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/db40c382-53b5-4ca0-a4af-cb105e276a21.jpg",
+        "imageCredit": "Joseph Bradshaw",
+        "byline": "Geoffrey Montes",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T15:00:00.000Z",
-        "sourceUrl": "https://www.elledecor.com/design-decorate/house-interiors/a74208460/isabel-lopez-quesada-menorca-house-tour/",
+        "publishedAt": "2026-12-05T15:00:00.000Z",
+        "sourceUrl": "https://www.elledecor.com/design-decorate/house-interiors/a74444664/laura-jenkins-bay-area-midcentury-house-tour/",
         "popularity": 99,
         "signal": "Trending",
         "tags": [
           "design",
           "elle décor",
           "elle",
-          "menorca",
-          "farmhouse",
-          "finds",
-          "easy",
-          "elegance"
+          "midcentury",
+          "area",
+          "house",
+          "gets",
+          "first"
         ],
-        "age": 1
+        "age": 3
       },
       {
-        "id": "elle-decor-life-culture-a74414876-tina-barney-fashion-book-design-interview",
-        "brand": "Elle Décor",
-        "brandSlug": "elle-decor",
-        "topic": "Style",
-        "title": "On the Couch: Tina Barney",
-        "summary": "In honor of her new book, the celebrated photographer shares some select sources of inspiration.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/8d6eb59a-cb16-4bcb-9f37-5309e46326b2.jpg",
-        "imageCredit": "Tina Barney",
-        "byline": "Annie Goldsmith",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T22:40:27.000Z",
-        "sourceUrl": "https://www.elledecor.com/life-culture/a74414876/tina-barney-fashion-book-design-interview/",
-        "popularity": 93,
-        "signal": "Continue",
-        "tags": [
-          "style",
-          "elle décor",
-          "elle",
-          "couch",
-          "tina",
-          "barney"
-        ],
-        "age": 17
-      },
-      {
-        "id": "elle-decor-promotions-a74426956-bulgari-palm-beach-boutique",
+        "id": "elle-decor-life-culture-a74616394-athena-calderone-art-basel-2026",
         "brand": "Elle Décor",
         "brandSlug": "elle-decor",
         "topic": "Design",
-        "title": "Bulgari Brings High Jewelry to a Palm Beach Stronghold",
-        "summary": "To celebrate its new boutique, the Italian house unveiled its Eclettica collection at a quintessential South Florida estate.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c2d7635a-6b4c-4f64-a37f-d060a96e5198.jpg",
-        "imageCredit": "BFA",
-        "byline": "Maxine Arnheiter",
+        "title": "Athena Calderone Shares Her Miami Art Week Photo Diary",
+        "summary": "The Studio Athena Calderone founder designed a space within this year’s Art Basel Collectors Lounge.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/3a9f9829-61a7-4c0b-891d-f0b50324273a.jpg",
+        "imageCredit": "Joe Kramm",
+        "byline": "Annie Goldsmith",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:26:39.000Z",
-        "sourceUrl": "https://www.elledecor.com/promotions/a74426956/bulgari-palm-beach-boutique/",
+        "publishedAt": "2026-12-04T22:50:37.000Z",
+        "sourceUrl": "https://www.elledecor.com/life-culture/a74616394/athena-calderone-art-basel-2026/",
+        "popularity": 93,
+        "signal": "Continue",
+        "tags": [
+          "design",
+          "elle décor",
+          "elle",
+          "athena",
+          "calderone",
+          "shares",
+          "miami",
+          "week"
+        ],
+        "age": 19
+      },
+      {
+        "id": "elle-decor-life-culture-a74579488-art-basel-2026",
+        "brand": "Elle Décor",
+        "brandSlug": "elle-decor",
+        "topic": "Design",
+        "title": "Outside Miami’s Fairs, Art Projects Embrace Play and Wonder",
+        "summary": "This year, public installations surrounding Art Basel and Design Miami ask visitors to channel childlike curiosity and imagination.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5e5dd3d1-86fe-41ee-8ac2-68cea8cb9a02.jpg",
+        "imageCredit": "",
+        "byline": "Stephen Wallis",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-04T21:45:43.000Z",
+        "sourceUrl": "https://www.elledecor.com/life-culture/a74579488/art-basel-2026/",
         "popularity": 87,
         "signal": "Trending",
         "tags": [
           "design",
           "elle décor",
           "elle",
-          "bulgari",
-          "brings",
-          "high",
-          "jewelry",
-          "palm"
+          "outside",
+          "miami",
+          "fairs",
+          "projects",
+          "embrace"
         ],
-        "age": 18
+        "age": 21
       },
       {
-        "id": "esquire-news-politics-politics-a74427369-huang-scandal-trump",
+        "id": "esquire-news-politics-politics-a74616940-private-equity-ruins-everything-boston-firetrucks",
         "brand": "Esquire",
         "brandSlug": "esquire",
         "topic": "Features",
-        "title": "Somehow It Makes Perfect Sense That What Jensen Huang Inspires in Trump Is ... Empathy",
-        "summary": "On the one hand, it’s empathy for a philanderer who may have compromised national security. On the other hand, between this and the 60 Minutes interview, displaying real human emotion twice in one week might be a new record.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4173163f-0e73-4f20-9d00-7c99ac0694b9.jpeg",
-        "imageCredit": "JIM WATSON",
+        "title": "Private Equity Is Jacking Up the Price of Fire Trucks, and City Governments Are (Rightfully) Pissed",
+        "summary": "Boston mayor Michelle Wu is hopefully setting a trend by trying to sue the pants off these money-grubbers.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/3d2b9a94-b354-4e1d-b79b-dfa7f7be4986.jpeg",
+        "imageCredit": "Education Images",
         "byline": "Charles P. Pierce",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T00:43:29.000Z",
-        "sourceUrl": "https://www.esquire.com/news-politics/politics/a74427369/huang-scandal-trump/",
+        "publishedAt": "2026-12-04T22:26:00.000Z",
+        "sourceUrl": "https://www.esquire.com/news-politics/politics/a74616940/private-equity-ruins-everything-boston-firetrucks/",
         "popularity": 98,
         "signal": "Editor Pick",
         "tags": [
           "features",
           "esquire",
-          "somehow",
-          "makes",
-          "perfect",
-          "sense",
-          "that"
-        ],
-        "age": 15
-      },
-      {
-        "id": "esquire-style-mens-fashion-a74425145-best-of-the-week-november-13-2026",
-        "brand": "Esquire",
-        "brandSlug": "esquire",
-        "topic": "Style",
-        "title": "Boots, Bags, and All the New Launches Esquire’s Editors Loved This Week",
-        "summary": "Plus an incredible Filson and Baracuta collab.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/5e8cf64c-a525-4990-b3c8-6011c3484222.jpg",
-        "imageCredit": "R.M. Williams/Jolie/Bennett Winch/Sperry/Sabah/NN.07",
-        "byline": "Luke Guillory",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T22:08:26.000Z",
-        "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74425145/best-of-the-week-november-13-2026/",
-        "popularity": 92,
-        "signal": "Most Popular",
-        "tags": [
-          "style",
-          "esquire",
-          "boots",
-          "bags",
-          "launches",
-          "editors"
-        ],
-        "age": 18
-      },
-      {
-        "id": "esquire-entertainment-tv-a74415920-rings-of-power-worth-watching",
-        "brand": "Esquire",
-        "brandSlug": "esquire",
-        "topic": "Culture",
-        "title": "Is The Rings of Power Still Worth Watching?",
-        "summary": "As The Lord of the Rings prequel enters its third of five planned seasons, let’s admit that Jeff Bezos spent a little too much money making this a reality.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4928d689-cfb1-4b5c-ba51-7602cdfaf459.jpg",
-        "imageCredit": "Prime Video",
-        "byline": "Eric Francisco",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T19:57:15.000Z",
-        "sourceUrl": "https://www.esquire.com/entertainment/tv/a74415920/rings-of-power-worth-watching/",
-        "popularity": 86,
-        "signal": "Editor Pick",
-        "tags": [
-          "culture",
-          "esquire",
-          "rings",
-          "power",
-          "still",
-          "worth",
-          "watching"
+          "private",
+          "equity",
+          "jacking",
+          "price",
+          "fire"
         ],
         "age": 20
       },
       {
-        "id": "harpers-bazaar-celebrity-latest-a74430438-dua-lipa-cobalt-blue-north-face-jacket-chanel-bag-photos",
+        "id": "esquire-entertainment-movies-a74614977-new-star-wars-trilogy",
+        "brand": "Esquire",
+        "brandSlug": "esquire",
+        "topic": "Culture",
+        "title": "A Whole New Star Wars Trilogy Is Launching After Shawn Levy’s Starfighter",
+        "summary": "Somehow, the Skywalkers have returned.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/6fc8ac93-3e21-4080-bf5c-c98d01ec7201.jpg",
+        "imageCredit": "Lucasfilm",
+        "byline": "Eric Francisco",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T22:08:27.000Z",
+        "sourceUrl": "https://www.esquire.com/entertainment/movies/a74614977/new-star-wars-trilogy/",
+        "popularity": 92,
+        "signal": "Most Popular",
+        "tags": [
+          "culture",
+          "esquire",
+          "whole",
+          "star",
+          "wars",
+          "trilogy",
+          "launching"
+        ],
+        "age": 20
+      },
+      {
+        "id": "esquire-style-mens-fashion-a74612851-best-of-the-week-december-4-2026",
+        "brand": "Esquire",
+        "brandSlug": "esquire",
+        "topic": "Style",
+        "title": "Sweaters, Sneakers, and All the New Launches Esquire’s Editors Loved This Week",
+        "summary": "Plus, Leica’s brand-new $8,500 camera.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5aeecda7-c662-4094-90b9-f95761115a3d.jpg",
+        "imageCredit": "C.P. Company/JW Anderson/Zegna/Stone Island/CQP/Brut",
+        "byline": "Luke Guillory",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T21:16:26.000Z",
+        "sourceUrl": "https://www.esquire.com/style/mens-fashion/a74612851/best-of-the-week-december-4-2026/",
+        "popularity": 86,
+        "signal": "Editor Pick",
+        "tags": [
+          "style",
+          "esquire",
+          "sweaters",
+          "sneakers",
+          "launches",
+          "editors"
+        ],
+        "age": 21
+      },
+      {
+        "id": "harpers-bazaar-celebrity-latest-a74619913-emma-corrin-pride-prejudice-style-streak-conner-ives-bird-jacket-y2k-graphic-tee-photos",
+        "brand": "Harper's Bazaar",
+        "brandSlug": "harpers-bazaar",
+        "topic": "Style",
+        "title": "Emma Corrin’s Latest Pride and Prejudice Looks Include a Conner Ives Coat and a Statement Tee",
+        "summary": "“Mrs. Darcy” has arrived",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/b17d3da7-5f5e-4862-ad7c-c76bfe22a4f8.png",
+        "imageCredit": "Getty Images",
+        "byline": "Sophie Wang",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T18:45:57.000Z",
+        "sourceUrl": "https://www.harpersbazaar.com/celebrity/latest/a74619913/emma-corrin-pride-prejudice-style-streak-conner-ives-bird-jacket-y2k-graphic-tee-photos/",
+        "popularity": 97,
+        "signal": "Continue",
+        "tags": [
+          "style",
+          "harper's bazaar",
+          "harper",
+          "bazaar",
+          "emma",
+          "corrin",
+          "latest",
+          "pride"
+        ],
+        "age": 0
+      },
+      {
+        "id": "harpers-bazaar-fashion-a74616419-dior-prefall-2027-dublin-jonathan-anderson-review",
+        "brand": "Harper's Bazaar",
+        "brandSlug": "harpers-bazaar",
+        "topic": "Style",
+        "title": "Dior Delivers a Collection Full of For-the-Heads References in Dublin",
+        "summary": "In his home country of Ireland, Jonathan Anderson showed Donegal tweeds, updated riffs on the New Look, and so many Easter eggs",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/687388f3-e861-4a17-ad0a-8d5c70a25eba.gif",
+        "imageCredit": "Getty Images",
+        "byline": "Camille Freestone",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-04T22:00:55.000Z",
+        "sourceUrl": "https://www.harpersbazaar.com/fashion/a74616419/dior-prefall-2027-dublin-jonathan-anderson-review/",
+        "popularity": 85,
+        "signal": "Continue",
+        "tags": [
+          "style",
+          "harper's bazaar",
+          "harper",
+          "bazaar",
+          "dior",
+          "delivers",
+          "collection",
+          "full"
+        ],
+        "age": 20
+      },
+      {
+        "id": "harpers-bazaar-celebrity-latest-a74619712-kylie-jenner-lingerie-catsuit-khy-pop-up-los-angeles-photos",
         "brand": "Harper's Bazaar",
         "brandSlug": "harpers-bazaar",
         "topic": "Culture",
-        "title": "Dua Lipa Matches Her Fleece Puffer to Her Chanel for a Day of High-Low Dressing",
-        "summary": "Cobalt blue on cobalt blue",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/b70661e2-73a9-474e-8a69-b168f87eee7c.jpg",
-        "imageCredit": "@dualipa Instagram",
+        "title": "Kylie Jenner Wears a Second-Skin Lingerie Catsuit for Her Khy Pop-Up",
+        "summary": "Plus, she matched with Stormi",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/83636178-2e0b-4dbc-85b4-ae91d96b9d82.jpeg",
+        "imageCredit": "DUTCH/Bauer-Griffin",
         "byline": "Sophie Wang",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T15:58:46.000Z",
-        "sourceUrl": "https://www.harpersbazaar.com/celebrity/latest/a74430438/dua-lipa-cobalt-blue-north-face-jacket-chanel-bag-photos/",
-        "popularity": 97,
-        "signal": "Continue",
+        "publishedAt": "2026-12-05T15:56:58.000Z",
+        "sourceUrl": "https://www.harpersbazaar.com/celebrity/latest/a74619712/kylie-jenner-lingerie-catsuit-khy-pop-up-los-angeles-photos/",
+        "popularity": 91,
+        "signal": "Trending",
         "tags": [
           "culture",
           "harper's bazaar",
           "harper",
           "bazaar",
-          "lipa",
-          "matches",
-          "fleece",
-          "puffer"
+          "kylie",
+          "jenner",
+          "wears",
+          "second-skin"
         ],
-        "age": 0
+        "age": 2
       },
       {
-        "id": "harpers-bazaar-beauty-health-a74424810-walking-after-meals-benefits",
-        "brand": "Harper's Bazaar",
-        "brandSlug": "harpers-bazaar",
-        "topic": "Beauty",
-        "title": "I Walked After Every Meal for Two Months, and My Digestion and Energy Levels Have Never Been Better",
-        "summary": "Experts weigh in on why sitting is the worst thing you can do after eating",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/8cf0fca7-41ed-4f97-8f56-2cb55f3daa77.jpg",
-        "imageCredit": "Alamy",
-        "byline": "Katie Intner",
+        "id": "town-and-country-leisure-arts-and-culture-a74601048-kennedy-netflix-first-look-photos",
+        "brand": "Town & Country",
+        "brandSlug": "town-and-country",
+        "topic": "Culture",
+        "title": "Here’s Your First Look at Kennedy, Netflix’s Upcoming Drama About the Kennedy Family",
+        "summary": "The American answer to The Crown will premiere next year.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/c96aa275-1be0-45a8-97f6-fc39988b594c.jpg",
+        "imageCredit": "Ed Miller/Netflix",
+        "byline": "Rachel King",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:43:13.000Z",
-        "sourceUrl": "https://www.harpersbazaar.com/beauty/health/a74424810/walking-after-meals-benefits/",
-        "popularity": 91,
-        "signal": "Trending",
+        "publishedAt": "2026-12-03T19:17:49.000Z",
+        "sourceUrl": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74601048/kennedy-netflix-first-look-photos/",
+        "popularity": 88,
+        "signal": "Most Popular",
         "tags": [
-          "beauty",
-          "harper's bazaar",
-          "harper",
-          "bazaar",
-          "walked",
-          "after",
-          "every",
-          "meal"
+          "culture",
+          "town & country",
+          "town",
+          "country",
+          "here",
+          "your",
+          "first",
+          "look"
         ],
-        "age": 18
+        "age": 47
       },
       {
-        "id": "harpers-bazaar-beauty-skin-care-a74423618-beauty-phone-accessory-trend",
-        "brand": "Harper's Bazaar",
-        "brandSlug": "harpers-bazaar",
-        "topic": "Beauty",
-        "title": "The Coolest Beauty Gifts to Give This Holiday Are for Your Phone (and Keys)",
-        "summary": "From top keychains to lip balm holsters, these playful accessories are the gifts that keep on giving",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/ba11b085-9b43-439c-a7c9-0108b8eefc99.jpg",
-        "imageCredit": "Images courtesy of brands / Design by Sarah Olivieri",
-        "byline": "Tiffany Dodson Davis",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:38:34.000Z",
-        "sourceUrl": "https://www.harpersbazaar.com/beauty/skin-care/a74423618/beauty-phone-accessory-trend/",
-        "popularity": 85,
-        "signal": "Continue",
-        "tags": [
-          "beauty",
-          "harper's bazaar",
-          "harper",
-          "bazaar",
-          "coolest",
-          "gifts",
-          "give"
-        ],
-        "age": 19
-      },
-      {
-        "id": "town-and-country-society-tradition-a74411604-prince-william-tusk-conservation-awards-2026-photos",
+        "id": "town-and-country-society-tradition-g74492979-meghan-markle-gifts",
         "brand": "Town & Country",
         "brandSlug": "town-and-country",
         "topic": "Events",
-        "title": "Prince William Is Supported by His Spencer Cousins and Zara Tindall at the 2026 Tusk Conservation Awards",
-        "summary": "Princess Diana’s nieces Lady Amelia Spencer and Lady Eliza Spencer serve as ambassadors for the wildlife organization.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/26ca5190-62f2-45e3-8641-59d1686a079b.jpeg",
-        "imageCredit": "Chris Jackson",
-        "byline": "Rachel King",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-12T15:04:23.000Z",
-        "sourceUrl": "https://www.townandcountrymag.com/society/tradition/a74411604/prince-william-tusk-conservation-awards-2026-photos/",
-        "popularity": 94,
-        "signal": "Editor Pick",
+        "title": "The 30 Best Meghan Markle Inspired Gifts",
+        "summary": "Add a little Markle sparkle to your holiday season.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/36d92d31-c046-4a58-b374-6161f2aa3398.jpg",
+        "imageCredit": "Design by Michael Stillwell",
+        "byline": "Emily Burack",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "sourceUrl": "https://www.townandcountrymag.com/society/tradition/g74492979/meghan-markle-gifts/",
+        "popularity": 96,
+        "signal": "Most Popular",
         "tags": [
           "events",
           "town & country",
           "town",
           "country",
-          "prince",
-          "william",
-          "supported",
-          "spencer"
+          "best",
+          "meghan",
+          "markle",
+          "inspired"
         ],
-        "age": 49
+        "age": 5
       },
       {
-        "id": "town-and-country-leisure-drinks-a73874279-carla-bruni-roseblood-estoublon-wine-interview-2026",
+        "id": "town-and-country-leisure-arts-and-culture-a74592634-louis-partridge-wickham-pride-and-prejudice-2026",
         "brand": "Town & Country",
         "brandSlug": "town-and-country",
-        "topic": "Travel",
-        "title": "Inside Carla Bruni’s Provence Wine Estate",
-        "summary": "Following successful careers in fashion and music, France’s former First Lady planted her next act in the vineyards.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/246aa72e-cd81-4d0b-bfbd-c6187e990107.jpg",
-        "imageCredit": "Chateau d’Estoublon",
-        "byline": "Rachel King",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T14:00:00.000Z",
-        "sourceUrl": "https://www.townandcountrymag.com/leisure/drinks/a73874279/carla-bruni-roseblood-estoublon-wine-interview-2026/",
-        "popularity": 96,
-        "signal": "Most Popular",
-        "tags": [
-          "travel",
-          "town & country",
-          "town",
-          "country",
-          "inside",
-          "carla",
-          "bruni",
-          "provence"
-        ],
-        "age": 2
-      },
-      {
-        "id": "town-and-country-leisure-travel-guide-a73963758-the-empress-netflix-palaces-castles-guide",
-        "brand": "Town & Country",
-        "brandSlug": "town-and-country",
-        "topic": "Travel",
-        "title": "All of the Real Palaces and Castles Featured on The Empress",
-        "summary": "From Vienna to Budapest, Sisi loved to travel.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/3f7c67b8-c80f-4e15-9509-a6b4f7e78174.jpg",
-        "imageCredit": "Netflix",
-        "byline": "Rachel King",
+        "topic": "Culture",
+        "title": "Louis Partridge’s Mr. Wickham Is a “Trickster Golden Retriever”",
+        "summary": "The British actor doesn’t view Jane Austen’s antagonist as a villain.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/2f7e9cbd-af2c-4711-8cc1-df9a6d1a1251.jpg",
+        "imageCredit": "Justin Downing/Netflix",
+        "byline": "Emily Burack",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-14T14:00:00.000Z",
-        "sourceUrl": "https://www.townandcountrymag.com/leisure/travel-guide/a73963758/the-empress-netflix-palaces-castles-guide/",
+        "publishedAt": "2026-12-05T12:00:00.000Z",
+        "sourceUrl": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74592634/louis-partridge-wickham-pride-and-prejudice-2026/",
         "popularity": 90,
         "signal": "Editor Pick",
         "tags": [
-          "travel",
+          "culture",
           "town & country",
           "town",
           "country",
-          "real",
-          "palaces",
-          "castles",
-          "featured"
+          "louis",
+          "partridge",
+          "wickham",
+          "trickster"
         ],
-        "age": 2
+        "age": 6
       },
       {
-        "id": "veranda-shopping-g34065735-gifts-for-kids",
+        "id": "veranda-shopping-a74478419-best-amazon-stocking-stuffers",
         "brand": "Veranda",
         "brandSlug": "veranda",
         "topic": "Design",
-        "title": "24 Playful Gifts for the Kiddos in Your Life",
-        "summary": "We won't tell if you get in on the fun too!",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/girl-holding-tall-stack-of-christmas-presents-royalty-free-image-1695224107.jpg",
-        "imageCredit": "Klaus Vedfelt",
-        "byline": "Sarah DiMarco, Jaime Milan",
+        "title": "The 41 Best Amazon Stocking Stuffers You'll Want to Keep for Yourself",
+        "summary": "Quick shipping and fast delivery? Sign us up!",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/aerin-christmas-tree-1599852629.png",
+        "imageCredit": "Aerin Lauder",
+        "byline": "Jaime Milan",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-13T21:27:55.000Z",
-        "sourceUrl": "https://www.veranda.com/shopping/g34065735/gifts-for-kids/",
+        "publishedAt": "2026-12-04T17:52:43.000Z",
+        "sourceUrl": "https://www.veranda.com/shopping/a74478419/best-amazon-stocking-stuffers/",
         "popularity": 95,
         "signal": "Trending",
         "tags": [
           "design",
           "veranda",
-          "playful",
-          "gifts",
-          "kiddos",
-          "your",
-          "life"
+          "best",
+          "amazon",
+          "stocking",
+          "stuffers",
+          "want"
         ],
-        "age": 19
+        "age": 24
       },
       {
-        "id": "veranda-decorating-ideas-color-ideas-a74416713-best-colors-that-go-with-olive-green",
+        "id": "veranda-shopping-a74614283-give-veranda-membership-as-gift",
         "brand": "Veranda",
         "brandSlug": "veranda",
         "topic": "Design",
-        "title": "The 7 Best Colors to Pair With Olive Green, According to Designers",
-        "summary": "Plus, the colors designers say to avoid when decorating with this earthy neutral.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/salvesen-graham-english-country-house-dining-room-64dbfea55c3f1.jpg",
-        "imageCredit": "Simon Brown",
-        "byline": "Sarah DiMarco",
+        "title": "You Can Now Give the Gift of VERANDA Membership—and It’s Under $100",
+        "summary": "This is one gift that keeps on giving all year long.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/lauren-santo-domingo-tiffany-home-library-65bbff7ebe8d0.jpg",
+        "imageCredit": "Noe DeWitt for VERANDA",
+        "byline": "Jaime Milan",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:22:25.000Z",
-        "sourceUrl": "https://www.veranda.com/decorating-ideas/color-ideas/a74416713/best-colors-that-go-with-olive-green/",
+        "publishedAt": "2026-12-04T17:10:54.000Z",
+        "sourceUrl": "https://www.veranda.com/shopping/a74614283/give-veranda-membership-as-gift/",
         "popularity": 89,
         "signal": "Continue",
         "tags": [
           "design",
           "veranda",
-          "best",
-          "colors",
-          "pair",
-          "with",
-          "olive"
+          "give",
+          "gift",
+          "membership",
+          "under"
         ],
-        "age": 19
+        "age": 25
       },
       {
-        "id": "veranda-decorating-ideas-advice-from-designers-a74416668-most-valuable-vintage-christmas-decorations",
+        "id": "veranda-decorating-ideas-advice-from-designers-a74400905-decorate-christmas-tree-designer",
         "brand": "Veranda",
         "brandSlug": "veranda",
         "topic": "Design",
-        "title": "7 Antique and Vintage Christmas Decorations in Your Attic That Could Be Worth a Lot of Money",
-        "summary": "From German decorations to beloved children’s books, these holiday treasures are worth a closer look.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/hibbert-thyme-cotswolds-inn-southrop-manor-drawing-room-691f72198931f.jpg",
-        "imageCredit": "Claire Bingham",
-        "byline": "Rebecca Norris",
+        "title": "How to Decorate Your Christmas Tree Exactly Like a Designer",
+        "summary": "The pros are weighing in on everything from the exact lights they swear by to the ideal number of ornaments you should hang.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/lewis-miller-holiday-house-tour-living-room-tree-jpg-1633978629.jpg",
+        "imageCredit": "Francesco Lagnese for VERANDA",
+        "byline": "Arricca Elin SanSone",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:06:04.000Z",
-        "sourceUrl": "https://www.veranda.com/decorating-ideas/advice-from-designers/a74416668/most-valuable-vintage-christmas-decorations/",
+        "publishedAt": "2026-12-03T20:47:15.000Z",
+        "sourceUrl": "https://www.veranda.com/decorating-ideas/advice-from-designers/a74400905/decorate-christmas-tree-designer/",
         "popularity": 83,
         "signal": "Trending",
         "tags": [
           "design",
           "veranda",
-          "antique",
-          "vintage",
+          "decorate",
+          "your",
           "christmas",
-          "decorations",
-          "your"
+          "tree",
+          "exactly"
         ],
-        "age": 19
+        "age": 46
       }
     ],
     "sourceNotes": [
@@ -1873,7 +1873,7 @@ export const storybookFixtureData = {
         "brand": "Town & Country",
         "brandSlug": "town-and-country",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 33
       },
       {
@@ -1888,18 +1888,18 @@ export const storybookFixtureData = {
   "ew": {
     "stories": [
       {
-        "id": "best-products-parenting-g37405641-gifts-for-3-year-old-boys",
+        "id": "best-products-parenting-g37696840-gifts-for-5-year-old-boys",
         "brand": "Best Products",
         "brandSlug": "best-products",
         "topic": "Gear",
-        "title": "34 Gifts to Keep 3-Year-Old Boys Entertained (and Parents Sane)",
-        "summary": "These fun picks spark creativity, coordination, and hands-on play.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/71tkjd0wcrl-ac-sl1500-6990f56e3f5c7.jpg",
-        "imageCredit": "VTech",
-        "byline": "Ysolt Usigan, Jamie Kenney",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T20:00:00.000Z",
-        "sourceUrl": "https://www.bestproducts.com/parenting/g37405641/gifts-for-3-year-old-boys/",
+        "title": "31 Gifts for 5-Year-Old Boys That Match Their Energy",
+        "summary": "They’re ready to take on the world. Help them see the fun in it.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/81kfd1yagwl-ac-sl1500-6991edc4dc554.jpg",
+        "imageCredit": "EzyRoller",
+        "byline": "Josiah Soto, Jamie Kenney",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-04T18:53:00.000Z",
+        "sourceUrl": "https://www.bestproducts.com/parenting/g37696840/gifts-for-5-year-old-boys/",
         "popularity": 100,
         "signal": "Most Popular",
         "tags": [
@@ -1908,25 +1908,25 @@ export const storybookFixtureData = {
           "best",
           "products",
           "gifts",
-          "keep",
-          "3-year-old",
-          "boys"
+          "5-year-old",
+          "boys",
+          "that"
         ],
-        "age": 20
+        "age": 23
       },
       {
-        "id": "best-products-lifestyle-g69216083-best-stocking-stuffers-under-50",
+        "id": "best-products-beauty-g62839187-best-gifts-for-wife",
         "brand": "Best Products",
         "brandSlug": "best-products",
         "topic": "Gear",
-        "title": "These Stocking Stuffers Prove You Don’t Need to Spend Big—See Our Favorites Under $50",
-        "summary": "Skip the candy canes and gift cards.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/ee74bbd6-4f91-4b99-a369-aca771e92c34.png",
+        "title": "58 Gifts for Your Wife That Make You Look Ridiculously Thoughtful",
+        "summary": "Whether she’s boujee or simple, there’s something here for her.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/4e79b025-800c-4974-92f8-7d13a55b0398.png",
         "imageCredit": "Product Shot Image",
-        "byline": "Sarah Connor",
+        "byline": "Amber Joglar, Ysolt Usigan, Sidney Lee",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-13T18:03:00.000Z",
-        "sourceUrl": "https://www.bestproducts.com/lifestyle/g69216083/best-stocking-stuffers-under-50/",
+        "publishedAt": "2026-12-04T18:14:36.000Z",
+        "sourceUrl": "https://www.bestproducts.com/beauty/g62839187/best-gifts-for-wife/",
         "popularity": 93,
         "signal": "Continue",
         "tags": [
@@ -1934,26 +1934,26 @@ export const storybookFixtureData = {
           "best products",
           "best",
           "products",
-          "these",
-          "stocking",
-          "stuffers",
-          "prove"
+          "gifts",
+          "your",
+          "wife",
+          "that"
         ],
-        "age": 22
+        "age": 24
       },
       {
-        "id": "best-products-parenting-teen-g45778319-stocking-stuffers-for-teens",
+        "id": "best-products-lifestyle-a74601575-12-day-advent-calendars-2026",
         "brand": "Best Products",
         "brandSlug": "best-products",
         "topic": "Gear",
-        "title": "25 Stocking Stuffers for Teens That Sleigh the Day",
-        "summary": "We asked real teens what they want in their stockings.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/stocking-stuffers-for-teens-6751ece51d1e6.gif",
-        "imageCredit": "Product Shot Image",
-        "byline": "Cat Bowen",
+        "title": "It’s Not Too Late to Start Your Christmas Countdown! 12-Day Advent Calendars Are Still in Stock",
+        "summary": "Favorites start at just $27.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/8803cb55-728b-48c1-9e1d-5433a2c30769.png",
+        "imageCredit": "Murray's Cheese",
+        "byline": "Sidney Lee",
         "readTime": "3 min read",
-        "publishedAt": "2026-11-13T14:06:09.000Z",
-        "sourceUrl": "https://www.bestproducts.com/parenting/teen/g45778319/stocking-stuffers-for-teens/",
+        "publishedAt": "2026-12-03T21:34:44.000Z",
+        "sourceUrl": "https://www.bestproducts.com/lifestyle/a74601575/12-day-advent-calendars-2026/",
         "popularity": 86,
         "signal": "Editor Pick",
         "tags": [
@@ -1961,211 +1961,185 @@ export const storybookFixtureData = {
           "best products",
           "best",
           "products",
-          "stocking",
-          "stuffers",
-          "teens",
-          "that"
+          "late",
+          "start",
+          "your",
+          "christmas"
         ],
-        "age": 26
+        "age": 45
       },
       {
-        "id": "bicycling-bikes-gear-a74426677-garmin-radar-black-friday",
+        "id": "bicycling-skills-tips-a74615268-how-to-raise-road-bike-handlebar",
         "brand": "Bicycling",
         "brandSlug": "bicycling",
         "topic": "Fitness",
-        "title": "Garmin’s Best Cycling Radars Are Discounted for Black Friday—Here’s How the RearVue 820 and RTL515 Compare, and Which Is Best for Your Rides",
-        "summary": "The benchmark Varia RTL515 is cheaper, but the RearVue 820 adds range, battery, and smarter tracking.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/d84d5673-f75a-4b89-aef5-0ec3e347a77f.jpg",
-        "imageCredit": "Trevor Raab",
-        "byline": "Tara Seplavy",
+        "title": "How to Raise Your Road Bike’s Handlebar for a More Comfortable Ride",
+        "summary": "Before you buy a new stem or handlebar, see how much height you can get out of your current bike.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/a88739e5-8b8c-43ef-966b-166e121d6fea.jpg",
+        "imageCredit": "Matt Phillips",
+        "byline": "Matt Phillips",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:30:00.000Z",
-        "sourceUrl": "https://www.bicycling.com/bikes-gear/a74426677/garmin-radar-black-friday/",
+        "publishedAt": "2026-12-04T22:13:30.000Z",
+        "sourceUrl": "https://www.bicycling.com/skills-tips/a74615268/how-to-raise-road-bike-handlebar/",
         "popularity": 99,
         "signal": "Trending",
         "tags": [
           "fitness",
           "bicycling",
-          "garmin",
-          "best",
-          "cycling",
-          "radars",
-          "discounted"
+          "raise",
+          "your",
+          "road",
+          "bike",
+          "handlebar"
         ],
-        "age": 18
+        "age": 20
       },
       {
-        "id": "bicycling-bikes-gear-a74426260-canyon-pace-cockpit-review",
+        "id": "bicycling-bikes-gear-a74590375-specialized-allez-sprint-deal",
         "brand": "Bicycling",
         "brandSlug": "bicycling",
         "topic": "Fitness",
-        "title": "Canyon’s PACE Cockpit Has a Clever Answer to One of Integrated Bars’ Biggest Problems",
-        "summary": "Five drop shapes and three width settings add flexibility to a proprietary cockpit.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/379c1a76-79b9-4bc4-8e78-e7941f92db7e.jpg",
-        "imageCredit": "Matt Phillips",
-        "byline": "Matt Phillips",
+        "title": "Specialized Allez Sprint Deal: A Rare Complete Build With Rival AXS, Zipp Wheels, and a Power Meter for $4,425",
+        "summary": "A rare complete build of Specialized’s cult aluminum frameset is ready to ride—and race.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/00113f11-931a-4074-a3c6-c8da770d1d74.jpeg",
+        "imageCredit": "",
+        "byline": "Tara Seplavy",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:50:14.000Z",
-        "sourceUrl": "https://www.bicycling.com/bikes-gear/a74426260/canyon-pace-cockpit-review/",
+        "publishedAt": "2026-12-03T21:20:38.000Z",
+        "sourceUrl": "https://www.bicycling.com/bikes-gear/a74590375/specialized-allez-sprint-deal/",
         "popularity": 92,
         "signal": "Most Popular",
         "tags": [
           "fitness",
           "bicycling",
-          "canyon",
-          "pace",
-          "cockpit",
-          "clever",
-          "answer"
+          "specialized",
+          "allez",
+          "sprint",
+          "deal",
+          "rare"
         ],
-        "age": 19
+        "age": 45
       },
       {
-        "id": "bicycling-bikes-gear-a74425073-garmin-black-friday-deals-2026",
+        "id": "bicycling-training-a74590925-core-training-cyclists-exercises",
         "brand": "Bicycling",
         "brandSlug": "bicycling",
         "topic": "Fitness",
-        "title": "I Dug Through Garmin’s Black Friday Deals—These Are the Bike Computers, Cycling Radars, and Smartwatches Worth Your Money",
-        "summary": "Save on editor-picked Garmin bike computers, Varia radars, smartwatches, trainers, and power pedals.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/r0003861-68ed1c0a7043e.jpg",
-        "imageCredit": "Dan Chabanov",
-        "byline": "Tara Seplavy",
+        "title": "3 Quick Core Moves for Cyclists Who Want More Power—Without Sacrificing Saddle Time",
+        "summary": "Target sleepy glutes and core control with efficient moves built for busy cyclists.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/3e555016-eb85-4ebd-bccb-3156b614fce9.jpg",
+        "imageCredit": "Trevor Raab",
+        "byline": "Jason Griffin",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:00:00.000Z",
-        "sourceUrl": "https://www.bicycling.com/bikes-gear/a74425073/garmin-black-friday-deals-2026/",
+        "publishedAt": "2026-12-03T16:39:18.000Z",
+        "sourceUrl": "https://www.bicycling.com/training/a74590925/core-training-cyclists-exercises/",
         "popularity": 85,
         "signal": "Continue",
         "tags": [
           "fitness",
           "bicycling",
-          "through",
-          "garmin",
-          "black",
-          "friday",
-          "deals"
+          "quick",
+          "core",
+          "moves",
+          "cyclists",
+          "want"
         ],
-        "age": 20
+        "age": 50
       },
       {
-        "id": "mens-health-grooming-g34789245-best-cologne-for-men",
+        "id": "mens-health-health-a74315652-blood-pressure-hilo-core-test",
         "brand": "Men's Health",
         "brandSlug": "mens-health",
         "topic": "Wellness",
-        "title": "10 Best Colognes for Men in 2026, According to a Grooming Editor",
-        "summary": "Plus, everything you need to know to find the fragrance that suits your unique style.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/mhl-colognes-lead-727-6914bbebc42dc.jpg",
-        "imageCredit": "Joe Lingeman",
-        "byline": "Sean Zucker",
+        "title": "I Wanted Data. Instead I Got a Doctors Appointment.",
+        "summary": "The number I’d never bothered to monitor suddenly became the one I couldn’t ignore.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/76987c55-5f88-44b7-ad1f-22c9b138ef1a.jpg",
+        "imageCredit": "Getty Images. Hilo Core. Gillian MacLeod/MH Illustration",
+        "byline": "Richard Dorment",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T19:18:00.000Z",
-        "sourceUrl": "https://www.menshealth.com/grooming/g34789245/best-cologne-for-men/",
+        "publishedAt": "2026-12-05T12:00:00.000Z",
+        "sourceUrl": "https://www.menshealth.com/health/a74315652/blood-pressure-hilo-core-test/",
         "popularity": 98,
         "signal": "Editor Pick",
         "tags": [
           "wellness",
           "men's health",
           "health",
-          "best",
-          "colognes",
-          "2026",
-          "according",
-          "grooming"
+          "wanted",
+          "data",
+          "instead",
+          "doctors",
+          "appointment"
         ],
-        "age": 21
+        "age": 6
       },
       {
-        "id": "mens-health-sex-women-a74413024-how-to-talk-dirty",
+        "id": "mens-health-health-a74362057-what-is-masld-liver-health",
         "brand": "Men's Health",
         "brandSlug": "mens-health",
         "topic": "Wellness",
-        "title": "The Ultimate Guide to Talking Dirty",
-        "summary": "Tongue-tied in the bedroom? These sex expert-approved tips and phrases will teach you how to turn your partner on without saying the wrong thing.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/74024793-7527-4c21-9c2c-80b400e336bb.jpg",
-        "imageCredit": "Tetra Images",
-        "byline": "Zachary Zane, Cori Ritchey, C.S.C.S.",
+        "title": "1 in 4 Adults in the US Have This Dangerous Liver Condition—And the Number is Expected to Keep Rising",
+        "summary": "Fat can build up in your liver quickly, but there may still be time to reverse it.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/8cfb7f1c-6a3f-486e-b44a-a5306791fff9.jpg",
+        "imageCredit": "SHUBHANGI GANESHRAO KENE",
+        "byline": "Mike Zimmerman, Jocelyn Solis-Moreira",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T18:51:38.000Z",
-        "sourceUrl": "https://www.menshealth.com/sex-women/a74413024/how-to-talk-dirty/",
+        "publishedAt": "2026-12-04T17:56:36.000Z",
+        "sourceUrl": "https://www.menshealth.com/health/a74362057/what-is-masld-liver-health/",
         "popularity": 91,
         "signal": "Trending",
         "tags": [
           "wellness",
           "men's health",
           "health",
-          "ultimate",
-          "guide",
-          "talking",
-          "dirty"
+          "adults",
+          "have",
+          "this",
+          "dangerous",
+          "liver"
         ],
-        "age": 21
+        "age": 24
       },
       {
-        "id": "mens-health-trending-news-a74192683-andy-richter-kids-dad-father-parenting",
+        "id": "mens-health-trending-news-g19538909-best-christmas-gifts-for-her",
         "brand": "Men's Health",
         "brandSlug": "mens-health",
         "topic": "Wellness",
-        "title": "I’ll Be 72 When My Youngest Kid Graduates High School. I Wouldn’t Have it Any Other Way.",
-        "summary": "“I have found a way to get to do the thing I love most for as long as I possibly can,” says comedian Andy Richter.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/408be250-0ff4-4e74-b435-419c996ccece.jpg",
-        "imageCredit": "Kyle Hilton",
-        "byline": "Andy Richter",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-13T18:24:43.000Z",
-        "sourceUrl": "https://www.menshealth.com/trending-news/a74192683/andy-richter-kids-dad-father-parenting/",
+        "title": "The Best Christmas Gifts That Will Impress Any Woman",
+        "summary": "There won't be any exchanges this year.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/4a9b9c95-4050-406e-81cf-7998abf6d4f3.png",
+        "imageCredit": "Hearst Owned",
+        "byline": "Christian Gollayan",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T17:10:00.000Z",
+        "sourceUrl": "https://www.menshealth.com/trending-news/g19538909/best-christmas-gifts-for-her/",
         "popularity": 84,
         "signal": "Most Popular",
         "tags": [
           "wellness",
           "men's health",
           "health",
-          "when",
-          "youngest",
-          "graduates",
-          "high",
-          "school"
+          "best",
+          "christmas",
+          "gifts",
+          "that",
+          "will"
         ],
-        "age": 22
+        "age": 25
       },
       {
-        "id": "oprah-daily-entertainment-a74417415-ariana-grande-ricky-alvarez-focker-in-law-premiere-date-night-photos",
-        "brand": "Oprah Daily",
-        "brandSlug": "oprah-daily",
-        "topic": "Life",
-        "title": "Ariana Grande and Ricky Alvarez Share a Glimpse of Their Focker-in-Law Premiere Date Night",
-        "summary": "Oprah Daily editors recommend this life story.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c12cc82a-5c5e-4581-9327-1705c1083e21.jpeg",
-        "imageCredit": "Dia Dipasupil",
-        "byline": "Alyssa Bailey",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T00:37:06.000Z",
-        "sourceUrl": "https://www.oprahdaily.com/entertainment/a74417415/ariana-grande-ricky-alvarez-focker-in-law-premiere-date-night-photos/",
-        "popularity": 55,
-        "signal": "Trending",
-        "tags": [
-          "life",
-          "oprah daily",
-          "oprah",
-          "daily",
-          "ariana",
-          "grande",
-          "ricky",
-          "alvarez"
-        ],
-        "age": 40
-      },
-      {
-        "id": "oprah-daily-style-a73534517-best-petite-jeans",
+        "id": "oprah-daily-life-g40645733-best-gifts-for-her",
         "brand": "Oprah Daily",
         "brandSlug": "oprah-daily",
         "topic": "Gear",
-        "title": "19 Best Petite Jeans That Actually Fit—and Look Amazing",
-        "summary": "We tested tons of denim to find the petite pairs that really deliver, including 2026 Denim O-ward winners and editor favorites from L’Agence, Talbots, Frame, and more.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/5c2018be-15a4-4267-9d6f-6c32924bd87b.jpg",
-        "imageCredit": "Getty Images",
-        "byline": "Raena Loper",
+        "title": "55 Best Gifts to Give the Incredible Woman in Your Life",
+        "summary": "Spoil her the way she deserves with one of these thoughtful, generous picks.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/17960397-5a40-470a-a5be-7d7e6c11df8a.jpg",
+        "imageCredit": "Product Shot Image",
+        "byline": "Sienna Livermore, Sidney Lee",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T19:27:00.000Z",
-        "sourceUrl": "https://www.oprahdaily.com/style/a73534517/best-petite-jeans/",
+        "publishedAt": "2026-12-04T17:04:00.000Z",
+        "sourceUrl": "https://www.oprahdaily.com/life/g40645733/best-gifts-for-her/",
         "popularity": 97,
         "signal": "Continue",
         "tags": [
@@ -2174,51 +2148,79 @@ export const storybookFixtureData = {
           "oprah",
           "daily",
           "best",
-          "petite",
-          "jeans",
-          "that"
+          "gifts",
+          "give",
+          "incredible"
         ],
-        "age": 21
+        "age": 25
       },
       {
-        "id": "oprah-daily-life-g69637918-last-minute-gifts-oprahs-favorite-things",
+        "id": "oprah-daily-life-health-a74592273-foot-mobility-support-tips",
+        "brand": "Oprah Daily",
+        "brandSlug": "oprah-daily",
+        "topic": "Wellness",
+        "title": "3 Simple Ways to Take Better Care of Your Feet",
+        "summary": "Walk this way to greater independence, movement, and longevity.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/9b588ee3-8154-4e96-84e1-59b46f6251eb.jpg",
+        "imageCredit": "Getty Images. Oprah Daily.",
+        "byline": "Michele Ross",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-04T15:57:25.000Z",
+        "sourceUrl": "https://www.oprahdaily.com/life/health/a74592273/foot-mobility-support-tips/",
+        "popularity": 90,
+        "signal": "Editor Pick",
+        "tags": [
+          "wellness",
+          "oprah daily",
+          "oprah",
+          "daily",
+          "simple",
+          "ways",
+          "take",
+          "better"
+        ],
+        "age": 26
+      },
+      {
+        "id": "oprah-daily-life-a74592424-intercontinental-paris-le-grand-family",
         "brand": "Oprah Daily",
         "brandSlug": "oprah-daily",
         "topic": "Life",
-        "title": "42 of Oprah’s Favorite Things That Make Great Last-Minute Gifts",
-        "summary": "These Amazon finds will arrive in time.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/fca399f7-b771-4623-87ca-b58999497db7.jpg",
-        "imageCredit": "Gregor Halenda",
-        "byline": "Brigitt Earley",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-13T18:27:00.000Z",
-        "sourceUrl": "https://www.oprahdaily.com/life/g69637918/last-minute-gifts-oprahs-favorite-things/",
-        "popularity": 90,
-        "signal": "Editor Pick",
+        "title": "Hotels We Love: InterContinental Paris Le Grand",
+        "summary": "From solo birthday indulgence to a lively family getaway, this storied Paris hotel proved surprisingly perfect for both.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/e4cec6ba-dfd8-49f8-93f7-d782c0b49bb3.jpg",
+        "imageCredit": "Product Shot Image",
+        "byline": "April Daniels Hussar",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-04T15:53:27.000Z",
+        "sourceUrl": "https://www.oprahdaily.com/life/a74592424/intercontinental-paris-le-grand-family/",
+        "popularity": 83,
+        "signal": "Trending",
         "tags": [
           "life",
           "oprah daily",
           "oprah",
           "daily",
-          "favorite",
-          "things",
-          "that"
+          "hotels",
+          "love",
+          "intercontinental",
+          "paris"
         ],
-        "age": 22
+        "age": 26
       },
       {
-        "id": "popular-mechanics-technology-infrastructure-a74400467-are-our-shrinking-cities-doomed",
+        "id": "popular-mechanics-home-tools-a74490832-best-beginner-tools-2026",
         "brand": "Popular Mechanics",
         "brandSlug": "popular-mechanics",
         "topic": "Gear",
-        "title": "Our Cities Are Shrinking. Does That Mean They’re Doomed to Be Unlivable?",
-        "summary": "Population decline could leave thousands of cities struggling to maintain aging pipes, roads, and buildings. An engineer says it’s not too late to make the choices that will revive urban life.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/c4286e10-ee03-4e94-a432-437c27d8038e.jpeg",
-        "imageCredit": "Getty Images",
-        "byline": "Manasee Wagh",
+        "title": "Beginner DIYers, These Are Our Favorite Tools from 2026 That You Won't Outgrow",
+        "summary": "Ready to DIY your way through 2027? We tested a number of awesome tools this year that are perfect for those about to take the plunge.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/66b83719-dcfd-415b-8e09-8d56d66fb497.jpg",
+        "imageCredit": "Trevor Raab",
+        "byline": "Paul Smith",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T22:20:19.000Z",
-        "sourceUrl": "https://www.popularmechanics.com/technology/infrastructure/a74400467/are-our-shrinking-cities-doomed/",
+        "publishedAt": "2026-12-05T14:00:00.000Z",
+        "sourceUrl": "https://www.popularmechanics.com/home/tools/a74490832/best-beginner-tools-2026/",
         "popularity": 96,
         "signal": "Most Popular",
         "tags": [
@@ -2226,53 +2228,53 @@ export const storybookFixtureData = {
           "popular mechanics",
           "popular",
           "mechanics",
-          "cities",
-          "shrinking",
-          "does",
-          "that"
+          "beginner",
+          "diyers",
+          "these",
+          "favorite"
         ],
-        "age": 18
+        "age": 4
       },
       {
-        "id": "popular-mechanics-home-g35797153-best-smokeless-fire-pits",
+        "id": "popular-mechanics-home-outdoor-projects-a74602885-diy-generator-shelter-build",
         "brand": "Popular Mechanics",
         "brandSlug": "popular-mechanics",
-        "topic": "Gear",
-        "title": "The 7 Best Smokeless Fire Pits We Tested (and Yes, They Produced Hardly Any Smoke)",
-        "summary": "From set-it-and-forget-it backyard centerpieces to grab-and-go options for weekend camping trips, we tried well-regarded options from Solo Stove, Breeo, Blue Sky, and more.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/6c26b805-5eeb-4ff7-9339-ac32b0262345.jpg",
+        "topic": "Adventure",
+        "title": "PopMech Project: A DIY Generator Shelter You Can Build in One Day",
+        "summary": "Protect it from the elements when storms take down the grid.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/9e37aa9d-24ab-4e73-88d7-a4369eb727a9.jpg",
         "imageCredit": "Trevor Raab",
-        "byline": "Arabella Bowen",
+        "byline": "Bradley Ford",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:04:12.000Z",
-        "sourceUrl": "https://www.popularmechanics.com/home/g35797153/best-smokeless-fire-pits/",
+        "publishedAt": "2026-12-05T14:00:00.000Z",
+        "sourceUrl": "https://www.popularmechanics.com/home/outdoor-projects/a74602885/diy-generator-shelter-build/",
         "popularity": 89,
         "signal": "Continue",
         "tags": [
-          "gear",
+          "adventure",
           "popular mechanics",
           "popular",
           "mechanics",
-          "best",
-          "smokeless",
-          "fire",
-          "pits"
+          "popmech",
+          "project",
+          "generator",
+          "shelter"
         ],
-        "age": 19
+        "age": 4
       },
       {
-        "id": "popular-mechanics-adventure-outdoor-gear-g63594169-best-portable-refrigerators",
+        "id": "popular-mechanics-technology-gear-a74603944-tcl-a300l-frame-tv-review",
         "brand": "Popular Mechanics",
         "brandSlug": "popular-mechanics",
         "topic": "Gear",
-        "title": "The 8 Best Portable Refrigerators If You’re Tired of Buying Bags of Ice",
-        "summary": "This convenient appliance works better than your average cooler and offers versatile power options. Here are the ones we recommend.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/dometic-beer-grouping-0253-1-67a2439d3b4aa.jpg",
-        "imageCredit": "Trevor Raab",
-        "byline": "Tom Price",
+        "title": "TCL A300L Review: One of the Few Less Expensive Frame TVs I Can Actually Recommend",
+        "summary": "The A300L has all the essential qualities of a Frame TV and excels in many ways, even as its edge-lit backlight highlights the category’s key weakness.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/f19b893a-1836-4955-8b90-3286f91b52f0.png",
+        "imageCredit": "Brandon Russell",
+        "byline": "Brandon Russell",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T20:54:34.000Z",
-        "sourceUrl": "https://www.popularmechanics.com/adventure/outdoor-gear/g63594169/best-portable-refrigerators/",
+        "publishedAt": "2026-12-04T22:20:43.000Z",
+        "sourceUrl": "https://www.popularmechanics.com/technology/gear/a74603944/tcl-a300l-frame-tv-review/",
         "popularity": 82,
         "signal": "Editor Pick",
         "tags": [
@@ -2280,26 +2282,26 @@ export const storybookFixtureData = {
           "popular mechanics",
           "popular",
           "mechanics",
-          "best",
-          "portable",
-          "refrigerators",
-          "tired"
+          "a300l",
+          "review",
+          "less",
+          "expensive"
         ],
-        "age": 19
+        "age": 20
       },
       {
-        "id": "runners-world-training-a74415330-half-marathon-workouts-beginners",
+        "id": "runners-world-runners-stories-a74619891-running-in-cemeteries-etiquette",
         "brand": "Runner's World",
         "brandSlug": "runners-world",
         "topic": "Fitness",
-        "title": "The 3 Types of Running Workouts You Need to Train for Your First Half Marathon",
-        "summary": "These key weekly sessions will carry you to the finish line.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/851ce894-cea0-4b7e-9178-23133cccc22b.jpg",
-        "imageCredit": "Trevor Raab",
-        "byline": "Kristine Kearns",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T13:00:00.000Z",
-        "sourceUrl": "https://www.runnersworld.com/training/a74415330/half-marathon-workouts-beginners/",
+        "title": "I Love Running in Graveyards—But Is It Disrespectful?",
+        "summary": "Cemeteries can be peaceful places to run—if you follow the etiquette.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/family-mausoleum-lies-net-to-an-old-beech-tree-is-brooklyns-news-photo-638752434-1541004074.jpg",
+        "imageCredit": "Andrew Lichtenstein",
+        "byline": "Kate Mooney",
+        "readTime": "3 min read",
+        "publishedAt": "2026-12-05T15:52:14.000Z",
+        "sourceUrl": "https://www.runnersworld.com/runners-stories/a74619891/running-in-cemeteries-etiquette/",
         "popularity": 95,
         "signal": "Trending",
         "tags": [
@@ -2307,26 +2309,26 @@ export const storybookFixtureData = {
           "runner's world",
           "runner",
           "world",
-          "types",
+          "love",
           "running",
-          "workouts",
-          "need"
+          "graveyards",
+          "disrespectful"
         ],
-        "age": 3
+        "age": 2
       },
       {
-        "id": "runners-world-training-a74426477-amazing-runners-world-show-episode-141",
+        "id": "runners-world-training-a74600290-how-to-train-running-weaknesses",
         "brand": "Runner's World",
         "brandSlug": "runners-world",
         "topic": "Fitness",
-        "title": "How the Wrong Running Shoes Can Sabotage Your Speed",
-        "summary": "Finding the right shoe for your stride matters more than chasing the latest super shoe.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/700134b1-4bdd-48ac-8e11-53a617012b6a.jpg",
-        "imageCredit": "Hearst Owned",
-        "byline": "Jeff Dengate, Aly Ellis",
+        "title": "How to Train Your Running Weaknesses—and Get Yourself Ready to Race Faster",
+        "summary": "Coach Greg McMillan explains how identifying your runner type can help you adjust your workouts, build confidence, and prepare for your next race.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/b350ebc8-a401-4b87-be58-1b4ab17a5428.jpg",
+        "imageCredit": "Winston Zhou",
+        "byline": "Matt Rudisill",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T21:03:59.000Z",
-        "sourceUrl": "https://www.runnersworld.com/training/a74426477/amazing-runners-world-show-episode-141/",
+        "publishedAt": "2026-12-05T12:00:00.000Z",
+        "sourceUrl": "https://www.runnersworld.com/training/a74600290/how-to-train-running-weaknesses/",
         "popularity": 88,
         "signal": "Most Popular",
         "tags": [
@@ -2334,26 +2336,26 @@ export const storybookFixtureData = {
           "runner's world",
           "runner",
           "world",
-          "wrong",
+          "train",
+          "your",
           "running",
-          "shoes",
-          "sabotage"
+          "weaknesses"
         ],
-        "age": 19
+        "age": 6
       },
       {
-        "id": "runners-world-training-a74425744-running-pace-effort-rpe",
+        "id": "runners-world-gear-a74607645-2027-running-shoes-preview-from-the-running-event",
         "brand": "Runner's World",
         "brandSlug": "runners-world",
         "topic": "Fitness",
-        "title": "As a Back-of-the-Pack Runner, I Always Struggled to Run at Different Paces—Until I Tried This Approach",
-        "summary": "It helped me do something I thought I never could: run faster.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/rwd120124coldonna-001-6758a065d7c2f.jpg",
-        "imageCredit": "Sol Cotti",
-        "byline": "Donna Raskin",
+        "title": "The Running Shoes We Can’t Wait to Try in 2027, From 59mm Super Trainers to $600 Race Shoes",
+        "summary": "A-TPU foam, plateless racers, and sky-high cushioning are set to define next year’s shoes.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5b58f5e8-af60-4841-9f58-56beab35ca14.png",
+        "imageCredit": "Amanda Furrer",
+        "byline": "Amanda Furrer",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-13T18:40:51.000Z",
-        "sourceUrl": "https://www.runnersworld.com/training/a74425744/running-pace-effort-rpe/",
+        "publishedAt": "2026-12-04T21:02:27.000Z",
+        "sourceUrl": "https://www.runnersworld.com/gear/a74607645/2027-running-shoes-preview-from-the-running-event/",
         "popularity": 81,
         "signal": "Continue",
         "tags": [
@@ -2361,25 +2363,26 @@ export const storybookFixtureData = {
           "runner's world",
           "runner",
           "world",
-          "back-of-the-pack",
-          "always",
-          "struggled"
+          "running",
+          "shoes",
+          "wait",
+          "2027"
         ],
         "age": 21
       },
       {
-        "id": "womens-health-fitness-a74414587-mel-robbins-weight-training-routine",
+        "id": "womens-health-fitness-a74602152-dumbbell-leg-exercises-after-50",
         "brand": "Women's Health",
         "brandSlug": "womens-health",
         "topic": "Fitness",
-        "title": "Mel Robbins Started Lifting Weights in Her 50s. Here’s What Her Gym Routine Looks Like",
-        "summary": "The podcast host breaks it down on the latest episode of Strong Like .",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/2ffe09ad-fd5f-4dc4-9d94-9efd26ec53e2.jpg",
-        "imageCredit": "Hearst Owned",
-        "byline": "Amy Wilkinson",
+        "title": "‘I’m a 55-Year-Old Strength Coach—These 5 Simple Dumbbell Moves Are All You Need to Build Strong Legs’",
+        "summary": "Fitness content creator Shannon Gillespie says keeping it simple is the key to consistency.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/4a548724-19db-4232-a5a2-6cef3e23c123.jpg",
+        "imageCredit": "FatCamera",
+        "byline": "Hannah Bradfield",
         "readTime": "4 min read",
-        "publishedAt": "2026-11-14T16:00:00.000Z",
-        "sourceUrl": "https://www.womenshealthmag.com/fitness/a74414587/mel-robbins-weight-training-routine/",
+        "publishedAt": "2026-12-05T17:00:00.000Z",
+        "sourceUrl": "https://www.womenshealthmag.com/fitness/a74602152/dumbbell-leg-exercises-after-50/",
         "popularity": 94,
         "signal": "Editor Pick",
         "tags": [
@@ -2387,53 +2390,50 @@ export const storybookFixtureData = {
           "women's health",
           "women",
           "health",
-          "robbins",
-          "started",
-          "lifting",
-          "weights"
+          "55-year-old",
+          "strength",
+          "coach",
+          "these"
         ],
-        "age": 0
+        "age": 1
       },
       {
-        "id": "womens-health-fitness-a74425897-70s-strength-training-powerlifting-midlife-muscle-transformation",
-        "brand": "Women's Health",
-        "brandSlug": "womens-health",
-        "topic": "Fitness",
-        "title": "‘I Picked Up Weights for the First Time in My Mid-50s. I Was Powerlifting by My 70s—Here’s How’",
-        "summary": "“Getting stronger takes patience, consistency, and a willingness to step outside my comfort zone, but the reward is so worth it.”",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/59dd74f1-0a7d-41a2-8843-e4b69963f221.png",
-        "imageCredit": "Colene Williams",
-        "byline": "Andi Breitowich",
-        "readTime": "4 min read",
-        "publishedAt": "2026-11-14T12:00:00.000Z",
-        "sourceUrl": "https://www.womenshealthmag.com/fitness/a74425897/70s-strength-training-powerlifting-midlife-muscle-transformation/",
-        "popularity": 87,
-        "signal": "Trending",
-        "tags": [
-          "fitness",
-          "women's health",
-          "women",
-          "health",
-          "picked",
-          "weights",
-          "first",
-          "time"
-        ],
-        "age": 4
-      },
-      {
-        "id": "womens-health-health-a74425105-osteoporosis-drug-dementia-risk",
+        "id": "womens-health-health-a74612842-women-betting-gambling-trend",
         "brand": "Women's Health",
         "brandSlug": "womens-health",
         "topic": "Wellness",
-        "title": "This Common Drug Was Just Linked to a 24% Lower Risk of Dementia",
-        "summary": "The link was especially strong in women.",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/e5c4db02-70f7-43ce-ab19-f3da748be65d.png",
-        "imageCredit": "Getty/WH Illustration",
-        "byline": "Korin Miller",
-        "readTime": "3 min read",
-        "publishedAt": "2026-11-14T11:00:00.000Z",
-        "sourceUrl": "https://www.womenshealthmag.com/health/a74425105/osteoporosis-drug-dementia-risk/",
+        "title": "Why Women Are All in on Betting",
+        "summary": "With new categories to bet on, and new avenues to bet through, gambling has attracted a whole new target audience.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/b05bad5d-fba1-4817-84ad-b5d68a4d4bf7.jpg",
+        "imageCredit": "Getty Images",
+        "byline": "Addison Aloian, NASM-CPT",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-05T12:00:00.000Z",
+        "sourceUrl": "https://www.womenshealthmag.com/health/a74612842/women-betting-gambling-trend/",
+        "popularity": 87,
+        "signal": "Trending",
+        "tags": [
+          "wellness",
+          "women's health",
+          "women",
+          "health",
+          "betting"
+        ],
+        "age": 6
+      },
+      {
+        "id": "womens-health-beauty-g45035438-best-wrinkle-creams",
+        "brand": "Women's Health",
+        "brandSlug": "womens-health",
+        "topic": "Wellness",
+        "title": "7 Best Wrinkle Creams of 2026, Tested by Dermatologists and Beauty Editors",
+        "summary": "Our picks span everything from luxe, high-tech finds to drugstore gems.",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/wrinkle-cream2-67acd222363a9.jpg",
+        "imageCredit": "Justin Steele",
+        "byline": "Nicole Saunders",
+        "readTime": "4 min read",
+        "publishedAt": "2026-12-04T23:01:00.000Z",
+        "sourceUrl": "https://www.womenshealthmag.com/beauty/g45035438/best-wrinkle-creams/",
         "popularity": 80,
         "signal": "Most Popular",
         "tags": [
@@ -2441,12 +2441,12 @@ export const storybookFixtureData = {
           "women's health",
           "women",
           "health",
-          "this",
-          "common",
-          "drug",
-          "just"
+          "best",
+          "wrinkle",
+          "creams",
+          "2026"
         ],
-        "age": 5
+        "age": 19
       }
     ],
     "sourceNotes": [
@@ -2454,14 +2454,14 @@ export const storybookFixtureData = {
         "brand": "Best Products",
         "brandSlug": "best-products",
         "feedCount": 1,
-        "importedCount": 48,
+        "importedCount": 42,
         "selectedCount": 29
       },
       {
         "brand": "Bicycling",
         "brandSlug": "bicycling",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 29
       },
       {
@@ -2475,7 +2475,7 @@ export const storybookFixtureData = {
         "brand": "Oprah Daily",
         "brandSlug": "oprah-daily",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 29
       },
       {
@@ -2489,7 +2489,7 @@ export const storybookFixtureData = {
         "brand": "Runner's World",
         "brandSlug": "runners-world",
         "feedCount": 1,
-        "importedCount": 49,
+        "importedCount": 50,
         "selectedCount": 28
       },
       {
@@ -2506,261 +2506,261 @@ export const storybookFixtureData = {
 export const storybookGalleryImagesByBrand: Record<string, StorybookGalleryImage[]> = {
   "cosmopolitan": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8b110eb4-2d12-4d72-b939-170ba82fbd92.png",
-      "alt": "50 Stocking Stuffers for Women That Prove Great Things Come in Small Packages",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a18c859e-83f3-4d32-b9b4-545916ab3021.png",
+      "alt": "These 25 Gifts for Pregnant Women Are as Sweet as They Are Useful",
+      "credit": "Cosmopolitan"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/51a923d1-f9e2-42bc-a2dc-47a4f2668603.png",
+      "alt": "55 Best Sister Gifts You Probably Haven’t Thought of Yet",
       "credit": "Design by Cosmopolitan"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b1857012-7b6f-4bdd-96dd-e416dd450cf3.png",
-      "alt": "Let’s Be Real: Beauty Advent Calendars Can Be a Scam—I Found 7 With an Actually Good Value",
-      "credit": "Product Shot Image"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/47b8d861-ae1a-4e49-a9e5-ecd3090e5c1c.jpeg",
+      "alt": "A New ‘Secret Lives of Mormon Wives’ Spinoff Is Reportedly Headed to Phoenix",
+      "credit": "JC Olivera"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8b1b1d2d-b011-4e06-9fb3-02ed5d918a23.png",
-      "alt": "30 Fitness Gifts for the Friend Who Never Skips a Workout",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/89fb55ca-2e87-46d8-8b63-7e930cf59758.jpeg",
+      "alt": "Brooks Nader Shares Her Favorite Things for the Holidays—and What She’s Gifting Her ‘Baywatch’ Castmates",
+      "credit": "Gilbert Carrasquillo"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9ac5ea63-4213-481f-b1a0-ff4360a2f9e5.jpeg",
+      "alt": "Who Is Ida Brooke? Meet the ‘Dune’ Breakout Star Who Plays Zendaya’s On-Screen Daughter",
+      "credit": "Gilbert Flores"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/2b24bc28-b528-40ca-92fa-32ce25d5e7cb.png",
+      "alt": "I Take Gifting Very Seriously—These Are the 45 Gifts for Mom I'd Stake My Reputation On",
       "credit": "Cosmopolitan"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3ea38774-ee19-4e12-a555-a0d30b2fb219.jpeg",
-      "alt": "Time to Revisit Julianne Hough’s Dating History for Some Seriously Hunky Reasons",
-      "credit": "Dia Dipasupil"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8c5e54e3-6600-42e3-bf1d-7d5a1e4e5474.jpg",
-      "alt": "What’s Really Going On With Blake and Erika From ‘Love Is Blind’? Let’s Investigate",
-      "credit": "Erika Ellis"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/22d10180-9cb3-48ec-ab38-6a3d411a8949.jpg",
-      "alt": "What Does Transgender Mean? Everything You Need to Know, According to Experts",
-      "credit": "Getty Images"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5c7b91cd-e30b-4189-b7a4-d283d7764e55.png",
-      "alt": "60 Best Gifts for Men That Aren't a Total Afterthought",
-      "credit": "Cosmopolitan"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/ca2a663c-a7d2-49d8-9b89-e9d3d4acba59.jpeg",
+      "alt": "Paige DeSorbo’s Amazon Holiday Gift Guide Is Full of Little Luxuries Starting at $9",
+      "credit": "Chloe Kern"
     }
   ],
   "country-living": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/0c91cfe4-8d3f-420f-ba73-606ed3984c1b.jpg",
-      "alt": "This German “Onion” Trick Could Help You Stay Warm Without Turning Up the Heat",
-      "credit": "Bonfanti Diego"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/clx110120wellcrossstitch-01-1601667559.jpg",
+      "alt": "25 Days of Christmas Surprises from Country Living",
+      "credit": "Brian Woodcock for Country Living"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b50c8a8e-ad32-48ca-80a4-9c35b2d5eea6.jpg",
-      "alt": "Molasses-and-Orange-Roasted Carrots",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3112dcf4-0b83-408d-b7b8-eb1ff1f14c26.jpg",
+      "alt": "Spiced Molasses Milk",
       "credit": "Becky Luigart-Stayner for Country Living"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/20f74f6b-993a-4c94-9f85-a1473c68d4b7.jpg",
-      "alt": "5 Items That Never Belong in Your Dining Room, According to Designers",
-      "credit": "BRIE WILLIAMS"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/12f28ffa-dff4-4d36-ad50-0e472c5386dd.jpg",
+      "alt": "14 Vintage Christmas Decorations You Can Make From Thrifted Finds",
+      "credit": "Dylan Chandler for Country Living, styling by Matthew Gleason"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/a858f7b6-11c8-4882-ac32-f195b7824319.png",
-      "alt": "The Key to Nailing a Vintage-Inspired Christmas? Decor That Looks Handmade",
-      "credit": "Product Shot Image"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/2f0b245d-a63d-4dd9-a44c-58c77067267b.jpg",
+      "alt": "7 of Grandma’s Christmas Decorations That Are Valuable Again",
+      "credit": "Becky Luigart-Stayner for Country Living"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/e0c3df37-849c-40c2-81a5-5ad377d1aa33.png",
-      "alt": "57 White Elephant Gifts That Will Be the Hit of the Whole Party",
-      "credit": "Hearst Owned"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/c0f3241b-263a-4624-82e7-590d0f98739b.jpg",
+      "alt": "A Robin Started Following This Gardener—and They Became Friends",
+      "credit": "Photography by Tony Putman"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/db3bd0f0-6f4d-4410-ab42-18609b3fd427.jpeg",
-      "alt": "14 Unforgettable Moments From a Nashville Weekend With the ‘Virgin River’ Cast",
-      "credit": "Tibrina Hobson"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/december-2020-std-before-no-hands-1607709536.jpg",
+      "alt": "Can You Spot the 7 Differences in This Holiday Wreath Scene?",
+      "credit": "JACKIE GREANEY AND PAUL HAVEL"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/white-house-exterior-67462afa74f81.jpg",
-      "alt": "35 Outdoor Christmas Decor Ideas for the Most Festive Curb Appeal",
-      "credit": "Rikki Snyder for Country Living"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/618a741f-381b-47bc-b2c7-d94bd0e882aa.jpeg",
+      "alt": "4 Ways to Tell if a Christmas Tree Is Fresh—and How to Keep It That Way",
+      "credit": "Tatiana Sviridova"
     }
   ],
   "delish": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/6064182e-0671-47e8-8f77-852e7e6a0b34.jpeg",
-      "alt": "5 Restaurant Chains With Troubling Food Safety Records",
-      "credit": "Jetta Productions/Walter Hodges"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/33cc8d02-7995-49b6-a49e-46227dc6cddb.png",
+      "alt": "Blue Bunny Is Rethinking Its Ice Cream Recipes After More Than 90 Years In Business",
+      "credit": "Blue Bunny"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/aa82513d-b62b-4e60-803b-c6c70debc694.jpeg",
-      "alt": "The 5 Healthiest Fast Food Salads, According To Nutritionists",
-      "credit": "kckate16"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/285ab186-bb54-4408-a379-2d831cc85000.jpeg",
+      "alt": "The Great British Baking Show Is Bringing Back Fan Favorites For Its Holiday Specials—Here’s Who’s Returning",
+      "credit": "Justin Goff Photos"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c0bcd95f-c11c-49ae-8a1b-480ecd9e249b.jpeg",
-      "alt": "Drinking Tea Too Hot Could Be Bad For Your Health—Here's What To Know",
-      "credit": "MarioGuti"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5d5a0258-373c-4c8f-8ee4-1ae8bd7c6aec.jpeg",
+      "alt": "Ina Garten Admits Her Biggest Dinner Party Mistake—And It Changed The Way She Hosts",
+      "credit": "NBC"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/824ee984-a7f8-409d-8334-619d1334885d.jpeg",
-      "alt": "I Tried Taco Bell’s New FLAMIN’ HOT Menu Items To See If They Really Bring The Heat",
-      "credit": "Sean Abrams"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/977bb63e-2279-46c4-9fb9-c89c9a9faa65.jpeg",
+      "alt": "The FDA Has Changed Its Rules On Sugar In Orange Juice—What That Means For Your Carton",
+      "credit": "Jeff Greenberg"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/green-bean-casserole-index-654514a4eeecd.jpg",
-      "alt": "Green Bean Casserole",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/del089924-rumrumrudolph-web-133-rv-index-66e441cddc3b6.jpg",
+      "alt": "My Family Asks Me To Make These Festive Cocktails Every Christmas",
       "credit": "PHOTO: RACHEL VANNI; FOOD STYLING: BROOKE CAISON"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/homemade-turkey-stuffing-index-65393b000ab5c.jpg",
-      "alt": "Classic Stuffing",
-      "credit": "PHOTO: ROCKY LUTEN; FOOD STYLING: BROOKE CAISON"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/mistletoe-margaritas-index-675378ebb2d0c.jpg",
+      "alt": "Mistletoe Margaritas",
+      "credit": "PHOTO: BRYAN GARDNER; FOOD STYLING: MAKINZE GORE"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/59c44b69-fb0d-4334-89b8-b6a9e4734283.jpeg",
-      "alt": "I Tried The Great British Bake Off’s Most Controversial Recipe—Here’s How It Went",
-      "credit": "Mark Bourdillion"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/22b97797-8994-4fb2-bfdb-dcc0fe991f91.jpeg",
+      "alt": "The Best Way To Peel Ginger Is Also The Easiest",
+      "credit": "picture alliance"
     }
   ],
   "good-housekeeping": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/524f700c-cf20-4d18-a014-9526d42a3823.png",
-      "alt": "Stanley Tucci Says Avoid This Holiday Hosting Mistake: “It Messes Everything Up” (Exclusive)",
-      "credit": "Courtesy of S. Pellegrino"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/7e5d4451-2148-4d77-aa28-fabdec28edf8.jpeg",
+      "alt": "4 Easy Ways to Get Rid of Christmas Tree Bugs",
+      "credit": "FatCamera"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c4378983-fec5-4f91-bcaf-61d8f6597f32.jpeg",
-      "alt": "The Surprising Danger to Your Cat’s Food, And How to Fix It",
-      "credit": "David Malan"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/826cf05c-48c6-4004-b13b-f3097357598e.png",
+      "alt": "12 Christmas Craft Kits to Make the Cutest DIY Gifts",
+      "credit": "Brie Schwartz"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8b2f21b5-b7cb-4af0-8f51-05018907048c.jpeg",
-      "alt": "I Did Sauna for 8 Weeks—Here’s the Biggest Change I Felt",
-      "credit": "Stefani Sassos"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/17bba20a-72d3-458b-8c5b-e999f6996f05.jpg",
+      "alt": "Lisa Vanderpump Says This One Detail Is the Key to Better Holiday Hosting",
+      "credit": "Lisa Vanderpump/Instagram"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/03df3634-9493-438b-bfb6-9104849a2478.jpeg",
-      "alt": "‘When Calls the Heart’ Fans Are Sounding Off on Kevin McGarry's Epic Holiday Announcement",
-      "credit": "Paul Archuleta"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/034c8868-3dbd-4702-b650-2ce3f6c82d41.png",
+      "alt": "Your Latte Order Probably Has More Caffeine Than You Realize",
+      "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/e7f0c995-b945-4694-b24f-653374990885.jpg",
-      "alt": "6 Crafty Ways to Upcycle Egg Cartons",
-      "credit": "LEVENT KONUK"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/66edc23c-b510-43d1-aa33-ebd269a83e10.png",
-      "alt": "Amazon Has Exclusive Toys—Including LEGOs You Can’t Find Anywhere Else",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/ae782a1e-3e02-43d0-a9ee-8a93632268c3.png",
+      "alt": "GH Seal Spotlight: L’Oréal Paris True Match Hyaluron Tinted Balm Foundation",
       "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8835a736-32ad-4148-a11f-7c047fb24c42.jpeg",
-      "alt": "My Cholesterol Suddenly Jumped After Age 45—Here’s the Sneaky Reason Why",
-      "credit": "Kseniya Ovchinnikova"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/34e0031c-1b6d-42af-9553-f80afce12a80.jpeg",
+      "alt": "Is Moldy Cheese Safe to Eat? When to Cut It Off and When to Toss the Cheese",
+      "credit": "FilmColoratStudio"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/1fe1d1b8-61d4-427f-8874-7c3a9f785f66.png",
+      "alt": "I Swapped My Iced Latte for a Cortado—Here’s Why I’m Not Going Back",
+      "credit": "Getty Images"
     }
   ],
   "house-beautiful": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/240717-492-6900eea3198c1.jpg",
-      "alt": "This Playful Florida Raised Ranch Is Proof That Bold Style Can Be Incredibly Timeless",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/7518cec5-1cb1-474a-a632-60902b0574a1.jpg",
+      "alt": "Before & After: Four “Bland” Apartments Were Transformed Into the Most Charming Single-Family Home",
       "credit": "Emily Followill"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c0085bd7-43ab-4437-bdfe-c58591e17143.jpg",
-      "alt": "We Tested Luxury Sheet Sets for Three Years—These Are the Only Ones Worth the Splurge",
-      "credit": "Soumi Sarkar"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lampoons-christmas-screenshot-credit-courtesy-of-warner-bros-6764749e5a0e9.png",
+      "alt": "The 13 Best Holiday Movie Houses of All Time, Ranked",
+      "credit": "Courtesy of Warner Bros"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1f334cbd-e6a4-4207-9199-9aa7c781376e.jpeg",
-      "alt": "13 Clever Details I Saw at the 2026 Kips Bay Decorator Show House in Dallas",
-      "credit": "Nick Johnson"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e217f0d7-dc23-45c4-aa94-c8cc7be2190b.jpg",
+      "alt": "The Genius Way Designers Find Hidden Gems on eBay",
+      "credit": "David Patterson"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-157532591-672e6989dfe7c.jpg",
-      "alt": "Design Experts Reveal When It’s Actually OK to Start Decorating for the Holidays",
-      "credit": "wbritten"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/32ade500-4f3a-4a6e-b03d-523fc0d6f459.jpg",
+      "alt": "10 Thoughtful Gifts From Lowe’s That Make a House Feel Like Home",
+      "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3cf2d25d-3b50-425a-bcde-4aff1db4a1a4.jpg",
-      "alt": "36 Thoughtful Kitchen Gifts for Anyone Who Loves to Cook, Host, or Sip in Style",
-      "credit": "Soumi Sarkar"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9f265b9e-f4f2-4d09-bf1b-3cb2b5cc21e7.jpeg",
+      "alt": "Costco’s LEGO-Inspired Bedroom Set Is Basically a Giant Dose of ‘90s Childhood Nostalgia",
+      "credit": "Costco"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1ea3ba7b-7da4-494c-a9ec-64c62d4a38b3.jpg",
-      "alt": "8 Popular Home Items From 20 Years Ago That Are Making a Surprising Comeback",
-      "credit": "Designer: Provision Studios; Photographer: Emma Ayers"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/houses-parties-holiday2022-ak17v2-e34e9783-75e1-4863-9004-7b1a68e94a26-1000x-1-674f2dd8c3afe.jpg",
+      "alt": "We Asked 17 of Our Favorite Tastemakers How They’re Decorating for the Holidays",
+      "credit": "Courtesy of Rebecca Gardener"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/493ff802-64c8-4660-a617-c7f2cdd12414.jpeg",
-      "alt": "This Designer-Approved Curtain Trick Will Instantly Elevate Your Bedroom",
-      "credit": "Katie Charlotte"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4ff620f9-7972-42b7-97e0-b8eee7e2bd61.jpg",
+      "alt": "10 Lowe’s Gifts for DIYers Who Are Never Done Tinkering",
+      "credit": "Getty Images"
     }
   ],
   "pioneer-woman": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/thanksgiving-side-dishes-68dacdaf8d7b1.jpg",
-      "alt": "The Pioneer Woman’s Thanksgiving Shopping List Has Everything You Need for the Big Feast",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e7a2a11c-ea65-422c-8d4a-f340bb253a4f.png",
+      "alt": "Ree Drummond Says She Gets ‘So Many Compliments’ on This Pendant Necklace",
+      "credit": "QVC"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/1b009c35-6dfb-4c95-a448-bb54afbbd3af.png",
+      "alt": "‘The Old Farmer’s Almanac’ Just Released Its 2026 White Christmas Forecast",
+      "credit": "The Old Farmer’s Almanac"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/71305e23-4ab4-4cf8-a4b0-9f43251f751c.jpg",
+      "alt": "12 Matching Family Christmas Pajamas for a Picture-Perfect Holiday",
+      "credit": "Alex Drummond"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/apple-pie-cookies-recipe-652d9d4d91016.jpeg",
+      "alt": "12 Dessert Mashups That Creatively Combine Two Treats in One",
       "credit": "Ralph Smith"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/397e06df-be2b-431a-8e74-18ced267cbd9.png",
-      "alt": "25 Best Products from The Pioneer Woman Collection at Walmart",
-      "credit": "Walmart"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5e965ce2-cd09-47ef-807f-353a820d155b.jpeg",
+      "alt": "‘Mistletoe Murders’ Is the Cozy Crime Drama You Didn’t Know You Needed",
+      "credit": "Hallmark Channel"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/67e935ba-254f-4640-a562-ed799fe4112d.png",
-      "alt": "Save Over 60% on The Pioneer Woman’s Walmart Collection Ahead of Black Friday",
-      "credit": "Walmart"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3179aba6-79ec-4583-96a7-e0eb2f64e579.png",
+      "alt": "6 Homemade Fudge Recipes That Deserve a Spot in Your Christmas Candy Tin",
+      "credit": "Danielle Daly"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/9cef3f19-a264-4c3f-ba17-9993c45b3ff0.jpg",
-      "alt": "‘Virgin River’ Has Officially Been Renewed for Season 9 on Netflix",
-      "credit": "Netflix"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1d43b35b-1847-45b4-985d-312f5a9ce09b.jpg",
-      "alt": "Why Are My Sugar Cookies Hard? Here’s How to Keep Them Soft",
-      "credit": "C.W. Newell"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/brussels-sprouts-with-balsamic-and-cranberries-recipe-1-691b31770be45.jpg",
-      "alt": "How to Get Crispy Brussels Sprouts Every Time",
-      "credit": "kate sears"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4b6202dc-e29e-4750-a6af-53be71311a70.jpeg",
-      "alt": "20 Thanksgiving Pies That Deserve a Spot on Your Dessert Table",
-      "credit": "C.W. Newell"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a210573e-8b8e-4f10-acd1-31e286a6c094.png",
+      "alt": "50 Funny Elf on the Shelf Ideas for a Holiday Season Full of Smiles",
+      "credit": "THE LUMISTELLA COMPANY"
     }
   ],
   "prevention": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/6dbb2261-ab78-4707-aa97-2c00a80abcf9.jpeg",
-      "alt": "Why Are My Eyes So Puffy?—and What to Do About It",
-      "credit": "AleksandarNakic"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/74c8ace1-7bf7-4cf8-b32e-013c322ade0b.jpeg",
+      "alt": "Tight Hip Flexors Aren’t Just Uncomfortable—They May Also Mess With Your Balance, Scientists Say",
+      "credit": "Grace Cary"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c48fb6b8-1d6a-4be4-82f9-10ef81983d01.jpeg",
-      "alt": "What Experts Want You to Know About the New Heart Health Guidance for Women",
-      "credit": "kate_sept2004"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/bfa17a68-5589-4e64-8a34-d76948a77f3e.jpg",
-      "alt": "I Tested the Asics Gel-Kayano 33 Stability Shoe. Here’s Why It’s a Standout for Those With Plantar Fasciitis.",
-      "credit": "Charlotte Lewis Finigan"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/2999925f-6dde-4e58-a3d3-9fb31e9813d1.png",
-      "alt": "The 6 Best Shoe Inserts for Every Foot Ailment, According to Podiatrists",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5f08dce4-74a5-4128-a338-a9269762b491.jpg",
+      "alt": "The 9 Best Fitness Trackers, According to Physicians and Our Editors",
       "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b3964a74-28f1-477c-8d0d-9d2b9d3643a2.png",
-      "alt": "Healthy on the Outside: The Silent Risk Dr. Nancy Snyderman Never Saw Coming",
-      "credit": "Amgen"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4ab9efb0-0fb7-4811-9a60-9631ee5967af.jpg",
+      "alt": "The 10 Best Deodorants for Sensitive Skin, According to Dermatologists",
+      "credit": "Dove/Tom's of Maine/Native"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/7da0e385-6343-4425-b89c-cb19ed66e05a.jpeg",
-      "alt": "Costco’s Popular Kirkland Whipped Cream Has Just Been Recalled Over Potential Contamination From Cleaning Chemicals",
-      "credit": "dowell"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/23f00330-93de-4da3-800a-eb28770c50e7.jpeg",
+      "alt": "The U.S. Is Facing an Uncommon Double Wave of Flu and COVID-19 Right Now",
+      "credit": "Olga Pankova"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/ca484619-bbaf-4bf2-bbb6-86a8a4d831f8.jpeg",
-      "alt": "6 Healthy, High-Fat Foods Cardiologists and Dietitians Want You to Put On Your Plate",
-      "credit": "Oscar Wong"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8a46735f-d867-476c-858b-cf7c839e3657.jpeg",
+      "alt": "A Doctor Says This Is the Number-1 Exercise Women Over 50 Should Do",
+      "credit": "ti-ja"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/510de7a2-47d4-4efa-9260-d4dee65f52bd.jpeg",
+      "alt": "A Dermatologist’s Guide to Brightening a Dull Complexion",
+      "credit": "Halfpoint Images"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/f67bc961-b535-4f1e-b011-ef31e9eababc.jpeg",
+      "alt": "Is It Better for Your Blood Sugar to Lift Weights Before Cardio or Do Cardio First?",
+      "credit": "Frazao Studio Latino"
     }
   ],
   "redbook": [
@@ -2795,169 +2795,173 @@ export const storybookGalleryImagesByBrand: Record<string, StorybookGalleryImage
   ],
   "seventeen": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/30f2ae21-1090-49ba-a68c-4ba58d89e14f.jpg?crop=1xw:0.750750750751xh;center,top&resize=1200:*",
-      "alt": "These K-Pop Rebels Are Ready for All Your Fan Theories"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/cos060125campusdispatch-010-67efece27f414.jpg?crop=1.00xw:0.748xh;0,0.0791xh&resize=1200:*",
+      "alt": "Clairo’s Age of Clarity"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b79928fa-8b3c-45f7-b995-65b526df7d70.jpg?crop=1xw:0.888888888889xh;center,top&resize=1200:*",
-      "alt": "These Six Scene-Stealers Have Entered the Chat [Exclusive]"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/mike-eleven-otp-64653a05cfca7.jpg?crop=1xw:1xh;center,top&resize=1200:*",
+      "alt": "What Does OTP Mean?"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-swimsuit-01-1676317172.jpg?crop=1xw:0.999632892804699xh;center,top&resize=1200:*",
-      "alt": "12 Coolest Swimsuit Trends You'll Want to Cop Immediately"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-karakoke-01-1-641b4af421649.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
+      "alt": "35 Best Duet Karaoke Songs to Belt With Your BFF"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/kylie-jenner-is-seen-arriving-at-the-jean-paul-gaultier-news-photo-1675703479.jpg?crop=0.648xw:0.249xh;0.190xw,0.0641xh&resize=1200:*",
-      "alt": "Kylie Jenner's Bedazzled Neon Bikini Will Have You Counting Down to Spring Break"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-the-bases-of-dating-01-1676059363.jpg?crop=1xw:0.999632892804699xh;center,top&resize=1200:*",
+      "alt": "What Are The Bases in Dating? Relationship Expert Breaks Them Down"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-candles-01-1-1675281174.jpg?crop=1xw:0.999632892804699xh;center,top&resize=1200:*",
-      "alt": "The 25 Best Candles on Amazon That'll Instantly Transform Your Space"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-prom-dress3-04-1677101068.jpg?crop=1xw:0.999632892804699xh;center,top&resize=1200:*",
+      "alt": "All the 2023 Prom Trends That'll Take the Dance Floor by Storm"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/bellahadidfrasiersterlingnecklace-1673289380.png?crop=1.00xw:0.491xh;0,0.0611xh&resize=1200:*",
-      "alt": "Bella Hadid's Latest Accessory Slay Is Only $25 — Shop the Piece Here"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lede-1668542725.jpg?crop=1xw:1xh;center,top&resize=1200:*",
+      "alt": "Resell Looks You Loved (and Find New Ones) With This Easy App"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/lead-image-wednesday-gifts-01-1671570080.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
-      "alt": "25 \"Wednesday\"-Inspired Gifts That You'll Love Forevermore"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/video-watch-club-01-1-1668696072.jpg",
+      "alt": "Seventeen Watch Club Pick: The Sex Lives of College Girls",
+      "credit": "Design by Yoora Kim"
     }
   ],
   "womans-day": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/676b06a0-dc02-46dc-ba65-759482c974e5.jpg?crop=1.00xw:0.502xh;0,0.252xh&resize=1200:*",
-      "alt": "I Can Make Breakfast. Getting a Fried Egg Out of a Stainless Steel Pan Is Another Story."
+      "src": "https://hips.hearstapps.com/hmg-prod/images/img-0687-jpg-694301cf831f9.jpg?crop=1.00xw:0.376xh;0,0.138xh&resize=1200:*",
+      "alt": "My Daughter Asked for a Gucci Heart Ring for Christmas. Yes, She Sent Her Size."
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/30a28f6f-bd9f-444b-b351-5515093d9e9e.jpeg?crop=1.00xw:0.376xh;0,0.385xh&resize=1200:*",
-      "alt": "I Took a Kid-Free Trip to Amelia Island—and Found My Kind of Recharge"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/utah-salt-lake-city-boy-dressed-up-as-pirate-royalty-free-image-1715954009.jpg",
+      "alt": "65 Pirate Jokes That Arrrr Going to Be a Hit With Kids and Adults",
+      "credit": "Jessica Peterson"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/629195e3-a024-4394-b5c1-49aa7dba6351.jpg?crop=1.00xw:0.376xh;0,0.244xh&resize=1200:*",
-      "alt": "I Shared My Favorite Tailgate Finds on TODAY—Here’s the Full Lineup"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/side-by-side-pink4-65e8df36ccbee.png",
+      "alt": "The Best Eid Gifts That Celebrate the Muslim Holiday's Tradition of Gift-Giving",
+      "credit": "Crafted Decor / Harry & David"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/multicolored-paper-background-royalty-free-image-1625767921.jpg?crop=1.00xw:0.752xh;0,0.132xh&resize=1200:*",
-      "alt": "Find All Our Free Woman‘s Day Downloads & Templates"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/yellow-rose-flower-in-bloom-on-rose-plant-royalty-free-image-1708551447.jpg",
+      "alt": "What Do Yellow Roses Symbolize? Learn Their True Meaning",
+      "credit": "Difydave"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8b110eb4-2d12-4d72-b939-170ba82fbd92.png",
-      "alt": "50 Stocking Stuffers for Women That Prove Great Things Come in Small Packages",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a18c859e-83f3-4d32-b9b4-545916ab3021.png",
+      "alt": "These 25 Gifts for Pregnant Women Are as Sweet as They Are Useful",
+      "credit": "Cosmopolitan"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/51a923d1-f9e2-42bc-a2dc-47a4f2668603.png",
+      "alt": "55 Best Sister Gifts You Probably Haven’t Thought of Yet",
       "credit": "Design by Cosmopolitan"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b1857012-7b6f-4bdd-96dd-e416dd450cf3.png",
-      "alt": "Let’s Be Real: Beauty Advent Calendars Can Be a Scam—I Found 7 With an Actually Good Value",
-      "credit": "Product Shot Image"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8b1b1d2d-b011-4e06-9fb3-02ed5d918a23.png",
-      "alt": "30 Fitness Gifts for the Friend Who Never Skips a Workout",
-      "credit": "Cosmopolitan"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/47b8d861-ae1a-4e49-a9e5-ecd3090e5c1c.jpeg",
+      "alt": "A New ‘Secret Lives of Mormon Wives’ Spinoff Is Reportedly Headed to Phoenix",
+      "credit": "JC Olivera"
     }
   ],
   "autoweek": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/d77fb793-c0e8-4b60-bc39-0253dd3bd3a4.png",
-      "alt": "Gallery: Polestar Formula 2030 Concept Photos",
-      "credit": "Polestar"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8a887f96-6066-4cee-8f21-71cbea27cf55.jpg",
+      "alt": "Gallery: Dodge NASCAR Car Photos",
+      "credit": "© 2026 Stellantis"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/89bd7925-9a40-4164-9a97-7f1cc4fbac6e.jpg",
-      "alt": "Gallery: Scion by Toyota KEI-01 Photos",
-      "credit": "Toyota"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a9e6d7a8-88b3-4a10-af64-49b430400513.jpg",
+      "alt": "Gallery: Carcadia Photos",
+      "credit": "Mark Vaughn"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/7cb2f548-0665-44f9-a838-9837aaae2b3f.jpg",
-      "alt": "More Shots of that Crazy SEMA Miata with All the Turbos On It",
-      "credit": "Kahn Media"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/88d615a8-9043-4cda-8d63-568fc8a3e972.jpg",
+      "alt": "Gallery: Formula E Gen 4 Car Photos",
+      "credit": "Formula E"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/9dd35fe2-bb12-4256-a497-473301794935.jpeg",
-      "alt": "Toyota Has a NASCAR Championship Problem, and Denny Hamlin Wants Answers",
-      "credit": "Jonathan Bachman"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b22dfd97-f0c3-471e-a5b7-9dda7128628d.jpg",
+      "alt": "Gallery: 2028 Volvo XC60 PHEV Photos",
+      "credit": "Volvo"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/45b6adfe-a824-4325-b80a-9c5c25994159.jpeg",
-      "alt": "Jack Aitken Put Together a Signature Season for Cadillac",
-      "credit": "Brandon Badraoui"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/acc3022a-ae96-4600-b167-754c5426838d.jpg",
+      "alt": "Gallery: 2028 Volvo XC90 PHEV Photos",
+      "credit": "Volvo"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/dc7006e2-6ca9-43f8-8ded-c4711bcc982c.jpeg",
-      "alt": "Toyota Won Almost Everything Except the NASCAR Championship",
-      "credit": "Sean Gardner"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/da4f0372-d2d0-47b1-bf15-abcd400b2dc2.jpeg",
+      "alt": "Kaulig’s Dodge NASCAR Return Gets Its Engine Supplier",
+      "credit": "Chris Graythen"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/2a2bd421-3b2c-4d10-9302-a6c156be635f.jpg",
-      "alt": "Aptera Has Been Promising This Car for 20 Years—We Finally Get a Ride",
-      "credit": "Aptera"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a498cbf3-5b87-41a4-a903-bb0ba2095f25.jpeg",
+      "alt": "Hadjar Stuns with Maiden Pole at F1 Abu Dhabi GP",
+      "credit": "NurPhoto"
     }
   ],
   "bring-a-trailer": [
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/10/IMG_4957-scaled-copy-2026-11-13-kkp-23e99012293a2c6c2e73b68dee260b7c.png?w=912",
-      "alt": "2002 Toyota 4Runner Limited 4WD"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/08/IMG_0538-dc247b3ec0a407db1860f130153c2649-1-copy-2026-10-15-jmc-1fbe1550750021848f6a8cb1d97f8d1c.jpg?w=940",
+      "alt": "2,300-Mile Supercharged 2010 Dodge Challenger SRT8 Convertible Conversion 6-Speed"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/IMG_9889-scaled-93966-xFHjti-1-copy-2026-11-12-673-76bc8472a19a60076723142a59c54293.jpg?w=940",
-      "alt": "21k-Mile 2002 Lexus SC430 at No Reserve"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/10/1995_mercedes-benz_s500-sedan_IMG_7686-9a79ddef4cb8a3a966112426207978f7-scaled-1-copy-2026-11-04-y5l-bd39119735976091c5e12346455f7326.jpg?w=940",
+      "alt": "1995 Mercedes-Benz S500 Sedan"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/Photo_Nov_05_2026_12_57_06_PM-scaled-copy-2026-11-09-iyx-a99b5722ee26f915c9a3e182c99d7e84.jpg?w=940",
-      "alt": "2002 Mitsubishi Montero Limited at No Reserve"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/PXL_20261119_212040877-scaled-copy-2026-11-30-ynu-copy-2026-11-30-6ai-ce43e84cb61badfb19135686611b05b8.jpg?w=940",
+      "alt": "1978 Honda CT70 Trail at No Reserve"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/DSC_4746-copy-2026-11-10-8io-63fcc551fd687c2ccdf21fa36d49b0cd.jpg?w=940",
-      "alt": "2000 Porsche 911 Carrera Cabriolet 6-Speed"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/92_International_1-scaled-copy-2026-11-24-wz7-715ac146b82980715bfd7ceaf419a77d.jpg?w=940",
+      "alt": "1992 International 4900 Boardman Fire Engine at No Reserve"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/f1000000-scaled-copy-2026-11-12-o6h-3e105e0e433e1f46802a92fe47aa1103.jpg?w=940",
-      "alt": "1965 Ford F-100 Custom 3-Speed at No Reserve"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/1000026510-scaled-copy-2026-11-24-oiw-96fb36387213b0e14c6f618121b605f2.jpg?w=940",
+      "alt": "1971 International Harvester Scout II 4×4"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/10/2008_land-rover_range-rover-sport_IMG_3990-cbf2c474afc1390d926cbaa02ab222d4-1-copy-2026-11-10-zvx-10b0cd0c3354a3af51c19460e8628c7e.jpg?w=940",
-      "alt": "2008 Land Rover Range Rover Sport HSE"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/67_Recaros-scaled-copy-2026-11-23-7zh-77a644aea456520103846b9aff8efa09.jpg?w=940",
+      "alt": "Recaro Seats for Porsche at No Reserve"
     },
     {
-      "src": "https://bringatrailer.com/wp-content/uploads/2026/10/2011_bmw_m3-sedan_2011_bmw_m3-sedan_80812218-c1ec-4912-b9c1-698a7a9493fa-An5Un1-62d79084514e9d78b6b124f481e742cf-88d2b9742fb00ec7adb26d335599b8c3-scaled-1-145612c97afcb445dfba2c83a3242380.jpg?w=940",
-      "alt": "Original-Owner 2011 BMW M3 Sedan"
+      "src": "https://bringatrailer.com/wp-content/uploads/2026/11/20261122_161040-scaled-copy-2026-11-25-q9t-d6031d7d93a54295a97afd25c345c411.jpg?w=940",
+      "alt": "1965 MG MGB Roadster at No Reserve"
     }
   ],
   "car-and-driver": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/7aa61686-dca4-45f6-a060-3c0ab95333f6.jpg",
-      "alt": "View Photos of the 2027 Acura Integra Type S",
-      "credit": "Acura"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5c33c101-0387-42fb-975a-67c581ae040c.jpg",
+      "alt": "View Photos of the 1982 Compact Car Comparison Test",
+      "credit": "Robin Riggs"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8c8537ee-afa0-43c0-893d-94b422b47bc2.jpg",
-      "alt": "View Exterior Photos of the 2026 Lexus ES Hybrid",
-      "credit": "Marc Urbano"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/937db000-e8f3-4908-b270-a464a13e5566.jpg",
-      "alt": "View Interior Photos of the 2026 Lexus ES Hybrid",
-      "credit": "Marc Urbano"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/85a8bab8-996a-42ee-9f6e-045727303d7f.jpg",
-      "alt": "View Exterior Photos of the 2027 Mercedes-Maybach S680",
-      "credit": "James Lipman"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/f034374a-8b5b-4e62-ad92-c8edd7f8dfa3.jpg",
-      "alt": "View Interior Photos of the 2027 Mercedes-Maybach S680",
-      "credit": "James Lipman"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3895511c-370c-42e0-ab68-ada5eda1219c.jpg",
-      "alt": "View Exterior Photos of the 2025 Ram 1500 Big Horn",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/62574279-1ae0-4e15-8725-d083c4f7298d.jpg",
+      "alt": "View Exterior Photos of the 2026 Fiat Topolino",
       "credit": "Michael Simari"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1c959161-6de3-4b78-83e8-dcd84244a5bd.jpg",
-      "alt": "View Interior Photos of the 2025 Ram 1500 Big Horn",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/2ca4a91d-2ae5-4c0a-b07d-aab59365f3b5.jpg",
+      "alt": "View Interior Photos of the 2026 Fiat Topolino",
+      "credit": "Michael Simari"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/75478db0-e981-4107-8bc1-bbb1738f6788.jpg",
+      "alt": "View Exterior Photos of the 2026 GMC Yukon XL Denali",
       "credit": "Marc Urbano"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/fc6c39f7-a7f0-47e2-91ef-9172a6adbff2.jpg",
+      "alt": "View Interior Photos of the 2026 GMC Yukon XL Denali",
+      "credit": "Marc Urbano"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/45d8efde-7141-47ff-9691-ecae60b5b664.jpg",
+      "alt": "View Interior Photos of the 2027 Nissan Rogue",
+      "credit": "Nissan"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d4b6b345-8234-41eb-acbb-db8d830c8b5a.jpg",
+      "alt": "View Exterior Photos of the 2027 Nissan Rogue",
+      "credit": "Nissan"
     }
   ],
   "hot-rod": [
@@ -2967,120 +2971,135 @@ export const storybookGalleryImagesByBrand: Record<string, StorybookGalleryImage
       "credit": "Steven Rupp"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/570381c3-17ee-4084-a4c9-ecdf29cc7127.jpg",
-      "alt": "2026 Willow Springs Reimagined: Vintage Racing, Drifting, Rally, and More",
-      "credit": "John McGann"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/c78d46d8-b600-4dad-822d-5f986d99444f.jpg",
+      "alt": "Nick Rinehart’s 2,700-HP 1967 Chevy Nova Wins His Class at Drag Week 2026 With a 7.17 Average",
+      "credit": "Kevin DiOssi"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/69f94f82-37bd-4cb4-822a-e84cb268d3b0.jpg",
-      "alt": "The Ultimate Guide to 632 Crate Engines: From Budget Street Builds to 1,900 HP",
-      "credit": "Alan Muir"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/1cffed9c-ca2b-439e-85fe-fc3f1fbafe7f.jpg",
+      "alt": "How Operation Motorsport Uses Racing to Help Veterans Recover and Reconnect",
+      "credit": "Richard Prince"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/ec9b335a-c61d-4760-82c6-85b3fec29f7d.jpg",
-      "alt": "Grudge Race: John O’Malley’s 2026 Dodge Charger Wins It All in Las Vegas",
-      "credit": "NHRA"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/472ee24f-2d68-4444-96b9-ed28c005905a.jpg",
+      "alt": "Tremec Is Giving Its Magnum Six-Speed Gearbox a Billet Case",
+      "credit": "Tremac"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b0c4762f-e8a3-4591-967e-47ae4e053ef0.jpg",
-      "alt": "The ECM Can’t Outrun Physics",
-      "credit": "HOT ROD Archives"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/85888ade-2915-4456-b6df-c0cc065dfc11.jpg",
+      "alt": "MCACN 2026 Barn Finds: 23 Incredible Muscle Cars Hidden for Decades",
+      "credit": "John Machaqueiro"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/f92e6ca1-a72e-4740-977e-e5aeb119d3f6.jpg",
-      "alt": "This Radical Holman-Moody V-8 Falcon Took Ford’s Fight Straight to Ferrari",
-      "credit": "Scotty Lachenauer"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9f92270c-4fb4-4aec-a31e-ecafaa09bea1.jpg",
+      "alt": "Holley’s Two-Piece Covers Tidy Up an LT-Swapped Hot Rod’s Engine Bay",
+      "credit": "Holley"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/fb3cc1ac-d9c8-4159-be75-7cde67ae0b18.jpg",
-      "alt": "And the Winners Are: HOT ROD’s Three Picks From the 2026 SEMA New Products Showcase",
-      "credit": "KJ Jones"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/fe0725fa-7596-4a00-9c6f-185fde3fc805.jpg",
+      "alt": "MCACN 2026: Rare Muscle Cars, Barn Finds, and Incredible Restorations",
+      "credit": "John Machaqueiro"
     }
   ],
   "motortrend": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/91897622-012a-4c89-b2f2-ee080918b6a1.jpg",
-      "alt": "The 2027 Acura Integra Type S Heritage Edition Is a $58K Nod to the DC2",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e87d6275-19f7-43d1-b6b4-d7b4ac3b04c2.jpg",
+      "alt": "The Dodge Charger Is Heading Back to NASCAR. Here’s Your First Look at the New Car",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/37392bf6-03cb-460d-9593-169b3f4b9e10.jpg",
-      "alt": "2027 Nissan SUVs and Trucks Lineup: Rogue Hybrid Is Here, Plus New Trims Galore",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/35dbf3ec-dd97-443b-b70f-ebd93135633d.jpg",
+      "alt": "Dodge Recalls 15 Durangos for Having the Wrong Engine Configuration",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4d11de18-7a18-4a93-bfb6-5671b52af68f.jpg",
-      "alt": "Which 2027 Lexus RX Trim Offers the Best Value? Here’s Our Pick of the RX Litter",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/efd01665-b6cb-4ff0-b15e-b26bf622baaa.jpg",
+      "alt": "What’s Next for Rivian? CEO RJ Scaringe Opens Up on R2, Autonomy, AI, and the Future Beyond R3",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5c6d87c6-4278-4b90-959b-cd4fb25ec93c.jpg",
-      "alt": "Is the 2026 Mazda CX-5 Ready for Family Duty? Here’s Our Scorecard",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b8414d63-61e0-48a3-b6dc-6cae18df5869.jpg",
+      "alt": "What If Chevy Had Built This 430-HP Rear-Drive Super Sedan?",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/a44ba10f-e6bf-420a-b1d2-815deb0a93f5.jpg",
-      "alt": "$46K Rivian R2 Standard vs. $41K Tesla Model Y Standard: The “Cheap” Ones Have a Clear Winner",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/89bfdad8-c6e8-4133-ac09-dd9beaa6d9d4.jpg",
+      "alt": "Mazda’s Hybrid SUVs Aren’t All the Same. Here’s What to Know About the CX-50, CX-70, CX-90, and CX-5 Hybrids",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/170951ef-712f-4744-b87b-a3c99a8f3884.jpg",
-      "alt": "Scout Motors: We Aren’t Delayed or in Trouble. Stop Saying So.",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/17f54035-1645-443c-81c6-20b9b42fd394.jpg",
+      "alt": "Our Ride-Along With Baja 1000 Winner Cameron Steele Proves Desert Racing Deserves More Attention",
       "credit": "MotorTrend"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3ffcfdc5-82f4-4bac-b609-78c450db48be.jpg",
-      "alt": "Gassed Out: Honda’s Redesigned 2028 CR-V Ditches Gas-Only Power for an All-Hybrid Lineup",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/185e1d82-cc63-4143-855b-53a867fb5fd4.jpg",
+      "alt": "5 of the Most Prolific Automotive Platforms Ever Built and the Cars They Spawned",
       "credit": "MotorTrend"
     }
   ],
   "road-and-track": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4e5caef4-a97d-4ac4-a7e8-b7296673dfbb.jpg",
-      "alt": "See Every Angle of The 2027 Chevrolet Silverado",
-      "credit": "Chevrolet"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/67d03617-dff2-48d9-a12f-5efc2aabbc69.jpg",
+      "alt": "See More Photos of The 2027 Mercedes-Maybach S680 4Matic and The 2027 Rolls-Royce Ghost II",
+      "credit": "Grant Hindsley"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/f28f351e-8ac9-44f6-b4e0-d035fbebcb77.jpg",
-      "alt": "See More Photos of the New Porsche 911 Challenge Track Car",
-      "credit": "Porsche"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/533c86f4-0e94-49ae-8fdc-752287ed5fae.jpg",
+      "alt": "See More Photos of the 2027 Rivian R2 Performance",
+      "credit": "Andi Hedrick"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/65653640-562a-4ccf-9eaf-d5638177dbe0.jpg",
-      "alt": "Peek Inside the Ford Vault, a New Museum Housing the Best From Ford and Lincoln",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/eb0600be-da7e-4431-b8ff-6efd3cd97d85.jpg",
+      "alt": "See Every Angle of the 2027 Chevrolet Corvette Grand Sport",
       "credit": "Zac Palmer"
     },
     {
-      "src": "https://hips.hearstapps.com/roadandtrack/assets/16/34/1472225486-takata.jpg",
-      "alt": "Takata Airbag Trouble Prompts New Recall Of 314,000 Toyota And Lexus Vehicles",
-      "credit": "Toru Yamanaka/AFP"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/28fad53e-2e6c-4abc-b1dc-d756d7cf809f.jpg",
+      "alt": "See More Photos of The 2027 Jeep Recon Moab",
+      "credit": "Zac Palmer"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/2df3fb0c-3aab-4642-97bb-d305244ecdb0.jpg",
-      "alt": "Slate Is Selling a Road Atlas As a $30 ‘Screenless GPS’ for Its Truck",
-      "credit": "Slate Automotive"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e5649666-dd1b-4b90-97f4-4341a39196f9.jpg",
+      "alt": "See Every Angle of the 2027 Audi SQ9",
+      "credit": "Zac Palmer"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/fae97587-f4d6-4be6-88b4-2c4da9a60734.jpg",
-      "alt": "Jeep Is Auctioning Off the Only Copy of the Wrangler 392 Commando Available to Non-Military Personnel",
-      "credit": "Stellantis"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8dc99daa-26e0-4c27-bf24-7dee1a4ab371.jpg",
+      "alt": "See Every Angle of the 2027 Infiniti QX65",
+      "credit": "INFINITI"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c195ce08-9835-41ca-8a3f-c7e6e2d87025.jpg",
-      "alt": "Stolen $460,000 Audi Race Car and Trailer Recovered After Brazen London Theft",
-      "credit": "Power Maxed Racing / Facebook"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/0f0f1996-785e-4cb2-9704-6e70945b91f2.jpg",
+      "alt": "See Every Angle of the 2027 Rivian R2",
+      "credit": "Rivian"
     }
   ],
   "elle": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4a63af22-7f22-4abd-95ae-a8b1b975d51d.jpg",
-      "alt": "Rihanna’s Son Riot Made His Magazine Cover Debut—and She Shared All 6 Versions",
-      "credit": "Instagram"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/c474cef2-24d8-4dc0-b89f-54dfc6aa3d73.jpg",
+      "alt": "The Best Celebrity Sightings at Art Basel Miami Beach 2026",
+      "credit": "Madison McGaw/BFA.com"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b480b33d-516f-4a24-b2a1-f347abdd0849.jpg",
-      "alt": "The Best Early Black Friday Jewelry Deals of 2026 to Gift (or Keep for Yourself)",
-      "credit": "Jared"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/c4f453f7-9dc1-4c73-8761-52c2ce6a212f.jpg",
+      "alt": "Inside the 2026 Actors Night Party With Rita Ora, Inde Navarrette, and More",
+      "credit": "Todd Williamson / Shutterstock for The Actor Awards"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/88cceccf-ecd1-483e-a055-547624e72010.jpg",
+      "alt": "Kylie Jenner Kept a Low Profile at Timothée Chalamet’s Dune: Part Three Premiere—Then They Kissed at the After-Party",
+      "credit": "Getty Images"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/da48ffc6-559d-4db8-bfa6-f0e10f8693fe.jpg",
+      "alt": "Greta Lee Channeled ‘Sexy Librarian Chic’ at Dior’s Dublin Show",
+      "credit": "Marco Bahler"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/86f7de88-defa-4f33-a637-7d1b2ba83ef8.jpeg",
+      "alt": "Why Lady Gaga ‘Couldn’t Be Happier’ About Her 1st Holiday Season as a Mom",
+      "credit": "ALBERTO PIZZOLI"
     },
     {
       "src": "https://hips.hearstapps.com/hmg-prod/images/pisces-final-65c5440b949f5.jpg",
@@ -3088,189 +3107,168 @@ export const storybookGalleryImagesByBrand: Record<string, StorybookGalleryImage
       "credit": "Spiros Halaris"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/27c85222-63eb-4b49-a1bf-6a07b7d22f71.jpg",
-      "alt": "The 5 Best Skin Care Tools for Women Over 50 That Are Worth the Investment, According to Experts",
-      "credit": "Lyma"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b9c22d1e-57e5-49e0-8f57-1b84427b3c69.jpg",
-      "alt": "Laila Gohar Is Inspiring Us to Celebrate Our Own Made-Up Holidays",
-      "credit": "The Luxury Collection"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/a07140ec-9250-4265-9855-29e0004e7649.jpg",
-      "alt": "4 Winter Events That Are Inspiring Our Holiday Gifting",
-      "credit": "Julien Martinez Leclerc"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/750176f0-5e39-43b4-819d-5e302ad9f88e.jpg",
-      "alt": "The Best Holiday Gifts That Are Actually on Tweens’ and Teens’ Wish Lists",
-      "credit": "Tuckernuck, Summer Fridays"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/95672178-2633-4577-b848-f7e4f797c94a.jpg",
+      "alt": "Why Ava DuVernay Felt It Was Time to Release Her Newest Documentary, 14th",
+      "credit": "Netflix"
     }
   ],
   "elle-decor": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/e9988052-f01b-4071-81fe-ff1df3a314ff.jpg",
-      "alt": "A Menorca Farmhouse Finds Its Easy Elegance",
-      "credit": "Ricardo Labougle"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/db40c382-53b5-4ca0-a4af-cb105e276a21.jpg",
+      "alt": "A Midcentury Bay Area House Gets Its First Refresh in 70 Years",
+      "credit": "Joseph Bradshaw"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/8d6eb59a-cb16-4bcb-9f37-5309e46326b2.jpg",
-      "alt": "On the Couch: Tina Barney",
-      "credit": "Tina Barney"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3a9f9829-61a7-4c0b-891d-f0b50324273a.jpg",
+      "alt": "Athena Calderone Shares Her Miami Art Week Photo Diary",
+      "credit": "Joe Kramm"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c2d7635a-6b4c-4f64-a37f-d060a96e5198.jpg",
-      "alt": "Bulgari Brings High Jewelry to a Palm Beach Stronghold",
-      "credit": "BFA"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5e5dd3d1-86fe-41ee-8ac2-68cea8cb9a02.jpg",
+      "alt": "Outside Miami’s Fairs, Art Projects Embrace Play and Wonder"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/ba30f3aa-a736-44a5-8063-2832dab3728b.jpg",
-      "alt": "This London Townhouse Was Designed for the Holidays",
-      "credit": "Simon Brown"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/cadae7f9-037c-4040-8e5b-bde781990065.jpg",
+      "alt": "The ELLE Decor Contributors’ Wish List",
+      "credit": "Design by Tess Donlevie"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b4230fa2-3516-49c4-9186-f09e004bf4c4.jpeg",
-      "alt": "Jackie Kennedy’s Private Letters to Truman Capote Reveal a Fuller Picture of Their Friendship",
-      "credit": "Michael Ochs Archives"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d4ad6429-2514-454e-87b6-ed0460e41812.jpg",
+      "alt": "On the Couch with Zoe Cassavetes",
+      "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/edfcb98e-877b-4469-b697-b729d1b3a596.jpg",
-      "alt": "Is This the Ultimate Aspen Anti-Chalet?",
-      "credit": "Sam Frost"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4f81510e-ec6a-4ab5-8dce-0c5aa6b4a0a5.jpg",
+      "alt": "How a New Pride and Prejudice Brought Longbourn to Life",
+      "credit": "Netflix"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/a204c07a-01f4-4867-bbdb-246142c1fab3.jpg",
-      "alt": "Front Office: Radhi Devlukia",
-      "credit": "Cole Moser"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d1f807b1-0de7-4f9e-bb71-aeded55c360b.jpg",
+      "alt": "ELLE Decoroscope: Your December Horoscope Is Here",
+      "credit": "Hearst Owned"
     }
   ],
   "esquire": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4173163f-0e73-4f20-9d00-7c99ac0694b9.jpeg",
-      "alt": "Somehow It Makes Perfect Sense That What Jensen Huang Inspires in Trump Is ... Empathy",
-      "credit": "JIM WATSON"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3d2b9a94-b354-4e1d-b79b-dfa7f7be4986.jpeg",
+      "alt": "Private Equity Is Jacking Up the Price of Fire Trucks, and City Governments Are (Rightfully) Pissed",
+      "credit": "Education Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5e8cf64c-a525-4990-b3c8-6011c3484222.jpg",
-      "alt": "Boots, Bags, and All the New Launches Esquire’s Editors Loved This Week",
-      "credit": "R.M. Williams/Jolie/Bennett Winch/Sperry/Sabah/NN.07"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/6fc8ac93-3e21-4080-bf5c-c98d01ec7201.jpg",
+      "alt": "A Whole New Star Wars Trilogy Is Launching After Shawn Levy’s Starfighter",
+      "credit": "Lucasfilm"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4928d689-cfb1-4b5c-ba51-7602cdfaf459.jpg",
-      "alt": "Is The Rings of Power Still Worth Watching?",
-      "credit": "Prime Video"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5aeecda7-c662-4094-90b9-f95761115a3d.jpg",
+      "alt": "Sweaters, Sneakers, and All the New Launches Esquire’s Editors Loved This Week",
+      "credit": "C.P. Company/JW Anderson/Zegna/Stone Island/CQP/Brut"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/index-1666290892.jpg",
-      "alt": "How to Read the Dune Book Series in Order",
-      "credit": "Amazon"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/1e682e64-368b-447a-a080-45b0a5118068.jpeg",
+      "alt": "Idris Elba Said Goodbye to the James Bond He Never Was",
+      "credit": "Gisela Schober"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/33653b7e-d77a-4fe9-80f6-d1635868e5b7.jpg",
-      "alt": "The 6 Skincare Lessons Every Middle-Aged Man Should Know",
-      "credit": "Wiktor Szymanowicz"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/fa11d7a8-0819-4dd6-a3f9-75f421d48c84.png",
+      "alt": "Every David Fincher Movie, Ranked",
+      "credit": "Netflix"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5908b685-6d1a-4bf0-a57b-f4ac9e86cb0d.jpg",
-      "alt": "Jensen Huang’s Shoes Were the Tell",
-      "credit": "San Francisco Chronicle/Hearst Newspapers"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/426a6f39-5f97-45d9-a7e8-58b36fe44c41.jpg",
+      "alt": "Behemoth! Is a Beautiful Film About Fatherhood Without Any Actual Parenting",
+      "credit": "Courtesy Searchlight Pictures"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/26a924fc-8403-470b-a9d7-23b8bbdf129d.png",
-      "alt": "The 10 Leather Jackets You (Yes, You) Could Actually Pull Off",
-      "credit": "Nili Lotan/AYR/Overland"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b98a2fc8-0467-4997-8bc0-122c9e2a2702.jpg",
+      "alt": "All the Gifts I Want (and Want to Gift) from Mr Porter",
+      "credit": "Brioni/Dunhill/Begg & Co/Fortela/Loewe/Bennett Winch"
     }
   ],
   "harpers-bazaar": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b70661e2-73a9-474e-8a69-b168f87eee7c.jpg",
-      "alt": "Dua Lipa Matches Her Fleece Puffer to Her Chanel for a Day of High-Low Dressing",
-      "credit": "@dualipa Instagram"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/27252f73-96a3-42e9-8567-1c5fdfbf19c8.jpg",
-      "alt": "Zara Tindall’s Little Feather Hat Makes Her Whole Look",
-      "credit": "Mike Egerton - PA Images"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/f560e656-8606-4de0-ab82-a2ba0dfbbc8c.jpeg",
-      "alt": "Ayo Edebiri Is Electric in a Pinstripe Conner Ives Suit at the 2026 GQ Men of the Year Party",
-      "credit": "Axelle/Bauer-Griffin"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/45cc034c-8083-4cc1-a722-9308d26430be.jpg",
-      "alt": "Drew Barrymore Winks to Her 2000s Style in a Black Newsboy Cap",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b17d3da7-5f5e-4862-ad7c-c76bfe22a4f8.png",
+      "alt": "Emma Corrin’s Latest Pride and Prejudice Looks Include a Conner Ives Coat and a Statement Tee",
       "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/bc97d5f3-839e-48eb-8747-27dcb75ec105.jpg",
-      "alt": "Rosalía Wins With Her Style at the 2026 Latin Grammy Awards",
-      "credit": "Getty Images / Design by Sarah Olivieri"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/83636178-2e0b-4dbc-85b4-ae91d96b9d82.jpeg",
+      "alt": "Kylie Jenner Wears a Second-Skin Lingerie Catsuit for Her Khy Pop-Up",
+      "credit": "DUTCH/Bauer-Griffin"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b1ec226a-7569-4077-bf79-0c5b136dd422.jpg",
-      "alt": "Of Course Hunter Schafer Pulls Off This Micro Leather Minidress",
-      "credit": "Maya Dehlin"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/11852fc7-22d8-4474-b187-c399aa55318e.jpg",
+      "alt": "Jennifer Lawrence Has a Pair of Party Pants for Every Season",
+      "credit": "Christopher Peterson / SplashNews.com"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3b7fe18b-6e6d-4857-9a05-94d843bde45d.jpg",
-      "alt": "Only Law Roach Could Source a Look From Marc Jacobs’s Louis Vuitton x Richard Prince Collab",
-      "credit": "Instagram @luxurylaw"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/177d1ddf-1ba1-4677-9e60-6b0ab4fb5793.jpg",
+      "alt": "Inde Navarrette Looks Like a Classic Hollywood Beauty in a Plunging Black Roberto Cavalli Dress",
+      "credit": "Todd Williamson/Shutterstock for The Actor Awards"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a6ab0cbe-fbb1-4d4f-9f6e-ce7a242c8dc2.jpeg",
+      "alt": "Princess Kate Kicks Off the Holiday Season in a Burgundy McQueen Coatdress",
+      "credit": "WPA Pool"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/ddd2c51c-5d96-4a10-8f08-b0a56c2269ba.jpg",
+      "alt": "Margot Robbie’s Square-Toe Chanel Heels Are the Highlight of Her Look",
+      "credit": "GC Images"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/288f5c4d-fef4-40b0-bd53-5ebbfb43077c.jpeg",
+      "alt": "Pamela Anderson Is a Classic Hollywood Beauty in a Streak of Taller Marmo Gowns",
+      "credit": "Daniele Venturelli"
     }
   ],
   "town-and-country": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/26ca5190-62f2-45e3-8641-59d1686a079b.jpeg",
-      "alt": "Prince William Is Supported by His Spencer Cousins and Zara Tindall at the 2026 Tusk Conservation Awards",
-      "credit": "Chris Jackson"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/c96aa275-1be0-45a8-97f6-fc39988b594c.jpg",
+      "alt": "Here’s Your First Look at Kennedy, Netflix’s Upcoming Drama About the Kennedy Family",
+      "credit": "Ed Miller/Netflix"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/246aa72e-cd81-4d0b-bfbd-c6187e990107.jpg",
-      "alt": "Inside Carla Bruni’s Provence Wine Estate",
-      "credit": "Chateau d’Estoublon"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/36d92d31-c046-4a58-b374-6161f2aa3398.jpg",
+      "alt": "The 30 Best Meghan Markle Inspired Gifts",
+      "credit": "Design by Michael Stillwell"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/3f7c67b8-c80f-4e15-9509-a6b4f7e78174.jpg",
-      "alt": "All of the Real Palaces and Castles Featured on The Empress",
-      "credit": "Netflix"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/2f7e9cbd-af2c-4711-8cc1-df9a6d1a1251.jpg",
+      "alt": "Louis Partridge’s Mr. Wickham Is a “Trickster Golden Retriever”",
+      "credit": "Justin Downing/Netflix"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/a7b7ad9c-239f-440c-a1d1-53d8a58f7bc3.jpeg",
-      "alt": "How to Do Vegas With Your Kids (and Have the Time of Your Lives)",
-      "credit": "lucky-photographer"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/44a33261-7b98-410c-a854-7fd4b17460f7.jpg",
+      "alt": "The Only Caterer Known to New York Society",
+      "credit": "Cody Guilfoyle"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/246a46a6-821b-4e39-b860-410b1449a147.jpeg",
-      "alt": "Kate Middleton and Meghan Markle Love These Coat Brands",
-      "credit": "Pool"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8b8aea19-a91e-456e-9344-41070cc438e7.jpg",
+      "alt": "Brenda Vaccaro Remembers When Broadway Was Magic",
+      "credit": "Ralph Dominguez/Media Punch/Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/761ab501-4b48-4d2c-aaf2-c880a825aa08.jpg",
-      "alt": "8 Ways to Style the Purple Trend That's Everywhere This Fall",
-      "credit": "Michael Stillwell/Getty Images"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9ee22313-6a44-4e50-ab62-18d5a3be3e0c.jpg",
+      "alt": "T&C Culture Watch: The New York Botanical Garden’s Holiday Train Show Takes Off",
+      "credit": "Allie Holloway"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/74c229bf-4d5c-44f5-91fe-738630925181.jpg",
-      "alt": "Can a Renegade American Winemaker Save Bordeaux?",
-      "credit": "Marcus Lloyd"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/gladys-counselo-vanderbilt-688a6ecc2456a.jpg",
+      "alt": "A Guide to the Real People Who Inspired The Gilded Age Characters",
+      "credit": "Getty Images; HBO"
     }
   ],
   "veranda": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/girl-holding-tall-stack-of-christmas-presents-royalty-free-image-1695224107.jpg",
-      "alt": "24 Playful Gifts for the Kiddos in Your Life",
-      "credit": "Klaus Vedfelt"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/aerin-christmas-tree-1599852629.png",
+      "alt": "The 41 Best Amazon Stocking Stuffers You'll Want to Keep for Yourself",
+      "credit": "Aerin Lauder"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/salvesen-graham-english-country-house-dining-room-64dbfea55c3f1.jpg",
-      "alt": "The 7 Best Colors to Pair With Olive Green, According to Designers",
-      "credit": "Simon Brown"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/hibbert-thyme-cotswolds-inn-southrop-manor-drawing-room-691f72198931f.jpg",
-      "alt": "7 Antique and Vintage Christmas Decorations in Your Attic That Could Be Worth a Lot of Money",
-      "credit": "Claire Bingham"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/lauren-santo-domingo-tiffany-home-library-65bbff7ebe8d0.jpg",
+      "alt": "You Can Now Give the Gift of VERANDA Membership—and It’s Under $100",
+      "credit": "Noe DeWitt for VERANDA"
     },
     {
       "src": "https://hips.hearstapps.com/hmg-prod/images/lewis-miller-holiday-house-tour-living-room-tree-jpg-1633978629.jpg",
@@ -3278,304 +3276,304 @@ export const storybookGalleryImagesByBrand: Record<string, StorybookGalleryImage
       "credit": "Francesco Lagnese for VERANDA"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/ba98025f-0595-4f64-8692-16d707c214e8.jpeg",
-      "alt": "How to Shop Stockholm’s Holiday Markets Like a Designer",
-      "credit": "Artur Dancs"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a5f25b28-8c90-4771-b26e-022e3bdc0bae.jpg",
+      "alt": "The Elms Unveils a Game-Changing Experience for House Museums—and Gilded Age Fans Are Going to Love It",
+      "credit": "Photo by George Gray, courtesy of Newport Mansions"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/777ff520-bef0-4961-85f9-bb9f90e8c0b5.jpg",
-      "alt": "Kirsten and Greg Norman’s Colorado Ranch Is a Refined Take on Rustic Mountain Living",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/1d297c54-30de-43f1-aa50-a5f323144325.jpg",
+      "alt": "33 Expensive Christmas Gifts for When You Really Want to Spoil Someone Special",
+      "credit": "Products, Courtesy of Brands"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/bunny-williams-connecticut-christmas-tree-1638840809.jpg",
+      "alt": "31 Over-the-Top Stocking Stuffers to Delight Everyone on Your List",
       "credit": "Max Kim-Bee"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/53d15c0c-c233-4c85-97dd-8b35c1a0697a.jpeg",
-      "alt": "The 23 Best Museums in New York City to Visit on Your Next Trip",
-      "credit": "Atlantide Phototravel"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/spreading-the-joy-royalty-free-image-1736277195.pjpeg",
+      "alt": "47 Holiday Gifts That'll Make Him Feel Like the Luckiest Guy in the World",
+      "credit": "PeopleImages"
     }
   ],
   "best-products": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/71tkjd0wcrl-ac-sl1500-6990f56e3f5c7.jpg",
-      "alt": "34 Gifts to Keep 3-Year-Old Boys Entertained (and Parents Sane)",
-      "credit": "VTech"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/81kfd1yagwl-ac-sl1500-6991edc4dc554.jpg",
+      "alt": "31 Gifts for 5-Year-Old Boys That Match Their Energy",
+      "credit": "EzyRoller"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/ee74bbd6-4f91-4b99-a369-aca771e92c34.png",
-      "alt": "These Stocking Stuffers Prove You Don’t Need to Spend Big—See Our Favorites Under $50",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4e79b025-800c-4974-92f8-7d13a55b0398.png",
+      "alt": "58 Gifts for Your Wife That Make You Look Ridiculously Thoughtful",
       "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/stocking-stuffers-for-teens-6751ece51d1e6.gif",
-      "alt": "25 Stocking Stuffers for Teens That Sleigh the Day",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8803cb55-728b-48c1-9e1d-5433a2c30769.png",
+      "alt": "It’s Not Too Late to Start Your Christmas Countdown! 12-Day Advent Calendars Are Still in Stock",
+      "credit": "Murray's Cheese"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/gifts-8-year-old-boys-1637687516.jpg",
+      "alt": "27 Gifts for 8-Year-Old Boys Who'd Rather Build Than Scroll",
+      "credit": "Getty Images"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/372e1e87-b6ac-4ebc-a142-aa51aada89ed.png",
+      "alt": "I Speak for All Guys When I Say These Are the Gifts Men Actually Want",
       "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/best-stocking-stuffers-68efa90870b8d.png",
-      "alt": "48 Stocking Stuffer Ideas for Everyone on Your List",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/gifts-9-year-old-boys-1637690595.jpg",
+      "alt": "35 Gifts for 9-Year-Old Boys Who Have Everything",
+      "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/7c583b43-f027-4343-b805-835b09fdab84.png",
-      "alt": "We Narrowed Down Oprah’s Favorite Things 2026 to the 17 Best Gifts",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/gift-ideas-under-50-2025-s-68ed3502a123e.png",
+      "alt": "40 Best Gifts Under $50 for the Holiday Season",
       "credit": "Product Shot Image"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/71gvobm8iml-ac-sl1500-698e87c9e913f.jpg",
-      "alt": "33 Gifts for 4-Year-Old Boys That Build Skills and Spark Imagination",
-      "credit": "Air Fort"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/best-tech-gifts-68fa829feb42b.png",
-      "alt": "55 Best Tech Gifts That Will Impress Anyone in Your Life",
-      "credit": "Stefan Vazharov"
     }
   ],
   "bicycling": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/d84d5673-f75a-4b89-aef5-0ec3e347a77f.jpg",
-      "alt": "Garmin’s Best Cycling Radars Are Discounted for Black Friday—Here’s How the RearVue 820 and RTL515 Compare, and Which Is Best for Your Rides",
-      "credit": "Trevor Raab"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/379c1a76-79b9-4bc4-8e78-e7941f92db7e.jpg",
-      "alt": "Canyon’s PACE Cockpit Has a Clever Answer to One of Integrated Bars’ Biggest Problems",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a88739e5-8b8c-43ef-966b-166e121d6fea.jpg",
+      "alt": "How to Raise Your Road Bike’s Handlebar for a More Comfortable Ride",
       "credit": "Matt Phillips"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/r0003861-68ed1c0a7043e.jpg",
-      "alt": "I Dug Through Garmin’s Black Friday Deals—These Are the Bike Computers, Cycling Radars, and Smartwatches Worth Your Money",
-      "credit": "Dan Chabanov"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/00113f11-931a-4074-a3c6-c8da770d1d74.jpeg",
+      "alt": "Specialized Allez Sprint Deal: A Rare Complete Build With Rival AXS, Zipp Wheels, and a Power Meter for $4,425"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1e033e71-d3d6-45ff-81d5-bb89eb2037a3.jpg",
-      "alt": "My Shimano Pedals Are Nearly 10 Years Old—This 10-Minute Service Saved Me From Spending $200 on a New Set",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3e555016-eb85-4ebd-bccb-3156b614fce9.jpg",
+      "alt": "3 Quick Core Moves for Cyclists Who Want More Power—Without Sacrificing Saddle Time",
       "credit": "Trevor Raab"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/de728ad5-4939-456f-9fcb-83481a4a8e9d.jpg",
-      "alt": "These 10 Editor-Approved E-MTBs Deliver Real Trail Capability",
-      "credit": "Aventon / Ale Di Lullo"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/79a24416-17a7-408d-9c82-3c8919534d60.jpg",
+      "alt": "A Bad Race Photo Revealed My Bike-Posture Problem—And the Fixes That Finally Eased My Neck and Upper Back Pain"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/d38226dd-879f-4a5a-a5cc-dd04e9ef6e29.jpeg",
-      "alt": "The 7 Best Garmin Watches for Cyclists: Editor-Tested Picks for Training, Recovery, and Everyday Wear",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d3edb72d-06ac-4c32-9894-5be72342f720.jpeg",
+      "alt": "Silca’s Omata Makes a Case for Less Actually Being More"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/64886322-9cb6-4f47-b0e1-c361fdae276d.jpg",
+      "alt": "A Horrific Car Crash Nearly Killed Him. Now He Is Racing Bikes Like His Life Depends on It. Maybe It Does.",
+      "credit": "Jared Soares"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/0154a23a-8710-4318-8d20-c985b74c2e1f.jpg",
+      "alt": "One of My Favorite Trainer Accessories Came From the Painting Aisle, Not the Bike Shop",
       "credit": "Trevor Raab"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/0939e254-a1e3-4916-8169-3f5ef2416390.jpeg",
-      "alt": "REI Black Friday Cycling Deals Are Live: Save 20% on Wahoo Trainers and 25% on Pearl Izumi, Smartwool, and More",
-      "credit": "Michael M. Santiago"
     }
   ],
   "mens-health": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/mhl-colognes-lead-727-6914bbebc42dc.jpg",
-      "alt": "10 Best Colognes for Men in 2026, According to a Grooming Editor",
-      "credit": "Joe Lingeman"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/76987c55-5f88-44b7-ad1f-22c9b138ef1a.jpg",
+      "alt": "I Wanted Data. Instead I Got a Doctors Appointment.",
+      "credit": "Getty Images. Hilo Core. Gillian MacLeod/MH Illustration"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/74024793-7527-4c21-9c2c-80b400e336bb.jpg",
-      "alt": "The Ultimate Guide to Talking Dirty",
-      "credit": "Tetra Images"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8cfb7f1c-6a3f-486e-b44a-a5306791fff9.jpg",
+      "alt": "1 in 4 Adults in the US Have This Dangerous Liver Condition—And the Number is Expected to Keep Rising",
+      "credit": "SHUBHANGI GANESHRAO KENE"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/408be250-0ff4-4e74-b435-419c996ccece.jpg",
-      "alt": "I’ll Be 72 When My Youngest Kid Graduates High School. I Wouldn’t Have it Any Other Way.",
-      "credit": "Kyle Hilton"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4a9b9c95-4050-406e-81cf-7998abf6d4f3.png",
+      "alt": "The Best Christmas Gifts That Will Impress Any Woman",
+      "credit": "Hearst Owned"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/17a64fcd-2155-485d-8398-950b21d34b14.jpg",
-      "alt": "Cancer Taught Dolph Lundgren He’s Not Invincible. Now He’s Finding New Strength.",
-      "credit": "Getty/MH Illustration"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d75b02dd-8b88-4ab6-8a3c-2b1fa5172ae7.jpg",
+      "alt": "The 9 Best Sex Positions for Beginners, According to Experts",
+      "credit": "Tara Moore"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/mhl-opener-kettlebells-209-67af79269f9fd.jpg",
-      "alt": "The 6 Best Adjustable Kettlebells, Tested by Editors and Certified Trainers",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/mhl-skincare-marlowe-352-lead-67f40877dee69.jpg",
+      "alt": "The 10 Best Skincare Brands for Men in 2026, According to a Grooming Editor",
       "credit": "JOE LINGEMAN"
     },
     {
       "src": "https://hips.hearstapps.com/hmg-prod/images/best-new-tv2-69af0a607373b.png",
-      "alt": "The 60 Best New Shows of 2026 (and 1 More We Can't Wait For)",
+      "alt": "The 63 Best New Shows of 2026",
       "credit": "Jason Speakman/MH Illustration/Netflix/HBO/Apple TV/Prime Video/ABC"
     },
     {
       "src": "https://hips.hearstapps.com/hmg-prod/images/a66b1f05-a181-47e3-a47e-a6db0c3f8066.png",
-      "alt": "The 91 Best Movies of 2026 So Far (and 14 More We Can't Wait For)",
+      "alt": "The 95 Best Movies of 2026 So Far (and 10 More We Can't Wait For)",
       "credit": "MH Illustration/Jason Speakman/Universal/Mubi/A24/Marvel/Warner Bros/Paramount/Sony/Searchlight/Ketchup"
     }
   ],
   "oprah-daily": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c12cc82a-5c5e-4581-9327-1705c1083e21.jpeg",
-      "alt": "Ariana Grande and Ricky Alvarez Share a Glimpse of Their Focker-in-Law Premiere Date Night",
-      "credit": "Dia Dipasupil"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/17960397-5a40-470a-a5be-7d7e6c11df8a.jpg",
+      "alt": "55 Best Gifts to Give the Incredible Woman in Your Life",
+      "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5c2018be-15a4-4267-9d6f-6c32924bd87b.jpg",
-      "alt": "19 Best Petite Jeans That Actually Fit—and Look Amazing",
-      "credit": "Getty Images"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9b588ee3-8154-4e96-84e1-59b46f6251eb.jpg",
+      "alt": "3 Simple Ways to Take Better Care of Your Feet",
+      "credit": "Getty Images. Oprah Daily."
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/fca399f7-b771-4623-87ca-b58999497db7.jpg",
-      "alt": "42 of Oprah’s Favorite Things That Make Great Last-Minute Gifts",
-      "credit": "Gregor Halenda"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e4cec6ba-dfd8-49f8-93f7-d782c0b49bb3.jpg",
+      "alt": "Hotels We Love: InterContinental Paris Le Grand",
+      "credit": "Product Shot Image"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/red-christmas-stockings-hung-up-by-tartan-ribbon-royalty-free-image-1667571111.jpg",
-      "alt": "60+ Delightful Stocking Stuffer Ideas for Everyone on Your List",
-      "credit": "tacojim"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/2d7734e6-1fb4-41d7-80fd-b77ea10570a8.jpg",
+      "alt": "My Daughter Inherited an Extraordinary Legacy. I’m Teaching Her that Achievement Isn’t Everything"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/9146b20b-da39-4b61-97a8-61245b51fe62.jpg",
-      "alt": "Calgary Is an Unexpected Wellness Destination. Here’s Why.",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/d5da4792-2021-4dff-b858-fb52fb92b348.jpeg",
+      "alt": "The Importance of Carving Out Time for Yourself This Holiday Season",
+      "credit": "Ekaterina Vasileva-Bagler"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4720a64f-cf42-4839-8b89-8940241739dd.jpg",
+      "alt": "The Year of Why Not?: My Brief, Glorious Career as a Wyoming Cowgirl",
+      "credit": "Chloe Zola"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/grandma-gifts-1-1667428017.png",
+      "alt": "55 Thoughtful Gifts for the Grandma Who Says She Has Everything",
       "credit": "Hearst Owned"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/gettyimages-513786901-1564515194.jpg",
-      "alt": "The 16 Best Vibrators That Will Send You to Cloud Nine",
-      "credit": "Getty Images"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/4d32e45d-68a2-4e2b-8158-1126aaf02739.jpg",
-      "alt": "Hotels We Love: The Hotel Alpina Gstaad",
-      "credit": "Courtesy of The Alpina Gstaad"
     }
   ],
   "popular-mechanics": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/c4286e10-ee03-4e94-a432-437c27d8038e.jpeg",
-      "alt": "Our Cities Are Shrinking. Does That Mean They’re Doomed to Be Unlivable?",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/66b83719-dcfd-415b-8e09-8d56d66fb497.jpg",
+      "alt": "Beginner DIYers, These Are Our Favorite Tools from 2026 That You Won't Outgrow",
+      "credit": "Trevor Raab"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/9e37aa9d-24ab-4e73-88d7-a4369eb727a9.jpg",
+      "alt": "PopMech Project: A DIY Generator Shelter You Can Build in One Day",
+      "credit": "Trevor Raab"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/f19b893a-1836-4955-8b90-3286f91b52f0.png",
+      "alt": "TCL A300L Review: One of the Few Less Expensive Frame TVs I Can Actually Recommend",
+      "credit": "Brandon Russell"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/e2a19cd5-ab58-4c43-9207-eb13966e9639.jpeg",
+      "alt": "Scientists Plugged a Power Plant Into an Underwater Volcano—And Created a Brand-New Source of Electricity",
       "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/6c26b805-5eeb-4ff7-9339-ac32b0262345.jpg",
-      "alt": "The 7 Best Smokeless Fire Pits We Tested (and Yes, They Produced Hardly Any Smoke)",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/20745338-0156-4b95-b369-c990864e54eb.jpeg",
+      "alt": "The 9 Best External Hard Drives for Expanding Your Storage",
+      "credit": "boonchai wedmakawand"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/dometic-beer-grouping-0253-1-67a2439d3b4aa.jpg",
-      "alt": "The 8 Best Portable Refrigerators If You’re Tired of Buying Bags of Ice",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/ge-countertop-opal-2-nugget-ice-maker-67506ff2d4390.jpg",
+      "alt": "The 8 Best Countertop Ice Makers for Pounds of Ice on Demand",
+      "credit": "Danny Perez"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/jeep-energizer-flashlight-016-691f67b2a9d10.jpg",
-      "alt": "The 6 Best Flashlights for Everyday Use",
-      "credit": "Trevor Raab"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/noise-canceling-headphones-002-68236d09b82b0.jpg",
-      "alt": "The 7 Best Noise-Canceling Headphones Clear Out The World So You Can Listen to What You Love",
-      "credit": "Stefan Vazharov"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/air-hockey-tables-670fe351ebef6.jpg",
-      "alt": "The 6 Best Air Hockey Tables for Your Home Arcade",
-      "credit": "Product Shot Image"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/victorinox-swiss-tool-spirit-x-0394-69820c048dd56.jpg",
-      "alt": "The 9 Best Multitools for Fixing Things in a Pinch",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/outdoor-pizza-ovens-011-682e315d379ab.jpg",
+      "alt": "The 8 Best Outdoor Pizza Ovens That Deliver Delicious Homemade Pies",
       "credit": "Trevor Raab"
     }
   ],
   "runners-world": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/851ce894-cea0-4b7e-9178-23133cccc22b.jpg",
-      "alt": "The 3 Types of Running Workouts You Need to Train for Your First Half Marathon",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/family-mausoleum-lies-net-to-an-old-beech-tree-is-brooklyns-news-photo-638752434-1541004074.jpg",
+      "alt": "I Love Running in Graveyards—But Is It Disrespectful?",
+      "credit": "Andrew Lichtenstein"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/700134b1-4bdd-48ac-8e11-53a617012b6a.jpg",
-      "alt": "How the Wrong Running Shoes Can Sabotage Your Speed",
-      "credit": "Hearst Owned"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/rwd120124coldonna-001-6758a065d7c2f.jpg",
-      "alt": "As a Back-of-the-Pack Runner, I Always Struggled to Run at Different Paces—Until I Tried This Approach",
-      "credit": "Sol Cotti"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/on-lightspray-cutting-0130-673d03f19a52b.jpg",
-      "alt": "The 6 Best On Running Shoes for Every Kind of Runner",
-      "credit": "Trevor Raab"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/92bb3705-bc24-4e51-a971-250cd8fa5183.jpg",
-      "alt": "On Cloudsurfer 3 Review: A Firm-Soft Daily Trainer for Long, Easy Miles",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b350ebc8-a401-4b87-be58-1b4ab17a5428.jpg",
+      "alt": "How to Train Your Running Weaknesses—and Get Yourself Ready to Race Faster",
       "credit": "Winston Zhou"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/5df65e53-a827-40c1-bb9f-9e40beeb6d05.jpg",
-      "alt": "The 9 Best New Balance Running Shoes of 2026, for Training, Racing, and More",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5b58f5e8-af60-4841-9f58-56beab35ca14.png",
+      "alt": "The Running Shoes We Can’t Wait to Try in 2027, From 59mm Super Trainers to $600 Race Shoes",
+      "credit": "Amanda Furrer"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/12f59a7d-85d5-4fb6-9157-7a95bab71685.png",
-      "alt": "This Award-Winning, ‘Near-Perfect’ Adidas Training Shoe Is Up to 25% Off",
-      "credit": "Trevor Raab"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/0ef3ea22-2051-4906-ab2e-897618699de3.jpg",
+      "alt": "Preparing for a Spring Half Marathon? These 6 Strategies Can Make Getting Started Easier"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/5875cd1f-faba-47b4-bfd6-508912c357ca.png",
+      "alt": "Nike’s PEBA-Equipped Structure Plus Is Over Half Off Right Now",
+      "credit": "Winston Zhou"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/3fe8485c-19cf-4d80-abd1-b24317b86b70.jpg",
+      "alt": "Can a Playlist Really Change Your Pace?",
+      "credit": "Runner's world"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/huma-energy-gel-689a32fc93457.jpg",
+      "alt": "We Carry These 11 Runner-Approved Energy Gels on Training Runs and Race Day",
+      "credit": "Thomas Hengge"
     }
   ],
   "womens-health": [
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/2ffe09ad-fd5f-4dc4-9d94-9efd26ec53e2.jpg",
-      "alt": "Mel Robbins Started Lifting Weights in Her 50s. Here’s What Her Gym Routine Looks Like",
-      "credit": "Hearst Owned"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/4a548724-19db-4232-a5a2-6cef3e23c123.jpg",
+      "alt": "‘I’m a 55-Year-Old Strength Coach—These 5 Simple Dumbbell Moves Are All You Need to Build Strong Legs’",
+      "credit": "FatCamera"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/59dd74f1-0a7d-41a2-8843-e4b69963f221.png",
-      "alt": "‘I Picked Up Weights for the First Time in My Mid-50s. I Was Powerlifting by My 70s—Here’s How’",
-      "credit": "Colene Williams"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/e5c4db02-70f7-43ce-ab19-f3da748be65d.png",
-      "alt": "This Common Drug Was Just Linked to a 24% Lower Risk of Dementia",
-      "credit": "Getty/WH Illustration"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/1b578e0b-fc80-40ea-98e8-89eb91c064a2.jpg",
-      "alt": "5 Best Butt Plugs of 2026, Tested and Reviewed",
-      "credit": "Florence Sullivan"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/43deda9d-27ac-4693-9fc0-9a28bbbf7053.png",
-      "alt": "Women Share the Best, Most Unexpected Products That Got Them Through Marathon Training",
-      "credit": "Amazon / Body Glide / Anker / Getty Images"
-    },
-    {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/6805412b-888a-4bc4-bddd-3b141728a3e5.jpg",
-      "alt": "Jenna Dewan Faced Criticism, a Partner Suspension, and a Shock Dancing with the Stars Exit. She’s Still Proud.",
+      "src": "https://hips.hearstapps.com/hmg-prod/images/b05bad5d-fba1-4817-84ad-b5d68a4d4bf7.jpg",
+      "alt": "Why Women Are All in on Betting",
       "credit": "Getty Images"
     },
     {
-      "src": "https://hips.hearstapps.com/hmg-prod/images/b3964a74-28f1-477c-8d0d-9d2b9d3643a2.png",
-      "alt": "Healthy on the Outside: The Silent Risk Dr. Nancy Snyderman Never Saw Coming",
-      "credit": "Amgen"
+      "src": "https://hips.hearstapps.com/hmg-prod/images/wrinkle-cream2-67acd222363a9.jpg",
+      "alt": "7 Best Wrinkle Creams of 2026, Tested by Dermatologists and Beauty Editors",
+      "credit": "Justin Steele"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/omnilux-red-light-therapy-face-mask-68666fae658cc.jpg",
+      "alt": "The 10 Best Red Light Therapy Tools of 2026, Tested by Beauty Experts",
+      "credit": "Omnilux"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/8096edd3-cb57-4019-82de-071490a4924c.png",
+      "alt": "The Best Gifts for Wives That She’ll Never Forget",
+      "credit": "Hearst Owned"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/be97d3de-ad2c-448f-bcf9-5b3bb36e0952.jpeg",
+      "alt": "PWHL Star Sarah Fillier Is Embracing Her Curls—and Showing Girls They Can Dream Big",
+      "credit": "WH Illustration"
+    },
+    {
+      "src": "https://hips.hearstapps.com/hmg-prod/images/a50d76fb-3f41-4fa7-9edd-5ec453d26f5c.png",
+      "alt": "Meet the Woman Training the Bodies—and Minds—of a Formula 1 Pit Crew",
+      "credit": "Getty Images"
     }
   ]
 };
 
 export const storybookTodayEditHoroscopeStory: LifestyleRiverStory = {
-  "id": "cosmopolitan-lifestyle-a74307119-weekly-horoscope-november-8-2026",
+  "id": "cosmopolitan-lifestyle-a74502460-new-moon-in-sagittarius-horoscope-2026",
   "brand": "Cosmopolitan",
   "brandSlug": "cosmopolitan",
   "topic": "Lifestyle",
-  "title": "Your Horoscope for the Week of November 8",
-  "summary": "Finally, an end to all of the retrograde chaos is near.",
-  "image": "https://hips.hearstapps.com/hmg-prod/images/c1e86c3a-3215-4865-853a-b26c25d6ce01.jpg",
+  "title": "Your Horoscope for the New Moon in Sagittarius",
+  "summary": "This lunation wants you to be receptive to new POVs.",
+  "image": "https://hips.hearstapps.com/hmg-prod/images/5cec040c-00cf-412e-8287-47ffa4055b93.jpg",
   "imageCredit": "Khadija Horton/Getty",
-  "byline": "Erika W. Smith",
+  "byline": "Monisha Holmes",
   "readTime": "3 min read",
-  "publishedAt": "2026-11-08T13:00:00.000Z",
-  "sourceUrl": "https://www.cosmopolitan.com/lifestyle/a74307119/weekly-horoscope-november-8-2026/",
-  "popularity": 100,
-  "signal": "Most Popular",
+  "publishedAt": "2026-12-04T19:41:35.000Z",
+  "sourceUrl": "https://www.cosmopolitan.com/lifestyle/a74502460/new-moon-in-sagittarius-horoscope-2026/",
+  "popularity": 87,
+  "signal": "Trending",
   "tags": [
     "lifestyle",
     "cosmopolitan",
     "your",
     "horoscope",
-    "week",
-    "november"
+    "moon",
+    "sagittarius"
   ],
-  "age": 3
+  "age": 23
 };
