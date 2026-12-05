@@ -222,7 +222,7 @@ export function BrandPromotionRiverModule({
                           className={cn(
                             "inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-bold tabular-nums",
                             isAEFamilyPromotion
-                              ? "border-[#79B9FF]/50 text-[#79B9FF]"
+                              ? "border-white/50 text-white"
                               : "border-border bg-background text-foreground",
                           )}
                           aria-label={`Car and Driver rating ${rating}`}
