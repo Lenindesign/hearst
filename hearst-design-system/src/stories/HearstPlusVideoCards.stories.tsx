@@ -105,7 +105,7 @@ export const FeedVideo: Story = {
       // its muted autoplay preview. That preview uses a "play with sound" or
       // "unmute" label but still starts full playback through the same action.
       name: /^(?:Play video:|Play video with sound:|Unmute video:)/,
-    });
+    }).first();
     const playTarget = playButton.getBoundingClientRect();
 
     await expect(playTarget.width).toBeGreaterThanOrEqual(44);
