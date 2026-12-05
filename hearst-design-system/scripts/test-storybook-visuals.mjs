@@ -143,6 +143,7 @@ const cases = [
     id: "hearst-plus-components-delish-shorts-viewer--single-short",
     globals: "brand:delish",
     viewport: { width: 1280, height: 900 },
+    videoTime: 0,
   },
   {
     name: "videos-navigation-dark-390",
@@ -430,6 +431,28 @@ async function captureCase(browser, origin, visualCase) {
       state: "visible",
       timeout: 30_000,
     });
+  }
+  if (visualCase.videoTime !== undefined) {
+    await page.waitForFunction(
+      () => Array.from(document.querySelectorAll("video")).every((video) => video.readyState >= 1),
+      undefined,
+      { timeout: 15_000 },
+    );
+    await page.evaluate((time) => {
+      for (const video of document.querySelectorAll("video")) {
+        video.pause();
+        video.currentTime = time;
+      }
+    }, visualCase.videoTime);
+    await page.waitForFunction(
+      (time) =>
+        Array.from(document.querySelectorAll("video")).every(
+          (video) => video.paused && !video.seeking && Math.abs(video.currentTime - time) < 0.05,
+        ),
+      visualCase.videoTime,
+      { timeout: 15_000 },
+    );
+    await page.waitForTimeout(100);
   }
   const unsettled = await page.evaluate(async () => {
     // Every wait is capped: an offscreen lazy image or a stalled request must
