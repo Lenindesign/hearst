@@ -45,7 +45,7 @@
     "build-storybook": "storybook build",
     "build-storybook:visual": "npm run index && STORYBOOK_VISUAL_FIXTURES=1 storybook build -o storybook-static-visual",
     "visual:fixtures:freeze": "node scripts/freeze-visual-fixtures.mjs",
-    "test-storybook": "vitest --project=storybook --run",
+    "test-storybook": "STORYBOOK_VISUAL_FIXTURES=1 vitest --project=storybook --run",
     "audit": "tsx scripts/audit-tokens.ts",
     "audit:json": "tsx scripts/audit-tokens.ts --json",
     "tokens:audit:ci": "tsx scripts/audit-tokens.ts --ci",
