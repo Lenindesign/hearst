@@ -100,9 +100,13 @@ export const FeedVideo: Story = {
   ),
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
-    const playButton = canvas.getByRole("button", {
-      name: /^Play video:/,
-    });
+    // Prefer the full-card playback action when an autoplay preview is active;
+    // otherwise use the standard play action. The smaller unmute control is a
+    // separate button and should not be mistaken for the primary target.
+    const playButton =
+      canvas.queryByRole("button", { name: /^Play video with sound:/ }) ??
+      canvas.queryByRole("button", { name: /^Play video:/ }) ??
+      canvas.getByRole("button", { name: /^Unmute video:/ });
     const playTarget = playButton.getBoundingClientRect();
 
     await expect(playTarget.width).toBeGreaterThanOrEqual(44);
