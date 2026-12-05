@@ -189,7 +189,7 @@ import {
   rankLifestyleRelatedStories,
   type LifestyleStoryComment,
 } from "./hearst-plus/content-reader-model";
-import { useReaderEndOfArticle } from "./hearst-plus/reader-presentation";
+import { setReaderEndOfArticle, useReaderEndOfArticle } from "./hearst-plus/reader-presentation";
 import {
   getPersonalizedLeadSliderStories,
   TODAYS_PICKS_FRESHNESS_WINDOW_HOURS,
@@ -4609,6 +4609,18 @@ function LifestyleStoryReaderModal({
           onSelectFilter={selectReaderFilter}
           onClose={onClose}
           showEndOfArticleToggle
+          onEndOfArticleChange={(mode) => {
+            const activeStoryId =
+              activeReaderRouteStoryIdRef.current
+              ?? activeReaderContextStoryId
+              ?? openStoryId;
+            const activeIndex = visibleReaderStories.findIndex(
+              (story) => story.id === activeStoryId,
+            );
+
+            if (activeIndex >= 0) setVisibleReaderCount(activeIndex + 1);
+            setReaderEndOfArticle(mode);
+          }}
         />
 
         <div

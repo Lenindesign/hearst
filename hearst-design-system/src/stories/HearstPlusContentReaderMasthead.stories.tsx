@@ -358,19 +358,27 @@ export const EndOfArticleToggle: Story = {
     setReaderPresentation("modal");
     const canvas = within(canvasElement);
     const toggle = await canvas.findByRole("button", {
-      name: "Show related stories at the end of each article",
+      name: "What follows this article",
     });
-    await expect(toggle).toHaveAttribute("title", "Related stories");
+    await expect(toggle).toHaveAttribute("aria-pressed", "false");
+    await expect(toggle).toHaveTextContent("Next story");
+    await expect(toggle).toHaveAttribute(
+      "title",
+      "The next story follows this article. Click to show related stories instead.",
+    );
     // The toggle sits directly left of the modal / full-page toggle.
     await expect(toggle.nextElementSibling).toHaveAttribute(
       "aria-label",
       "View stories on a full page",
     );
     await userEvent.click(toggle);
-    const nextToggle = await canvas.findByRole("button", {
-      name: "Show the next story at the end of each article",
-    });
-    await expect(nextToggle).toHaveAttribute("title", "Next story");
-    await userEvent.click(nextToggle);
+    await expect(toggle).toHaveAttribute("aria-pressed", "true");
+    await expect(toggle).toHaveTextContent("Related stories");
+    await expect(toggle).toHaveAttribute(
+      "title",
+      "Related stories follow this article. Click to continue to the next story.",
+    );
+    await userEvent.click(toggle);
+    await expect(toggle).toHaveAttribute("aria-pressed", "false");
   },
 };

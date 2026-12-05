@@ -16,7 +16,7 @@ import { BrandSwitcher } from "./brand-switcher";
 import { BrandLogo } from "./brand-logo";
 import { brandLogos } from "@/lib/logos";
 import {
-  LOCAL_STORYBOOK_URL,
+  getStorybookHref,
   PROD_STORYBOOK_URL,
 } from "@/lib/storybook-links";
 import { ExternalLink, Menu, X } from "@/components/ui/icons";
@@ -45,17 +45,12 @@ function useStorybookHref(): string {
       const env = typeof process !== "undefined"
         ? process.env.NEXT_PUBLIC_STORYBOOK_URL
         : undefined;
-      if (typeof env === "string" && env.length > 0) return env;
       if (typeof window === "undefined") return PROD_STORYBOOK_URL;
-      const { hostname, port } = window.location;
-      if (
-        port === "6006" ||
-        hostname === "localhost" ||
-        hostname === "127.0.0.1"
-      ) {
-        return LOCAL_STORYBOOK_URL;
-      }
-      return PROD_STORYBOOK_URL;
+      return getStorybookHref({
+        hostname: window.location.hostname,
+        port: window.location.port,
+        override: env,
+      });
     },
     () => PROD_STORYBOOK_URL
   );

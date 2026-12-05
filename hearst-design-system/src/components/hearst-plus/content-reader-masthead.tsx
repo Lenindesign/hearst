@@ -3,11 +3,12 @@
 import React from "react";
 import { BrandLogo } from "@/components/brand-logo";
 import { Button } from "@/components/ui/button";
-import { ReaderFullPage, ReaderModal, ReaderNextStory, ReaderRelatedStories, SpinnerGap, X } from "@/components/ui/icons";
+import { ReaderContinuousStories, ReaderFullPage, ReaderModal, ReaderRelatedStories, SpinnerGap, X } from "@/components/ui/icons";
 import { LinkComponent } from "@/components/ui/link";
 import { cn } from "@/lib/utils";
 import { ReaderMastheadCarousel } from "./reader-masthead-carousel";
 import {
+  type ReaderEndOfArticle,
   setReaderEndOfArticle,
   setReaderPresentation,
   useReaderEndOfArticle,
@@ -51,6 +52,8 @@ interface ContentReaderMastheadProps {
   showPresentationToggle?: boolean;
   /** Show the next-story / related-cards toggle left of the presentation toggle. Only readers that render related cards at the end of an article opt in. */
   showEndOfArticleToggle?: boolean;
+  /** Handle a mode change at the currently active article. */
+  onEndOfArticleChange?: (mode: ReaderEndOfArticle) => void;
 }
 
 export function ContentReaderMasthead({
@@ -74,6 +77,7 @@ export function ContentReaderMasthead({
   sectionNavigationLabel = `${sectionLabel} reader sections`,
   showPresentationToggle = true,
   showEndOfArticleToggle = false,
+  onEndOfArticleChange,
 }: ContentReaderMastheadProps) {
   const presentation = useReaderPresentation();
   const isFullPage = presentation === "page";
@@ -182,22 +186,29 @@ export function ContentReaderMasthead({
         {showEndOfArticleToggle ? (
           <Button
             variant="outline"
-            size="icon-sm"
-            onClick={() => setReaderEndOfArticle(showsRelated ? "next" : "related")}
-            aria-label={
-              showsRelated
-                ? "Show the next story at the end of each article"
-                : "Show related stories at the end of each article"
-            }
-            title={showsRelated ? "Next story" : "Related stories"}
+            size="sm"
+            onClick={() => {
+              const nextMode: ReaderEndOfArticle = showsRelated ? "next" : "related";
+              if (onEndOfArticleChange) {
+                onEndOfArticleChange(nextMode);
+              } else {
+                setReaderEndOfArticle(nextMode);
+              }
+            }}
+            aria-label="What follows this article"
+            aria-pressed={showsRelated}
+            title={showsRelated
+              ? "Related stories follow this article. Click to continue to the next story."
+              : "The next story follows this article. Click to show related stories instead."}
             data-reader-end-of-article-toggle
-            className="h-11 w-11 rounded-full sm:h-7 sm:w-7"
+            className="h-11 shrink-0 gap-1.5 rounded-full px-3 sm:h-7 sm:px-2.5"
           >
             {showsRelated ? (
-              <ReaderNextStory className="h-4 w-4" aria-hidden />
-            ) : (
               <ReaderRelatedStories className="h-4 w-4" aria-hidden />
+            ) : (
+              <ReaderContinuousStories className="h-4 w-4" aria-hidden />
             )}
+            <span className="text-xs">{showsRelated ? "Related stories" : "Next story"}</span>
           </Button>
         ) : null}
         {showPresentationToggle ? (
