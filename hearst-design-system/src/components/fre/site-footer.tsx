@@ -4,7 +4,7 @@ import React from "react";
 import { cn } from "@/lib/utils";
 import { Separator } from "@/components/ui/separator";
 import { LinkComponent } from "@/components/ui/link";
-import { PROD_STORYBOOK_URL } from "@/lib/storybook-links";
+import { getStorybookHref, PROD_STORYBOOK_URL } from "@/lib/storybook-links";
 
 const socialLinkHrefs: Record<string, string> = {
   YouTube: "https://www.youtube.com/@Hearst",
@@ -53,7 +53,7 @@ const defaultProductLinkGroups: SiteFooterLinkGroup[] = [
       { label: "Featured carousel spec", href: "/specs/#carousel" },
       { label: "Agentic system spec", href: "/specs/#system" },
       { label: "Reader taxonomy proposal", href: "/specs/#taxonomy" },
-      { label: "Storybook", href: PROD_STORYBOOK_URL },
+      { label: "Hearst+ Design System", href: PROD_STORYBOOK_URL },
     ],
   },
   {
@@ -106,8 +106,29 @@ export function SiteFooter({
   socialFinePrintNote,
   className,
 }: SiteFooterProps) {
+  const storybookHref = React.useSyncExternalStore(
+    () => () => {},
+    () => {
+      const override = process.env.NEXT_PUBLIC_STORYBOOK_URL;
+      if (typeof window === "undefined") return PROD_STORYBOOK_URL;
+      return getStorybookHref({
+        hostname: window.location.hostname,
+        port: window.location.port,
+        override,
+      });
+    },
+    () => PROD_STORYBOOK_URL,
+  );
   const resolvedProductLinkGroups = productLinkGroups
     ?? (productLinks ? [{ title: "Explore the product", links: productLinks }] : defaultProductLinkGroups);
+  const productLinkGroupsWithStorybook = resolvedProductLinkGroups.map((group) => ({
+    ...group,
+    links: group.links.map((link) =>
+      link.label === "Storybook" || link.label === "Hearst+ Design System"
+        ? { ...link, href: storybookHref }
+        : link
+    ),
+  }));
 
   return (
     <footer
@@ -158,7 +179,7 @@ export function SiteFooter({
           )}
         </div>
         <div className="grid gap-8 text-[length:var(--text-token-2xs)] sm:grid-cols-2 xl:grid-cols-4">
-          {resolvedProductLinkGroups.map((group) => (
+          {productLinkGroupsWithStorybook.map((group) => (
             <nav key={group.title} aria-label={group.title} className="flex flex-col gap-2">
               <span className="mb-1 font-semibold">{group.title}</span>
               {group.links.map((link) => (
