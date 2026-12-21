@@ -1,66 +1,66 @@
 # Daily Hearst Story Counts
 
-**Latest refresh:** 2026-12-20 15:44:15 UTC
+**Latest refresh:** 2026-12-21 19:51:34 UTC
 
 Counts include distinct source URLs published since the previous successful feed refresh. They are calculated from deduplicated source candidates before the app’s inventory selection caps, so destination totals are not limited to 200. The app’s feed inventory caps remain unchanged.
 
 If the previous source URL index is unavailable, the first run uses the last generated feed timestamp and reports that baseline in the section heading.
 
-## Lifestyle — 25 new stories since 2026-12-19 15:30:12 UTC
+## Lifestyle — 76 new stories since 2026-12-20 15:43:59 UTC
 
 | Brand | New stories |
 |---|---:|
-| Cosmopolitan | 4 |
-| Country Living | 2 |
-| Delish | 4 |
-| Good Housekeeping | 12 |
-| House Beautiful | 1 |
-| The Pioneer Woman | 2 |
-| Prevention | 0 |
+| Cosmopolitan | 20 |
+| Country Living | 8 |
+| Delish | 13 |
+| Good Housekeeping | 22 |
+| House Beautiful | 3 |
+| The Pioneer Woman | 5 |
+| Prevention | 5 |
 | Redbook | 0 |
 | Seventeen | 0 |
 | Woman's Day | 0 |
-| **Total** | **25** |
+| **Total** | **76** |
 
-## Autos — 22 new stories since 2026-12-19 15:30:19 UTC
-
-| Brand | New stories |
-|---|---:|
-| Autoweek | 0 |
-| Bring a Trailer | 19 |
-| Car and Driver | 2 |
-| HOT ROD | 0 |
-| MotorTrend | 0 |
-| Road & Track | 1 |
-| **Total** | **22** |
-
-## Fashion & Luxury — 10 new stories since 2026-12-19 15:30:20 UTC
+## Autos — 45 new stories since 2026-12-20 15:44:12 UTC
 
 | Brand | New stories |
 |---|---:|
-| Elle | 4 |
+| Autoweek | 3 |
+| Bring a Trailer | 20 |
+| Car and Driver | 11 |
+| HOT ROD | 1 |
+| MotorTrend | 4 |
+| Road & Track | 6 |
+| **Total** | **45** |
+
+## Fashion & Luxury — 47 new stories since 2026-12-20 15:44:13 UTC
+
+| Brand | New stories |
+|---|---:|
+| Elle | 18 |
 | Elle Décor | 0 |
-| Esquire | 0 |
-| Harper's Bazaar | 4 |
-| Town & Country | 2 |
-| Veranda | 0 |
-| **Total** | **10** |
+| Esquire | 9 |
+| Harper's Bazaar | 12 |
+| Town & Country | 6 |
+| Veranda | 2 |
+| **Total** | **47** |
 
-## Enthusiast & Wellness — 3 new stories since 2026-12-19 15:30:21 UTC
+## Enthusiast & Wellness — 37 new stories since 2026-12-20 15:44:15 UTC
 
 | Brand | New stories |
 |---|---:|
 | Best Products | 0 |
-| Bicycling | 0 |
-| Men's Health | 0 |
-| Oprah Daily | 0 |
-| Popular Mechanics | 1 |
-| Runner's World | 0 |
-| Women's Health | 2 |
-| **Total** | **3** |
+| Bicycling | 2 |
+| Men's Health | 7 |
+| Oprah Daily | 3 |
+| Popular Mechanics | 16 |
+| Runner's World | 3 |
+| Women's Health | 6 |
+| **Total** | **37** |
 
 ## Overall total
 
-**60 new stories**
+**205 new stories**
 
 New stories are counted by brand when their source URL was absent from the previous refresh and their source publication time is newer than that refresh. Existing catalog size limits do not affect this count.
