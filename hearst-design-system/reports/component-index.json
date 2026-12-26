@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T14:21:23.658Z",
+  "generatedAt": "2026-12-05T21:20:43.615Z",
   "totalComponents": 168,
   "byLevel": {
     "template": 29,
@@ -3484,7 +3484,9 @@
           "--hp-surface"
         ],
         "tailwindSemantics": [
-          "text-muted-foreground"
+          "text-muted-foreground",
+          "bg-background",
+          "text-foreground"
         ],
         "classes": []
       },
@@ -3502,7 +3504,7 @@
         "src/stories/HearstPlusBrandSpotlight.stories.tsx"
       ],
       "storybookSpecification": null,
-      "lineCount": 226
+      "lineCount": 244
     },
     {
       "name": "brand-source-icon",
@@ -4621,11 +4623,11 @@
       ],
       "tokens": {
         "cssVariables": [
-          "--palette-content-brand",
-          "--brand-primary",
           "--hp-shadow-card",
           "--featured-card-fg",
-          "--featured-card-parallax"
+          "--featured-card-parallax",
+          "--palette-content-brand",
+          "--brand-primary"
         ],
         "tailwindSemantics": [
           "bg-card",
@@ -4655,7 +4657,7 @@
         ],
         "rationale": "Seven direct stories import the production component and specify mixed article/video allocation, active-slide semantics, reader actions, mobile targets, saved state, publication treatment, single-story fallback, empty allocation, and reduced-motion behavior."
       },
-      "lineCount": 725
+      "lineCount": 726
     },
     {
       "name": "feed-states",
