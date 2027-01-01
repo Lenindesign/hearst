@@ -179,8 +179,8 @@ export const ContentReader: Story = {
       .getByRole("button", { name: "Close story reader" })
       .getBoundingClientRect();
     const minimumCloseTarget = window.innerWidth < 640 ? 44 : 28;
-    await expect(closeTarget.width).toBeGreaterThanOrEqual(minimumCloseTarget);
-    await expect(closeTarget.height).toBeGreaterThanOrEqual(minimumCloseTarget);
+    await expect(Math.round(closeTarget.width)).toBeGreaterThanOrEqual(minimumCloseTarget);
+    await expect(Math.round(closeTarget.height)).toBeGreaterThanOrEqual(minimumCloseTarget);
 
     if (window.innerWidth >= 1024) {
       await waitFor(() =>

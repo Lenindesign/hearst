@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { spawn } from "node:child_process";
 import { chromium } from "playwright";
 
@@ -8,6 +9,27 @@ let baseUrl = externalBaseUrl ?? `http://127.0.0.1:${defaultPort}`;
 let appProcess;
 const carouselSelector = 'article[aria-roledescription="carousel"][aria-label="Today’s Picks"]';
 const realSlideSelector = 'article[aria-label^="Open story:"]:not([data-carousel-clone="true"])';
+const feedDataFiles = [
+  "src/components/lifestyle-river-data.ts",
+  "src/components/autos-river-data.ts",
+  "src/components/flux-river-data.ts",
+  "src/components/ew-river-data.ts",
+];
+
+async function latestFeedTimestamp() {
+  const timestamps = [];
+  for (const file of feedDataFiles) {
+    const source = await readFile(file, "utf8");
+    for (const match of source.matchAll(/"publishedAt"\s*:\s*"([^"]+)"/g)) {
+      const timestamp = Date.parse(match[1]);
+      if (Number.isFinite(timestamp)) timestamps.push(timestamp);
+    }
+  }
+  assert.ok(timestamps.length > 0, "The generated Hearst feeds should contain publication timestamps.");
+  // The carousel renders stories published before the current time. A fixed
+  // clock tied to the checked-in feed keeps this check stable as dates pass.
+  return new Date(Math.max(...timestamps) + 60 * 60 * 1000);
+}
 
 async function waitForApp(url, timeoutMs = 60_000) {
   const startedAt = Date.now();
@@ -91,6 +113,7 @@ async function verifyViewport(browser, width) {
     reducedMotion: "reduce",
   });
   const page = await context.newPage();
+  await page.clock.setFixedTime(await latestFeedTimestamp());
   await page.goto(`${baseUrl}/hearst-plus/`, {
     waitUntil: "networkidle",
     timeout: 60_000,
